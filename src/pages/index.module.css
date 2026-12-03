@@ -1,23 +1,369 @@
 /**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
+ * CSS específico de la página de inicio
  */
 
 .heroBanner {
   padding: 4rem 0;
-  text-align: center;
   position: relative;
   overflow: hidden;
+  background-color: var(--nande-cream);
+  color: var(--nande-green-dark);
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.heroContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+.heroText {
+  flex: 1;
+  text-align: left;
+}
+
+.heroTitle {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  color: var(--nande-orange);
+}
+
+.heroSubtitle {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  color: var(--nande-green-dark);
+}
+
+.heroDescription {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-bottom: 2rem;
 }
 
 .buttons {
   display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.buttonPrimary {
+  background-color: var(--nande-orange);
+  color: var(--nande-black);
+  border: 2px solid var(--nande-orange);
+}
+
+.buttonPrimary:hover {
+  background-color: var(--nande-red);
+  color: var(--nande-white);
+  border-color: var(--nande-red);
+}
+
+.buttonSecondary {
+  background-color: transparent;
+  color: var(--nande-green-dark);
+  border: 2px solid var(--nande-green);
+}
+
+.buttonSecondary:hover {
+  background-color: var(--nande-green);
+  color: var(--nande-white);
+  border-color: var(--nande-green);
+}
+
+.heroVisual {
+  flex: 1;
+  min-height: 350px;
+  display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.heroVisual img {
+  width: 163%;
+  max-width: none;
+  height: auto;
+  display: block;
+  flex-shrink: 0;
+  transform: translateX(8.5%);
+}
+
+.valuesSection {
+  background-color: var(--nande-green-light);
+  padding: 2rem 0;
+}
+
+.valuesContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.valueItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.valueItem:not(:last-child) {
+  border-right: 1px solid rgba(31, 42, 31, 0.2);
+  padding-right: 2rem;
+}
+
+.valueItem + .valueItem {
+  padding-left: 2rem;
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.valueItem h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+  color: var(--nande-green-dark);
+}
+
+.valueItem p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--nande-green-dark);
+}
+
+.discoverSection {
+  background-color: var(--nande-cream);
+  padding: 2rem 2rem 3rem;
+}
+
+.discoverTitle {
+  text-align: center;
+  color: var(--nande-green-dark);
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.discoverContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.discoverCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(31, 42, 31, 0.12);
+  border-radius: 8px;
+  background-color: var(--nande-white);
+}
+
+.discoverIcon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.discoverCard h3 {
+  margin-bottom: 0.5rem;
+  color: var(--nande-green-dark);
+}
+
+.discoverCard p {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.discoverCard a {
+  color: var(--nande-red);
+  font-weight: 600;
+}
+
+.discoverCard a:hover {
+  color: var(--nande-orange);
+}
+
+@media screen and (max-width: 996px) {
+  .heroContent {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .heroText {
+    text-align: center;
+  }
+
+  .heroDescription {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .heroVisual {
+    width: 100%;
+    min-height: auto;
+    overflow: hidden;
+  }
+
+  .heroVisual img {
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+  }
+
+    .valuesContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .valueItem {
+    gap: 0.5rem;
+  }
+
+  .valueItem:not(:last-child) {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .valueItem + .valueItem {
+    padding-left: 0;
+  }
+}
+
+:global(.footer) {
+  display: none;
+}
+
+.siteFooter {
+  background-color: var(--nande-green-dark);
+  color: var(--nande-white);
+  padding: 3rem 0 1.5rem;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.footerBrand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footerSocial {
+  justify-self: center;
+}
+
+.footerLogo {
+  width: 150px;
+  height: auto;
+  margin-bottom: 0.75rem;
+}
+
+.footerBrand p {
+  margin: 0;
+  color: var(--nande-cream);
+}
+
+.footerMessage {
+  border-left: 1px solid var(--nande-green-light);
+  border-right: 1px solid var(--nande-green-light);
+  padding: 0 2rem;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footerMessage p {
+  margin: 0;
+  color: var(--nande-cream);
+}
+
+.footerSocial h2 {
+  margin-bottom: 1rem;
+  color: var(--nande-white);
+  font-size: 1.2rem;
+}
+
+.socialLinks {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 0.75rem 2rem;
+}
+
+.socialLinks a {
+  color: var(--nande-cream);
+  text-decoration: none;
+}
+
+.socialLinks a:hover {
+  color: var(--nande-orange);
+}
+
+.socialLinks a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.socialIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.socialIcon svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.socialLinks a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--nande-cream);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.socialLinks a:hover {
+  color: var(--nande-orange);
+}
+
+.footerBottom {
+  max-width: 1200px;
+  margin: 2.5rem auto 0;
+  padding: 1.5rem 2rem 0;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+  text-align: center;
+}
+
+.footerBottom p {
+  margin: 0;
+  color: var(--nande-cream);
+  font-size: 0.9rem;
 }
