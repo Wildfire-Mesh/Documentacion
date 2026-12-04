@@ -8,6 +8,16 @@ const sidebars: SidebarsConfig = {
       type: 'doc',
       id: 'intro',
     },
+    {
+      type: 'link',
+      href: '/recursos',
+      label: 'Recursos y materiales',
+    },
+    {
+      type: 'link',
+      href: '/bitacora',
+      label: 'Bitácora por temas',
+    },
   ],
 };
 

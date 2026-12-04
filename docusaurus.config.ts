@@ -102,7 +102,7 @@ const config: Config = {
           label: 'Documentación',
           position: 'left',
         },
-        {to: '/blog', label: 'Bitácora', position: 'left'},
+        {to: '/bitacora', label: 'Bitácora', position: 'left'},
         {to: '/recursos', label: 'Recursos', position: 'left'},
         {
           to: '/transparencia',

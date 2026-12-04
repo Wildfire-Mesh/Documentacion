@@ -5,6 +5,12 @@ sidebar_position: 1
 
 # Meshtastic para el Combate del Fuego en Argentina
 
+:::note
+**Nota editorial.** Este texto es la presentación original del proyecto y se conserva sin cambios, como
+registro de su estado inicial. La versión vigente está en [Proyecto](/proyecto), que actualiza el estado
+del trabajo y de cada línea en curso.
+:::
+
 ## Sobre Nuestro Proyecto
 
 Somos **WildfireMesh**, un colectivo que integra los principios del Software Libre y la Web Descentralizada. Nuestro objetivo es fortalecer las comunicaciones de los combatientes del fuego en Argentina en incendios forestales, donde los métodos actuales resultan insuficientes y a menudo fallan. Nos enfocamos en la adopción de **[Meshtastic](https://meshtastic.org/)**, una plataforma de comunicación off-grid de largo alcance que utiliza radios LoRa y es 100% de código abierto y gestionada por la comunidad.
