@@ -1,11 +1,9 @@
 {
   "homepage.tagline": {
-    "message": "All connected fighting fire",
-    "description": "Homepage hero tagline"
+    "message": "the way back brings us together"
   },
   "homepage.button": {
-    "message": "Learn more... 👨🏼‍🚒",
-    "description": "Homepage hero button label"
+    "message": "Learn more... 🧑‍🚒"
   },
   "theme.ErrorPageContent.title": {
     "message": "This page crashed.",
@@ -329,5 +327,15 @@
   "theme.tags.tagsPageTitle": {
     "message": "Tags",
     "description": "The title of the tag list page"
+  },
+  "homepage.description": {
+    "message": "Technology, community and territory for a safer future against wildfires."
+  },
+  "homepage.blogButton": {
+    "message": "Explore the logbook 📖"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "The ARIA label for the external link icon"
   }
 }

@@ -1,6 +1,27 @@
 @import '@fontsource-variable/lexend';
 
 /**
+  Century Gothic: cara tipográfica de la construcción del logotipo.
+  Se usa únicamente para el texto de marca en la barra de navegación.
+*/
+
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('@site/static/fonts/CenturyGothic-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('@site/static/fonts/CenturyGothic-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/**
   Identidad visual de Ñandé
 */
 
@@ -32,6 +53,16 @@
 
   /* Tipografía global */
   --ifm-font-family-base: var(--nande-font);
+}
+
+/**
+  Texto de marca en la barra de navegación: la construcción tipográfica del
+  logotipo se reproduce con Century Gothic.
+*/
+.navbar__title {
+  font-family: 'Century Gothic', var(--nande-font);
+  font-weight: 700;
+  letter-spacing: 0.01em;
 }
 
 /**

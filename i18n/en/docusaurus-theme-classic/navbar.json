@@ -1,19 +1,31 @@
 {
   "title": {
-    "message": "Wildfire-Mesh",
+    "message": "ñandé",
     "description": "The title in the navbar"
   },
   "logo.alt": {
-    "message": "WildfireMesh Logo",
-    "description": "WildfireMesh Logo"
+    "message": "Ñandé logo",
+    "description": "The alt text of navbar logo"
   },
   "item.label.Proyecto": {
     "message": "Project",
     "description": "Navbar item with label Proyecto"
   },
-  "item.label.Blog": {
-    "message": "Blog",
-    "description": "Navbar item with label Blog"
+  "item.label.Documentación": {
+    "message": "Documentation",
+    "description": "Navbar item with label Documentación"
+  },
+  "item.label.Bitácora": {
+    "message": "Logbook",
+    "description": "Navbar item with label Bitácora"
+  },
+  "item.label.Recursos": {
+    "message": "Resources",
+    "description": "Navbar item with label Recursos"
+  },
+  "item.label.Financiadores y apoyos": {
+    "message": "Funders and support",
+    "description": "Navbar item with label Financiadores y apoyos"
   },
   "item.label.GitHub": {
     "message": "GitHub",

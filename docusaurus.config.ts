@@ -4,10 +4,13 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+const EDIT_URL = 'https://github.com/MrNetsky/Documentacion/tree/main';
+const ORGANIZATION_URL = 'https://github.com/Wildfire-Mesh';
+
 const config: Config = {
   title: 'ñandé',
-  tagline: 'Información que nos conecta',
-  favicon: 'img/wfm_logo.ico',
+  tagline: 'el camino de regreso nos une',
+  favicon: 'img/brand/favicon.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -60,10 +63,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/wildfire-mesh/Documentacion/tree/main',
+          editUrl: EDIT_URL,
         },
         blog: {
           showReadingTime: true,
@@ -72,10 +72,7 @@ const config: Config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+          editUrl: EDIT_URL,
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -95,18 +92,25 @@ const config: Config = {
       title: 'ñandé',
       logo: {
         alt: 'Logo Ñandé',
-        src: 'img/wfm_logo.svg',
+        src: 'img/brand/logo-simbolo-color.svg',
       },
       items: [
+        {to: '/proyecto', label: 'Proyecto', position: 'left'},
         {
           type: 'docSidebar',
-          sidebarId: 'projectSidebar',
+          sidebarId: 'documentacionSidebar',
+          label: 'Documentación',
           position: 'left',
-          label: 'Proyecto',
         },
-        {to: '/blog', label: 'Blog', position: 'left'},
+        {to: '/blog', label: 'Bitácora', position: 'left'},
+        {to: '/recursos', label: 'Recursos', position: 'left'},
         {
-          href: 'https://github.com/Wildfire-Mesh/Documentacion',
+          to: '/transparencia',
+          label: 'Financiadores y apoyos',
+          position: 'left',
+        },
+        {
+          href: ORGANIZATION_URL,
           label: 'GitHub',
           position: 'right',
         },
@@ -120,28 +124,44 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: '-',
-          items: [],
+          title: 'Ñandé',
+          items: [
+            {label: 'Proyecto', to: '/proyecto'},
+            {label: 'Documentación', to: '/docs/intro'},
+            {label: 'Bitácora', to: '/blog'},
+            {label: 'Recursos', to: '/recursos'},
+          ],
         },
         {
-          title: 'Social',
-          items: [],
+          title: 'Transparencia',
+          items: [
+            {label: 'Financiadores y apoyos', to: '/transparencia'},
+            {label: 'Contacto y participación', to: '/participacion'},
+          ],
         },
         {
-          title: 'More',
+          title: 'Comunidad',
           items: [
             {
-              label: 'Blog',
-              to: '/blog',
+              label: 'WhatsApp',
+              href: 'https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf',
             },
+            {label: 'GitHub', href: ORGANIZATION_URL},
             {
-              label: 'GitHub',
-              href: 'https://github.com/Wildfire-Mesh/Documentacion',
+              label: 'Facebook',
+              href: 'https://www.facebook.com/profile.php?id=61594265843058',
             },
+            {label: 'X', href: 'https://x.com/nandelatok'},
+            {
+              label: 'Instagram',
+              href: 'https://www.instagram.com/nandelatok/',
+            },
+            {label: 'TikTok', href: 'https://www.tiktok.com/@nandelatok'},
+            {label: 'YouTube', href: 'https://www.youtube.com/@nandelat'},
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Ñandé · Wildfire Mesh.`,
     },
     prism: {
       theme: prismThemes.github,
