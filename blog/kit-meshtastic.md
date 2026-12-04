@@ -1,4 +1,5 @@
 ---
+date: 2026-08-28
 slug: kit-meshtastic
 title: "¿Cómo implementar Meshtastic en el combate de incendios?"
 sidebar_label: "Kit Meshtastic"
@@ -16,6 +17,8 @@ tags:
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 La tecnología Meshtastic junto al protocolo LoRa tiene muchas potencialidades. Sin embargo, una vez superado el entusiasmo inicial, surge una pregunta fundamental:
+
+{/* truncate */}
 
 **¿Cómo implementamos esta tecnología en un contexto real de combate de incendios?**
 

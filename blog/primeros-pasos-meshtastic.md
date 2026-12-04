@@ -1,4 +1,5 @@
 ---
+date: 2026-01-23
 slug: primeros-pasos-meshtastic
 title: Meshtastic, la tecnología open source para la comunicación a larga distancia (LoRa)
 sidebar_label: Primeros pasos en el mundo Meshtastic
@@ -16,6 +17,8 @@ tags:
 
 ![Logo Meshtastic](https://i0.wp.com/pileupdx.com/wp-content/uploads/2024/04/meshtastic-banner.jpg?resize=1024%2C200&ssl=1)
 ## Introducción
+
+{/* truncate */}
 
 En el combate de incendios forestales y en las operaciones de búsqueda y rescate (SAR), la comunicación es un factor determinante para un accionar eficiente. En zonas de alta montaña o quebradas profundas, las redes celulares son inexistentes y las radios VHF/UHF convencionales suelen fallar debido a la geografía del lugar.
 

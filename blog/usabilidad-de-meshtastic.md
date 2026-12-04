@@ -1,4 +1,5 @@
 ---
+date: 2026-09-03
 slug: usbilidad-de-meshtastic
 title: "¿Qué tan usable es Meshtastic para personas que no provienen del mundo tecnológico?" 
 sidebar_label: "Usabilidad de Meshtastic"
@@ -13,6 +14,8 @@ tags:
 ---
 
 Toda tecnología nueva requiere un proceso de aprendizaje. Sin embargo, algunas herramientas resultan más intuitivas que otras y pueden incorporarse a las tareas cotidianas con mayor facilidad.
+
+{/* truncate */}
 
 Esto nos llevó a plantearnos una pregunta sencilla: **¿qué tan usable es Meshtastic?**
 

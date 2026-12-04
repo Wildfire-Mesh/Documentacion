@@ -1,9 +1,11 @@
 ---
+date: 2025-11-20
 slug: primer-borrador-de-compra
 title: Primer borrador de compra
 authors: [nicopace, MrNetsky]
 tags: [compra]
 ---
+
 ## Productos que elegimos para comprar para validar con la comunidad
 
 El objetivo de esta primera compra es múltiple:

@@ -1,4 +1,5 @@
 ---
+date: 2026-09-01
 slug: flasheo-de-repetidores
 title: "El problema de flashear nodos ubicados en posiciones estratégicas" 
 sidebar_label: "Flasheo de repetidores"
@@ -13,6 +14,8 @@ tags:
 ---
 
 El proceso de actualización del firmware es importante para todos los nodos y, en dispositivos portátiles, suele ser relativamente sencillo de realizar. Sin embargo, la situación cambia cuando hablamos de nodos instalados en puntos estratégicos y elevados con el objetivo de ampliar la cobertura de la red.
+
+{/* truncate */}
 
 Dejar un nodo con la última versión disponible del firmware al momento de instalarlo es relativamente sencillo. El problema aparece cuando necesitamos actualizarlo después de su instalación, ya que acceder físicamente al dispositivo puede requerir desplazarse hasta el lugar donde se encuentra e incluso realizar tareas de ascenso.
 

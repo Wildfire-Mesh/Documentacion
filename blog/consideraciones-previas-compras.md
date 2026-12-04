@@ -1,4 +1,5 @@
 ---
+date: 2026-01-28
 slug: consideraciones-previas-compras
 title: ¿Qué debes saber antes de comprar tu primer dispositivo Meshtastic?
 sidebar_label: Consideraciones técnicas previas a la compra de dispositivos
@@ -9,8 +10,11 @@ authors:
     title: Colaborador
 tags: [dispositivos]
 ---
+
  
 En los últimos años Meshtastic y proyectos similares han ido ganando popularidad, al punto que hoy ya empieza a parecer una tecnología que puede que deje de ser solo para hobbistas. Sin embargo, la amplia variedad de dispositivos disponibles en el mercado, que van desde simples placas de desarrollo hasta productos finales robustos, puede ser abrumadora. Antes de invertir en un nodo, es crucial entender cómo las especificaciones técnicas del hardware ya que afectarán tu experiencia de uso, sea en entornos urbanos densos o en vastas áreas rurales. Esperamos que esta guía te ayude a navegar por las especificaciones más importantes, para que puedas elegir el dispositivo que  se adapte a tu uso.
+
+{/* truncate */}
 
 En esta guía nos centraremos exclusivamente en dispositivos listos para usar, dejando de lado la posibilidad de construir tu nodo por tus propios medios (DIY), ya que esto requiere de conocimientos técnicos más avanzados.
 

@@ -1,4 +1,5 @@
 ---
+date: 2026-01-26
 slug: tipos-de-dispositivos
 title: 'Más alla del tamaño: La guía definitiva para elegir un dispositivo basado en su función'
 sidebar_label: Tipos de dispositivos
@@ -11,8 +12,11 @@ authors:
     title: Colaborador
 tags: [dispositivos]
 ---
+
  
 En un mundo cada vez más dependiente de la infraestructura centralizada, la capacidad de comunicarse fuera de la red (u off-grid) se ha convertido en una necesidad vital. El proyecto Meshtastic, basado en la robusta tecnología de radio LoRa, ofrece precisamente esta solución: una red de malla descentralizada, sin necesidad de Wi-Fi o cobertura celular.
+
+{/* truncate */}
 
 La clave para desplegar y optimizar tu propia red radica en elegir el dispositivo correcto para cada función. La comunidad Meshtastic ha generado una impresionante diversidad de hardware, lo que puede resultar abrumador a la hora de decidir.
 

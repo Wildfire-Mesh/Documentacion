@@ -1,4 +1,5 @@
 ---
+date: 2026-08-31
 slug: guia-meshtastic-combate-contra-el-fuego 
 title: 'Guía de Meshtastic para el combate contra el fuego'
 sidebar_label: 'Guía de Meshtastic'
@@ -11,6 +12,8 @@ tags:
 ---
 
 A partir del trabajo de investigación, las pruebas realizadas y las experiencias compartidas junto a brigadas de combate de incendios forestales, desarrollamos una guía orientada a quienes quieran conocer y comenzar a utilizar Meshtastic en este tipo de contextos.
+
+{/* truncate */}
 
 ## Una guía para comenzar
 

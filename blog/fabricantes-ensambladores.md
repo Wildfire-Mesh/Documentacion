@@ -1,4 +1,5 @@
 ---
+date: 2026-01-28
 slug: fabricantes-ensambladores
 title: 'El ecosistema Meshtastic: Entre los fabricantes de módulos y los ensambladores de dispositivos'
 sidebar_label: Fabricantes y ensambladores de dispositivos
@@ -13,6 +14,8 @@ tags: [dispositivos]
 ---
 
 El ecosistema de dispositivos LoRa enfocado en las comunicaciones descentralizadas se encuentra en un proceso de rápido desarrollo e innovación. En este contexto, la tecnología Meshtastic ha revolucionado la comunicación de largo alcance fuera de la red, permitiendo que pequeños dispositivos de radio LoRa  creen redes de malla descentralizadas y seguras, independientemente de la infraestructura celular o Wi-Fi.
+
+{/* truncate */}
 
 En esta etapa de maduración, hemos identificado a dos actores fundamentales cuya relación define el hardware disponible en el mercado:
 

@@ -1,5 +1,6 @@
 ---
-slug: analisis-primera-compra.md
+date: 2026-05-04
+slug: analisis-primera-compra
 title: 'Análisis de los dispositivos adquiridos en nuestra primera compra'
 sidebar_label: "Análisis de dispositivos"
 authors:
@@ -17,6 +18,8 @@ import TabItem from '@theme/TabItem';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Este artículo se basa en nuestra experiencia personal con los nodos aquí citados, además fueron evaluados en el contexto del uso de un combatiente del fuego. 
+
+{/* truncate */}
 
 Por ende hay nodos que en este contexto, no son óptimos, pero fuera del mismo, puede que sea un gran dispositivo.
 Teniendo esto en cuenta lo que nosotros buscamos es:

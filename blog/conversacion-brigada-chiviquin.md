@@ -1,4 +1,5 @@
 ---
+date: 2026-08-20
 slug: conversacion-brigada-chiviquin
 title: "Una conversación con la Brigada Chiviquín"
 sidebar_label: "Conversación con la Brigada Chiviquín"
@@ -15,6 +16,8 @@ tags:
 ---
 
 En Ñandé creemos que es muy importante identificar las tecnologías necesarias para la comunicación en territorios afectados por incendios a partir de la experiencia de quienes enfrentan este tipo de situaciones todos los días.
+
+{/* truncate */}
 
 Como parte del proceso de investigación del proyecto realizamos una entrevista con integrantes de la [**Brigada Comunitaria Chiviquín**](https://www.instagram.com/brigadachiviquin?igsh=MTJpaGp4Ymd6dWQ5aw==) de Córdoba, Argentina. El objetivo era comprender cómo se comunican durante un incendio forestal, qué herramientas utilizan, cuáles son las principales dificultades que encuentran en el terreno y cómo una red de malla podría integrarse a sus prácticas sin modificar aquello que ya funciona, sino complementarlo.
 

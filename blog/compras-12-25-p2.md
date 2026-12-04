@@ -1,4 +1,5 @@
 ---
+date: 2026-01-28
 slug: compras-12-25-p2
 title: 'Nos fuimos de compras: Finalizando nuestra primera experiencia adquiriendo dispositivos Meshtastic'
 sidebar_label: "Compras 12/2025 - Parte 2"
@@ -19,6 +20,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 :::warning Advertencia
 Esta es la segunda parte de nuestro proceso de nuestra de compras, [<u>acá</u>](/blog/compras-12-25.md) podrás ver cómo inició.
 :::
+
+{/* truncate */}
 
 ## Proceso de recepción de los dispositivos
 

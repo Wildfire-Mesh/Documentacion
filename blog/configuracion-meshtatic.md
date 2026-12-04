@@ -1,4 +1,5 @@
 ---
+date: 2026-05-18
 slug: configuracion-meshtastic
 title: Guía de configuración inicial paso a paso para tu dispositivo Meshtastic
 sidebar_label: Configuración inicial Meshtastic
@@ -21,6 +22,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 :::warning ¡Atención!
 Este artículo fue creado en mayo de 2026. Podés consultar aquí la fecha de su última actualización. Tené en cuenta que Meshtastic evoluciona constantemente, por lo que algunas opciones o procedimientos pueden cambiar con el tiempo.
 :::
+
+{/* truncate */}
 
 En esta sección vas a aprender a configurar tu primer nodo Meshtastic y dejarlo operativo. A lo largo de un proceso simple, vamos a cubrir tres aspectos principales:
 

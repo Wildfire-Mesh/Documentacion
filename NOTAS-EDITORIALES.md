@@ -10,64 +10,58 @@ Este archivo **no se publica**: vive en la raíz del repositorio y Docusaurus no
 
 ## 1. Documentación (`docs/intro.md`)
 
-El texto original se conserva íntegro. Antes de la publicación se agregaron: un enlace al
-repositorio del sitio, un enlace a la guía en PDF y un enlace a las redes sociales.
+**Resuelto 1.1 — Nombre del proyecto y herramientas evaluadas.**
+El texto usa **Ñandé** como nombre del proyecto, con una mención al nombre anterior (WildfireMesh) para
+que quien busque ese nombre llegue al sitio. ATAK ya no está bajo evaluación: se lo menciona brevemente
+como herramienta descartada, con el motivo (Ñandé se orienta a iniciativas de código abierto). CRDT,
+que no está bajo evaluación, se retiró del texto.
 
-**Punto 1.1 — El texto mezcla momentos distintos del proyecto.**
-La página describe ATAK y CRDT como trabajo en curso ("estamos investigando y desarrollando
-activamente"), y en su momento el proyecto se llamaba WildfireMesh. La página actual de
-[Proyecto](/proyecto) marca ATAK y CRDT como exploraciones y Ñandé como nombre vigente.
-Decisión: si el texto de `intro.md` debe actualizarse, con qué redacción.
+**Resuelto 1.2 — Enlaces a nico.today.**
+Se quitaron los enlaces a nico.today. Se conserva la mención de las dos experiencias que se publicaron
+allá ("A visit to rural Tanzania" y "Tracking boats with Meshtastic"), sin enlaces, y quedó un espacio
+reservado para ir sumando los blogs personales de quienes participan del proyecto.
 
-**Punto 1.2 — Aparecen brigadas nombradas.**
+**Pendiente 1.3 — Nombres de brigadas.**
 El texto menciona "Brigada Chiviquín en Unquillo, Córdoba", y también "Sierra de los Padres y Coronel
-Dorrego (Buenos Aires), Unquillo (Córdoba) y El Bolsón (Río Negro)", con un enlace a una experiencia en
-nico.today. El contexto del proyecto pide autorización explícita para publicar nombres, imágenes o logos
-de brigadas. Decisión: mantener los nombres, anonimizarlos o retirarlos.
+Dorrego (Buenos Aires), Unquillo (Córdoba) y El Bolsón (Río Negro)". El contexto del proyecto pide
+autorización explícita para publicar nombres, imágenes o logos de brigadas. Decisión: mantener los
+nombres, anonimizarlos o retirarlos.
 
-**Punto 1.3 — Enlaces a un dominio personal.**
-El texto enlaza tres artículos publicados en `nico.today`. Decisión: si se mantienen, si se sustituyen por
-las entradas propias de la bitácora, o si ese material se traslada al repositorio del proyecto.
+**Pendiente 1.4 — Marcadores de cita.**
+Quedaron los corchetes "[19, 21]" al final de una frase, que son referencias sin destino. Decisión:
+eliminarlos o reemplazarlos por las fuentes que correspondan.
 
 ---
 
 ## 2. Bitácora (`blog/`)
 
-Los 18 artículos se conservan sin modificar. Lo que sigue es sobre los metadatos que los[indexan].
+**Resuelto 2.1 — Fechas explícitas.**
+Los 18 artículos declaran ahora su fecha en el frontmatter. El valor cargado es la fecha de creación del
+archivo en Git, que es la que el sitio ya mostraba: el listado no cambia. Falta que el equipo confirme
+o corrija cada fecha con la de publicación real, que es la única que no puede deducirse del repositorio.
 
-**Punto 2.1 — Ningún artículo tiene fecha de publicación.**
-Verificado: ningún archivo de `blog/` declara `date:` en el frontmatter. Docusaurus, cuando no encuentra
-la fecha, usa la fecha de creación del archivo en Git. Por eso el listado cronológico muestra fechas de
-2026 para artículos cuyo contenido es anterior, y las dos entradas con fecha en el nombre de archivo
-(`2025-10-25-alpa-corral.md` y `2025-11-20-primer-borrador-de-compra.md`) aparecen en 2025.
-Cada artículo debería declarar su fecha real de publicación en el frontmatter.
-Decisión: quién completa esas fechas y con qué criterio (fecha de publicación o de la experiencia).
+**Resuelto 2.2 — URL con extensión.**
+`analisis-primera-compra` ya no expone la dirección `/blog/analisis-primera-compra.md`. La dirección
+anterior sigue respondiendo con una página de reenvío (`static/blog/analisis-primera-compra.md/index.html`).
 
-**Punto 2.2 — Una URL incluye la extensión del archivo.**
-`blog/analisis-primera-compra.md` declara `slug: analisis-primera-compra.md`, de modo que su dirección es
-`/blog/analisis-primera-compra.md`, con `.md` al final, a diferencia de las otras 17 entradas.
-Corregirlo cambia una dirección ya publicada, así que requiere una redirección. Decisión: corregir y
-dejar redirección, o dejarlo como está.
+**Resuelto 2.3 — Etiquetas.**
+La etiqueta `compra` quedó definida en `blog/tags.yml` con su etiqueta legible, su descripción y su
+dirección (`/blog/tags/compras`). El artículo que usaba `Meshtastic` con mayúscula ahora usa `meshtastic`,
+que es la etiqueta que ya existía.
 
-**Punto 2.3 — Dos etiquetas usadas sin definir.**
-Los artículos usan las etiquetas `compra` y `Meshtastic`, que no están declaradas en `blog/tags.yml`.
-Docusaurus genera las páginas igual, pero sin etiqueta legible ni descripción. Decisión: definirlas en
-`tags.yml` o unificar esos artículos con las etiquetas existentes.
-
-**Punto 2.4 — Resúmenes muy extensos en el listado.**
-17 de los 18 artículos no tienen marcador de truncado (`<!-- truncate -->`), así que el listado paginado
-muestra textos larguísimos en lugar de un resumen. Agregar el marcador es una modificación que no altera
-el contenido del artículo, pero conviene decidirlo conscientemente.
+**Resuelto 2.4 — Resúmenes del listado.**
+Los 16 artículos que no lo tenían ahora llevan marcador de truncado después del primer párrafo, así que el
+listado paginado muestra resúmenes cortos en lugar de artículos enteros.
 
 ---
 
 ## 3. Identidad y recursos
 
-**Punto 3.1 — Tarjeta para redes sociales.**
+**Pendiente 3.1 — Tarjeta para redes sociales.**
 El sitio sigue usando `img/wfm_social_card.png`, la tarjeta de Wildfire Mesh, como imagen de compartir.
 Falta una tarjeta de Ñandé (recomendado 1200×630) hecha con el logo y la paleta oficiales.
 
-**Punto 3.2 — Versiones del logo en uso.**
+**Pendiente 3.2 — Versiones del logo en uso.**
 Hoy se usa el símbolo (símbolo + wordmark apilados) en la barra y en el pie. La portada usa la
 ilustración `nande-hero.png`. El manual ofrece versiones del logo adaptadas a fondos verde, crema y
 oscuros, que todavía no se están usando. Decisión: cuáles se usan y dónde.
@@ -77,7 +71,7 @@ oscuros, que todavía no se están usando. Decisión: cuáles se usan y dónde.
 ## 4. Pendientes de definición
 
 - **Casilla de correo institucional.** No existe ninguna dirección publicada en el repositorio, en los
-  recursos de marca ni en la guía. El formulario de contacto funciona aujourd'hui copiando el mensaje al
+  recursos de marca ni en la guía. El formulario de contacto funciona hoy copiando el mensaje al
   portapapeles; con la casilla cargada en `src/components/ContactForm.tsx` (`CORREO_CONTACTO`) abre el
   cliente de correo con el mensaje escrito.
 - **Apoyos y transparencia.** `/transparencia` es hoy un esqueleto: falta definir qué se puede publicar

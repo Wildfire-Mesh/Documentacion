@@ -1,4 +1,5 @@
 ---
+date: 2026-01-28
 slug: compras-12-25
 title: 'Nos fuimos de compras: Nuestra primera experiencia adquiriendo dispositivos Meshtastic'
 sidebar_label: Compras 12/2025 - Parte 1
@@ -10,10 +11,12 @@ authors:
 tags: 
   - dispositivos
   - importacion
-  - Meshtastic
+  - meshtastic
 ---
 
 En el camino hacia la implementación de redes de comunicación descentralizadas para combatientes del fuego, la teoría y la planificación deben dar paso a la acción concreta. Después de un riguroso análisis de las funciones y especificaciones técnicas ideales para nuestros nodos Meshtastic, llegó el momento decisivo: el proceso de adquisición. Esta etapa, aparentemente sencilla, se transformó en una verdadera aventura logística y económica.
+
+{/* truncate */}
 
 Este artículo detalla nuestra primera experiencia de compra de dispositivos Meshtastic a nivel internacional, una inmersión forzosa en la dinámica del e-commerce global. Nuestro objetivo no solo era obtener el hardware necesario para iniciar talleres de formación y pruebas de campo, sino también evaluar los desafíos logísticos que enfrentará cualquier implementador en Argentina. A continuación, desglosamos cuáles fueron los dispositivos elegidos, el intrincado proceso de compra, los variados métodos de envío, los precios finales y los tiempos, tanto estimados como reales, de entrega. Esta guía está diseñada para convertir nuestra curva de aprendizaje en un camino más llano para futuros proyectos.
 
