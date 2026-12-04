@@ -79,7 +79,7 @@ const config: Config = {
           onUntruncatedBlogPosts: 'warn',
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/components.css'],
         },
       } satisfies Preset.Options,
     ],
@@ -92,7 +92,7 @@ const config: Config = {
       title: 'ñandé',
       logo: {
         alt: 'Logo Ñandé',
-        src: 'img/brand/logo-simbolo-color.svg',
+        src: 'img/brand/logo-simbolo-blanco.svg',
       },
       items: [
         {to: '/proyecto', label: 'Proyecto', position: 'left'},

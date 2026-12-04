@@ -1,10 +1,14 @@
 @import '@fontsource-variable/lexend';
 
-/**
-  Century Gothic: cara tipográfica de la construcción del logotipo.
-  Se usa únicamente para el texto de marca en la barra de navegación.
-*/
+/* ==========================================================================
+   Ñandé · sistema de tokens
+   Fuente de verdad: Manual de Marca Ñandé (paleta oficial, tipografías y
+   reglas de combinación de color). Los valores viven acá; los componentes
+   sólo los consumen.
+   ========================================================================== */
 
+/* --- 1. Tipografías del manual ----------------------------------------- */
+/* Century Gothic: se usa exclusivamente en la construcción del logotipo. */
 @font-face {
   font-family: 'Century Gothic';
   src: url('@site/static/fonts/CenturyGothic-Regular.ttf') format('truetype');
@@ -21,61 +25,193 @@
   font-display: swap;
 }
 
-/**
-  Identidad visual de Ñandé
-*/
-
+/* --- 2. Tokens ---------------------------------------------------------- */
 :root {
-  /* Colores oficiales de Ñandé */
+  /* Paleta oficial del manual */
   --nande-red: #d92027;
   --nande-orange: #f09f20;
   --nande-green: #5f7d5c;
   --nande-green-light: #a9bfa5;
   --nande-green-dark: #1f2a1f;
-  --nande-cream: #faf2ea;
+  --nande-crema: #faf2ea;
   --nande-black: #000000;
   --nande-white: #ffffff;
 
-  /* Tipografía */
-  --nande-font: 'Lexend', sans-serif;
+  /* Superficies y líneas: los mismos colores oficiales, derivados por alfa */
+  --nande-linea: rgba(31, 42, 31, 0.14);
+  --nande-linea-fuerte: rgba(31, 42, 31, 0.32);
+  --nande-fondo: #ffffff;
+  --nande-fondo-2: #f4f6f2;
+  --nande-fondo-3: #faf2ea;
+  --nande-superficie-oscura: #1f2a1f;
 
-  /* Integración con Docusaurus / Infima */
-  --ifm-color-primary: var(--nande-green);
-  --ifm-color-primary-dark: var(--nande-green-dark);
-  --ifm-color-primary-darker: var(--nande-green-dark);
-  --ifm-color-primary-darkest: var(--nande-green-dark);
-  --ifm-color-primary-light: var(--nande-green-light);
-  --ifm-color-primary-lighter: var(--nande-green-light);
-  --ifm-color-primary-lightest: var(--nande-cream);
+  /* Tipografía: Lexend es el sistema tipográfico de la marca */
+  --nande-fuente: 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --nande-fuente-marca: 'Century Gothic', var(--nande-fuente);
+  --nande-fuente-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --nande-peso-cuerpo: 400;
+  --nande-peso-destacado: 500;
+  --nande-peso-titulo: 600;
 
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  /* Escala de texto */
+  --nande-texto-xs: 0.75rem;
+  --nande-texto-sm: 0.875rem;
+  --nande-texto-base: 1rem;
+  --nande-texto-lg: 1.125rem;
+  --nande-texto-h4: 1.0625rem;
+  --nande-texto-h3: 1.25rem;
+  --nande-texto-h2: 1.625rem;
+  --nande-texto-h1: 2.25rem;
+  --nande-interlineado: 1.65;
+  --nande-medida: 70ch;
 
-  /* Tipografía global */
-  --ifm-font-family-base: var(--nande-font);
+  /* Espaciado: múltiplos de 4 y 8 */
+  --nande-esp-1: 0.25rem;
+  --nande-esp-2: 0.5rem;
+  --nande-esp-3: 0.75rem;
+  --nande-esp-4: 1rem;
+  --nande-esp-5: 1.5rem;
+  --nande-esp-6: 2rem;
+  --nande-esp-7: 3rem;
+  --nande-esp-8: 4rem;
+  --nande-esp-9: 6rem;
+
+  /* Formas */
+  --nande-radio-sm: 4px;
+  --nande-radio: 8px;
+  --nande-radio-lg: 12px;
+  --nande-radio-pill: 999px;
+  --nande-sombra-1: 0 1px 2px rgba(31, 42, 31, 0.08);
+  --nande-sombra-2: 0 8px 24px rgba(31, 42, 31, 0.12);
+
+  /* Movimiento */
+  --nande-duracion-rapida: 150ms;
+  --nande-duracion: 250ms;
+  --nande-duracion-lenta: 400ms;
+  --nande-entrada: cubic-bezier(0.16, 1, 0.3, 1);
+  --nande-salida: cubic-bezier(0.4, 0, 1, 1);
 }
 
-/**
-  Texto de marca en la barra de navegación: la construcción tipográfica del
-  logotipo se reproduce con Century Gothic.
-*/
-.navbar__title {
-  font-family: 'Century Gothic', var(--nande-font);
-  font-weight: 700;
-  letter-spacing: 0.01em;
+/* --- 3. Mapeo a Infima (Docusaurus) · modo claro ------------------------ */
+:root {
+  --ifm-color-primary: var(--nande-green-dark);
+  --ifm-color-primary-dark: #17201a;
+  --ifm-color-primary-darker: #131a14;
+  --ifm-color-primary-darkest: #0d120e;
+  --ifm-color-primary-light: #2c3a2e;
+  --ifm-color-primary-lighter: #334136;
+  --ifm-color-primary-lightest: #3b4b3e;
+
+  --ifm-background-color: var(--nande-fondo);
+  --ifm-background-surface-color: var(--nande-fondo);
+  --ifm-color-content: var(--nande-green-dark);
+  --ifm-color-content-secondary: #4a534a;
+
+  --ifm-font-family-base: var(--nande-fuente);
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: var(--nande-interlineado);
+  --ifm-font-weight-base: var(--nande-peso-cuerpo);
+  --ifm-font-weight-semibold: var(--nande-peso-titulo);
+  --ifm-heading-font-family: var(--nande-fuente);
+  --ifm-heading-font-weight: var(--nande-peso-titulo);
+  --ifm-heading-line-height: 1.25;
+  --ifm-h1-font-size: var(--nande-texto-h1);
+  --ifm-h2-font-size: var(--nande-texto-h2);
+  --ifm-h3-font-size: var(--nande-texto-h3);
+  --ifm-h4-font-size: var(--nande-texto-h4);
+  --ifm-h5-font-size: var(--nande-texto-base);
+  --ifm-h6-font-size: var(--nande-texto-sm);
+
+  --ifm-navbar-height: 4rem;
+  --ifm-navbar-padding-horizontal: 1rem;
+  --ifm-navbar-background-color: var(--nande-superficie-oscura);
+  --ifm-navbar-link-color: var(--nande-white);
+  --ifm-navbar-link-hover-color: var(--nande-white);
+
+  --ifm-footer-background-color: var(--nande-superficie-oscura);
+  --ifm-footer-color: var(--nande-crema);
+  --ifm-footer-link-color: var(--nande-crema);
+  --ifm-footer-title-color: var(--nande-white);
+
+  --ifm-global-radius: var(--nande-radio);
+  --ifm-global-radius-lg: var(--nande-radio-lg);
+  --ifm-font-family-monospace: var(--nande-fuente-mono);
+  --ifm-code-font-size: 92%;
+  --ifm-transition-fast: var(--nande-duracion-rapida);
+  --ifm-transition-base: var(--nande-duracion);
+  --ifm-transition-slow: var(--nande-duracion-lenta);
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.12);
 }
 
-/**
- * Modo oscuro
- */
-[data-theme='dark'] {
+/* --- 4. Modo oscuro: se define por separado, no derivado del claro ----- */
+html[data-theme='dark'] {
+  --nande-linea: rgba(250, 242, 234, 0.16);
+  --nande-linea-fuerte: rgba(250, 242, 234, 0.38);
+  --nande-fondo: #1f2a1f;
+  --nande-fondo-2: #243026;
+  --nande-fondo-3: #2b3830;
+  --nande-superficie-oscura: #16201a;
+
   --ifm-color-primary: var(--nande-green-light);
-  --ifm-color-primary-dark: var(--nande-green);
-  --ifm-color-primary-darker: var(--nande-green);
-  --ifm-color-primary-darkest: var(--nande-green-dark);
-  --ifm-color-primary-light: var(--nande-cream);
-  --ifm-color-primary-lighter: var(--nande-white);
-  --ifm-color-primary-lightest: var(--nande-white);
+  --ifm-color-primary-dark: #93a994;
+  --ifm-color-primary-darker: #829a84;
+  --ifm-color-primary-darkest: #6b806d;
+  --ifm-color-primary-light: #c6d4c4;
+  --ifm-color-primary-lighter: #d4ded2;
+  --ifm-color-primary-lightest: #e9efe7;
 
-  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.1);
+  --ifm-background-color: var(--nande-fondo);
+  --ifm-background-surface-color: var(--nande-fondo);
+  --ifm-color-emphasis-0: var(--nande-crema);
+  --ifm-color-emphasis-1000: var(--nande-fondo);
+  --ifm-color-content: var(--nande-crema);
+  --ifm-color-content-secondary: #c3ccc0;
+
+  --ifm-navbar-background-color: var(--nande-superficie-oscura);
+  --ifm-footer-background-color: var(--nande-superficie-oscura);
+
+  --docusaurus-highlighted-code-line-bg: rgba(250, 242, 234, 0.14);
+}
+
+/* --- 5. Base ----------------------------------------------------------- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ifm-color-content);
+  font-family: var(--nande-fuente);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Foco visible en todo el sitio: el anillo no se pierde sobre fondos claros
+   ni sobre las superficies oscuras de la marca. */
+:focus-visible {
+  outline: 2px solid var(--nande-green-dark);
+  outline-offset: 2px;
+  border-radius: var(--nande-radio-sm);
+}
+
+html[data-theme='dark'] :focus-visible {
+  outline-color: var(--nande-orange);
+}
+
+.navbar :focus-visible,
+.footer :focus-visible {
+  outline-color: var(--nande-orange);
+}
+
+/* Respeta la preferencia de movimiento reducido del sistema. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
