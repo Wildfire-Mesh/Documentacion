@@ -3,7 +3,7 @@
     "message": "the way back brings us together"
   },
   "homepage.button": {
-    "message": "Learn more... 🧑‍🚒"
+    "message": "See the documentation"
   },
   "theme.ErrorPageContent.title": {
     "message": "This page crashed.",
@@ -332,7 +332,37 @@
     "message": "Technology, community and territory for a safer future against wildfires."
   },
   "homepage.blogButton": {
-    "message": "Explore the logbook 📖"
+    "message": "Explore the logbook"
+  },
+  "homepage.eyebrow": {
+    "message": "Complementary communications for wildfire fighting"
+  },
+  "homepage.title": {
+    "message": "ñandé · the way back brings us together"
+  },
+  "homepage.metaDescription": {
+    "message": "Ñandé strengthens the complementary communications of firefighters with open digital tools: documentation, guides and a logbook of the work with Meshtastic."
+  },
+  "homepage.valores.title": {
+    "message": "What sustains us"
+  },
+  "homepage.accesos.title": {
+    "message": "Where to start"
+  },
+  "homepage.accesos.description": {
+    "message": "Each section answers a different question: who we are, what we know, what we are testing and what is happening."
+  },
+  "homepage.accesos.link": {
+    "message": "See more"
+  },
+  "homepage.cta.title": {
+    "message": "All connected, fighting the fire"
+  },
+  "homepage.cta.description": {
+    "message": "Tell us about an experience, report a problem or join a workshop. Emergency communication improves among the people who use it."
+  },
+  "homepage.cta.button": {
+    "message": "How to take part"
   },
   "theme.IconExternalLink.ariaLabel": {
     "message": "(opens in new tab)",
