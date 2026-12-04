@@ -344,7 +344,7 @@
     "message": "Ñandé strengthens the complementary communications of firefighters with open digital tools: documentation, guides and a logbook of the work with Meshtastic."
   },
   "homepage.valores.title": {
-    "message": "What sustains us"
+    "message": "What we believe in"
   },
   "homepage.accesos.title": {
     "message": "Where to start"
@@ -363,6 +363,72 @@
   },
   "homepage.cta.button": {
     "message": "How to take part"
+  },
+  "contactform.nombre": {
+    "message": "Full name"
+  },
+  "contactform.email": {
+    "message": "Email address"
+  },
+  "contactform.telefono": {
+    "message": "Phone (optional)"
+  },
+  "contactform.motivo": {
+    "message": "Reason"
+  },
+  "contactform.motivo.general": {
+    "message": "General enquiry"
+  },
+  "contactform.motivo.documentacion": {
+    "message": "Documentation and guides"
+  },
+  "contactform.motivo.taller": {
+    "message": "Joining a workshop"
+  },
+  "contactform.motivo.problema": {
+    "message": "Reporting a problem"
+  },
+  "contactform.motivo.colaboracion": {
+    "message": "Collaboration proposal"
+  },
+  "contactform.motivo.otro": {
+    "message": "Other"
+  },
+  "contactform.mensaje": {
+    "message": "Message"
+  },
+  "contactform.verificacion": {
+    "message": "Verification"
+  },
+  "contactform.enviar": {
+    "message": "Send message"
+  },
+  "contactform.nota": {
+    "message": "Fields marked with * are required."
+  },
+  "contactform.exito": {
+    "message": "All set: your message is ready. If your email client opened, it only needs to be sent."
+  },
+  "contactform.copiado": {
+    "message": "We copied your message to the clipboard so you can send it through the channel you prefer."
+  },
+  "contactform.copiado.nota": {
+    "message": "We have not published an institutional email address yet: for now the message goes out through WhatsApp, GitHub or the social networks listed at the bottom of the site."
+  },
+  "contactform.error.resumen": {
+    "message": "Check the marked fields:"
+  },
+  "contactform.error.nombre": {
+    "message": "Tell us your name."
+  },
+  "contactform.error.emailVacio": {
+    "message": "Enter your email address."
+  },
+  "contactform.error.emailFormato": {
+    "message": "Check the email address format."
+  },
+  "contactform.error.mensaje": {
+    "message": "Tell us a little more: at least 20 characters."
   },
   "theme.IconExternalLink.ariaLabel": {
     "message": "(opens in new tab)",

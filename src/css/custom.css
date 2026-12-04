@@ -44,6 +44,8 @@
   --nande-fondo-2: #f4f6f2;
   --nande-fondo-3: #faf2ea;
   --nande-superficie-oscura: #1f2a1f;
+  /* Color de alerta: legible sobre la superficie de cada modo */
+  --nande-alerta: var(--nande-red);
 
   /* Tipografía: Lexend es el sistema tipográfico de la marca */
   --nande-fuente: 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -151,6 +153,7 @@ html[data-theme='dark'] {
   --nande-fondo-2: #243026;
   --nande-fondo-3: #2b3830;
   --nande-superficie-oscura: #16201a;
+  --nande-alerta: var(--nande-orange);
 
   --ifm-color-primary: var(--nande-green-light);
   --ifm-color-primary-dark: #93a994;

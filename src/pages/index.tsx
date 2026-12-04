@@ -71,12 +71,6 @@ const accesos = [
     texto: 'Quiénes sostienen el proyecto y qué se publica sobre el uso de los recursos.',
     to: '/transparencia',
   },
-  {
-    key: 'participacion',
-    titulo: 'Contacto y participación',
-    texto: 'Vías de contacto y formas de colaborar con el proyecto.',
-    to: '/participacion',
-  },
 ];
 
 function Hero(): ReactNode {
@@ -144,7 +138,7 @@ function Hero(): ReactNode {
 function Valores(): ReactNode {
   const titulo = translate({
     id: 'homepage.valores.title',
-    message: 'Qué sustains',
+    message: 'En qué creemos',
   });
 
   return (
