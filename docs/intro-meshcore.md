@@ -1,9 +1,12 @@
 ---
-date: 2026-05-12
+date: 2026-10-27
 slug: intro-meshcore
 title: 'Explorando alternativas LoRa: Primer contacto con MeshCore'
 sidebar_label: "Intro a MeshCore"
-sidebar_position: 7
+sidebar_position: 9
+last_update:
+  date: '2026-10-27'
+  author: Pablo Acosta Cuestas, Nicolas Pace, Agus Las Peñas
 authors: 
   - key: MrNetsky
     title: Autor

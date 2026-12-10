@@ -1,9 +1,12 @@
 ---
-date: 2026-05-18
+date: 2026-09-19
 slug: configuracion-meshtastic
 title: Guía de configuración inicial paso a paso para tu dispositivo Meshtastic
 sidebar_label: Configuración inicial Meshtastic
 sidebar_position: 8
+last_update:
+  date: '2026-09-19'
+  author: Pablo Acosta Cuestas, Nicolas Pace, Agus Las Peñas
 authors:
   - key: MrNetsky
     title: Autor

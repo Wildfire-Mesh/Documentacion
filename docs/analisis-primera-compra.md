@@ -1,9 +1,12 @@
 ---
-date: 2026-05-04
+date: 2026-09-11
 slug: analisis-primera-compra
 title: 'Análisis de los dispositivos adquiridos en nuestra primera compra'
 sidebar_label: "Análisis de dispositivos"
-sidebar_position: 6
+sidebar_position: 7
+last_update:
+  date: '2026-09-11'
+  author: Pablo Acosta Cuestas y Nicolas Pace
 authors:
   - key: MrNetsky
     title: Autor

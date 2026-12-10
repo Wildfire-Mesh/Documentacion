@@ -65,6 +65,15 @@ const config: Config = {
           routeBasePath: '/exploraciones',
           sidebarPath: './sidebars.ts',
           editUrl: EDIT_URL,
+          showLastUpdateTime: true,
+          showLastUpdateAuthor: true,
+          // El índice de la sección abre la lista, pero no aparece como
+          // opción elegible en la barra lateral.
+          sidebarItemsGenerator: ({docs, defaultSidebarItemsGenerator, ...rest}) =>
+            defaultSidebarItemsGenerator({
+              ...rest,
+              docs: docs.filter((doc) => doc.id !== 'index'),
+            }),
         },
         blog: {
           showReadingTime: true,

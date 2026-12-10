@@ -1,9 +1,12 @@
 ---
-date: 2026-09-03
+date: 2026-12-19
 slug: usabilidad-de-meshtastic
 title: "¿Qué tan usable es Meshtastic para personas que no provienen del mundo tecnológico?" 
 sidebar_label: "Usabilidad de Meshtastic"
-sidebar_position: 11
+sidebar_position: 12
+last_update:
+  date: '2026-12-19'
+  author: Pablo Acosta Cuestas y Agus Las Peñas
 authors:
   - key: MrNetsky
     title: Autor

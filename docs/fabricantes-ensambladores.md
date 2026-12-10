@@ -1,9 +1,12 @@
 ---
-date: 2026-01-28
+date: 2026-05-19
 slug: fabricantes-ensambladores
 title: 'El ecosistema Meshtastic: Entre los fabricantes de módulos y los ensambladores de dispositivos'
 sidebar_label: Fabricantes y ensambladores de dispositivos
 sidebar_position: 4
+last_update:
+  date: '2026-05-19'
+  author: Pablo Acosta Cuestas, Nicolas Pace, Agus Las Peñas
 authors:
   - key: MrNetsky
     title: Autor

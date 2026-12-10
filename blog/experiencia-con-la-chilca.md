@@ -1,5 +1,5 @@
 ---
-date: 2026-05-12
+date: 2026-04-20
 slug: experiencia-con-la-chilca
 title: 'Prueba de campo Meshtastic con la brigada La Chilca: Alcance, bosques y desafíos de hardware'
 sidebar_label: Experiencia con La Chilca

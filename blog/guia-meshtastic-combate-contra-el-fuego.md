@@ -1,5 +1,5 @@
 ---
-date: 2026-08-31
+date: 2026-08-20
 slug: guia-meshtastic-combate-contra-el-fuego 
 title: 'Guía de Meshtastic para el combate contra el fuego'
 sidebar_label: 'Guía de Meshtastic'

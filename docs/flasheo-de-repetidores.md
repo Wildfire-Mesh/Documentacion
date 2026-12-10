@@ -1,9 +1,12 @@
 ---
-date: 2026-09-01
+date: 2026-11-11
 slug: flasheo-de-repetidores
 title: "El problema de flashear nodos ubicados en posiciones estratégicas" 
 sidebar_label: "Flasheo de repetidores"
-sidebar_position: 10
+sidebar_position: 11
+last_update:
+  date: '2026-11-11'
+  author: Pablo Acosta Cuestas y Nicolas Pace
 authors:
   - key: MrNetsky
     title: Autor

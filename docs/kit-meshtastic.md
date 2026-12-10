@@ -1,9 +1,12 @@
 ---
-date: 2026-08-28
+date: 2026-11-03
 slug: kit-meshtastic
 title: "¿Cómo implementar Meshtastic en el combate de incendios?"
 sidebar_label: "Kit Meshtastic"
-sidebar_position: 9
+sidebar_position: 10
+last_update:
+  date: '2026-11-03'
+  author: Pablo Acosta Cuestas y Nicolas Pace
 authors:
   - key: MrNetsky
     title: Autor

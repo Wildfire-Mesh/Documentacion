@@ -1,5 +1,5 @@
 ---
-date: 2026-08-20
+date: 2026-08-02
 slug: primer-taller-practico
 title: "Capacitación práctica junto a brigadas de combate del fuego" 
 sidebar_label: "Primer taller dictado por Ñandé"

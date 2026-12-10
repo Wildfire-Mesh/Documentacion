@@ -1,9 +1,12 @@
 ---
-date: 2026-01-23
+date: 2026-07-03
 slug: primeros-pasos-meshtastic
 title: Meshtastic, la tecnología open source para la comunicación a larga distancia (LoRa)
 sidebar_label: Primeros pasos en el mundo Meshtastic
-sidebar_position: 1
+sidebar_position: 6
+last_update:
+  date: '2026-07-03'
+  author: Pablo Acosta Cuestas, Nicolas Pace, Agus Las Peñas
 authors: 
   - key: MrNetsky
     title: Autor

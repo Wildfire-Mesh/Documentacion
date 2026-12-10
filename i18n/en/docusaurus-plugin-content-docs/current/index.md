@@ -5,12 +5,9 @@ description: "The experiments, analysis and materials that came out of the work 
 
 # Explorations
 
-The explorations gather the experiments, the analysis and the materials that came out of the work: how
-something works, what was tested and what is still pending. They are not conclusions: they are the record of
-what we have been looking at, with what came out of it and what is still open.
-
-The original texts are kept unchanged. The team defines the order of this list, and it can be adjusted in
-each file's metadata.
+Here we gather the experiments, the analysis and the materials that came out of the work: how a thing works,
+what was tested and what is still pending. They are not conclusions, they are the record of what we have
+been looking at, with what came out of it and what is still open.
 
 ## First steps
 
@@ -42,11 +39,6 @@ each file's metadata.
 ## Other paths
 
 - **[Exploring low bandwidth, long-range communication ecosystems](/exploraciones/formatos-digitales-de-comunicacion)**
-  — A tour through the formats and protocols of low bandwidth, long-range communication.
+  — A tour through the formats and the protocols of low bandwidth, long-range communication.
 - **[Exploring LoRa alternatives: first contact with MeshCore](/exploraciones/intro-meshcore)**
   — A first look at MeshCore, the LoRa alternative we compare with Meshtastic.
-
-## The logbook
-
-What was not an exploration but a field experience —meetings, workshops and tests— is in the
-[logbook](/bitacora).

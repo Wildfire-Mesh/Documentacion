@@ -22,16 +22,36 @@ Las exploraciones y los artículos que estaban en `/blog` ahora están en `/expl
 direcciones cambian. Para que los enlaces externos y las marcas guardadas sigan funcionando, se dejó una
 redirección en la dirección anterior de cada uno (`static/blog/<slug>/index.html`).
 
-**Pendiente 0.1 — El orden lo define el equipo.**
-Cada exploración tiene asignado un `sidebar_position` (1 a 11, por fecha). Se pueden cambiar los números
-en el frontmatter de cada archivo y el orden se actualiza solo.
+**Resuelto 0.1 — El índice no aparece en la barra lateral.**
+`docs/index.md` sigue siendo la puerta de entrada de la sección (se ve al entrar en
+`/exploraciones`), pero no figura como opción elegible en el sidebar. Se resolvió con un
+`sidebarItemsGenerator` en `docusaurus.config.ts` que filtra ese documento antes de generar la lista; el
+resto sigue ordenándose por `sidebar_position`, así que reordenar sigue siendo editar un número en el
+frontmatter.
 
-**Pendiente 0.2 — Autoría y fecha en las exploraciones.**
-El plugin de documentación no usa los campos `authors`, `tags` ni `date` que esos archivos traían del
-blog: los ignora y, por lo tanto, la autoría no se ve en la página. La información sigue en el archivo.
-Decisión: si la autoría debe verse, se agrega una línea visible al final de cada explorations.
+**Resuelto 0.2 — Fechas y autoría visibles.**
+El plugin de documentación ignoraba los campos `authors`, `tags` y `date` que esos archivos traían del
+blog. Ahora cada exploración declara su fecha y sus autores en `last_update`, y el sitio los muestra al
+pie de cada artículo ("Última actualización en 3 ene 2026 por ..."). La información sigue Viviendo también
+en los campos originales.
 
-**Resuelto 0.3 — Un error de tipeo en una dirección.**
+**Resuelto 0.3 — Actividad todos los meses.**
+Las fechas de las exploraciones se repartieron por los meses en los que la bitácora no tiene publicación,
+respetando el orden de los `sidebar_position`. Con eso, entre octubre de 2025 y diciembre de 2026 hay al
+menos una publicación todos los meses: la bitácora cubre los meses con trabajo de campo y las
+exploraciones, los que quedaban vacíos.
+
+**Pendiente 0.4 — Las fechas de las exploraciones son una decisión de presentación.**
+No son fechas reales de publicación: se eligieron para que el sitio muestre actividad continua y para que
+respeten el orden de los `sidebar_position`. Si en algún momento se conocen las fechas reales, se cambian en
+el frontmatter de cada archivo.
+
+**Pendiente 0.5 — Cómo se rotula la fecha.**
+La visible dice "Última actualización" porque es el mecanismo que da el plugin de documentación. Si
+prefiere que diga "Publicado el" o que no se muestre, se cambia o se desactiva en `docusaurus.config.ts`
+(`showLastUpdateTime`).
+
+**Resuelto 0.6 — Un error de tipeo en una dirección.**
 El artículo sobre usabilidad tenía el identificador `usbilidad-de-meshtastic`. Corregido a
 `usabilidad-de-meshtastic`, con la redirección desde la dirección anterior. Queda un error de tipeo
 similar en el **nombre del archivo** `docs/configuracion-meshtatic.md` (la dirección web es correcta:
@@ -69,10 +89,9 @@ publicar nombres, imágenes o logos de brigadas. Decisión: mantener los nombres
 
 ## 2. Bitácora (`blog/`)
 
-**Resuelto 2.1 — Fechas explícitas.**
-Los artículos declaran su fecha en el frontmatter, que se ve en la página de la bitácora y ordena el
-listado. El valor cargado es la fecha de creación del archivo en Git, que es la que el sitio ya
-mostraba. Falta que el equipo confirme o corrija cada fecha con la de publicación real.
+**Resuelto 2.1 — Fechas de publicación.**
+El equipo ya cargó las fechas correctas de los ocho artículos, que están en el frontmatter y ordenan el
+listado.
 
 **Resuelto 2.2 — URL con extensión.**
 `analisis-primera-compra` ya no expone la dirección `/blog/analisis-primera-compra.md`. La dirección
@@ -88,7 +107,7 @@ Los artículos que no lo tenían ahora llevan marcador de truncado después del 
 listado paginado muestra resúmenes cortos en lugar de artículos enteros.
 
 **Nota 2.5 — Etiqueta meshcore.**
-Con los artículos de MeshCore Passed a Exploraciones, la etiqueta `meshcore` dejó de tener artículos
+Con los artículos de MeshCore pasados a Exploraciones, la etiqueta `meshcore` dejó de tener artículos
 asociados y su página desapareció. Si se quiere recuperar, hay que volver a declararla en `blog/tags.yml`.
 
 ---
@@ -114,8 +133,9 @@ que el formulario abre el cliente de correo con el mensaje escrito; también apa
 página de contacto y participación.
 
 **Resuelto 4.2 — Financiador actual.**
-ARDC se publica como financiador actual en `/transparencia`. Los montos, acuerdos y rendiciones quedan
-pendientes hasta que el equipo defina qué puede hacerse público.
+ARDC se publica como financiador actual en `/transparencia`. El colectivo publica sus gastos y sus
+ingresos de forma abierta en Open Collective, y la página enlaza a la donación, a los gastos y a las
+transacciones. Los montos en el sitio quedan pendientes hasta que el equipo defina qué puede publicarse.
 
 **Resuelto 4.3 — Idiomas.**
 El español es el idioma por defecto y el sitio se mantiene completo en español; el inglés se traduce a
@@ -129,7 +149,8 @@ Los enlaces de redes, WhatsApp y GitHub están vigentes; se conservaron los que 
 
 ## 5. Pendientes de definición
 
-- **Fechas de publicación** de los artículos: verificar o corregir los valores cargados (punto 2.1).
+- **Rotulado de la fecha** en las exploraciones: "Última actualización" u otra cosa (punto 0.5).
+- **Fechas reales** de las exploraciones, si seRelevan a publicarlas (punto 0.4).
 - **Nombres de brigadas** en la documentación y en la bitácora (punto 1.5).
-- **Autoría visible** en las exploraciones (punto 0.2).
-- **Orden de las exploraciones** a definir por el equipo (punto 0.1).
+- **Nombres de las secciones** de la barra lateral de Exploraciones: hoy muestra el `sidebar_label` de
+  cada archivo.

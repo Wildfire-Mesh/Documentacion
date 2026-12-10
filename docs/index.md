@@ -1,16 +1,12 @@
 ---
 title: Exploraciones
+sidebar_position: 1
 description: "Los experimentos, análisis y materiales que surgieron del trabajo con las tecnologías y las brigadas: cómo funcionan, qué se probó y qué quedó pendiente."
 ---
 
 # Exploraciones
 
-Las exploraciones reúnen los experimentos, los análisis y los materiales que surgieron del trabajo: cómo
-funciona una cosa, qué se probó y qué quedó pendiente. No son conclusiones: son el registro de lo que se
-estuvo mirando, con lo que salió y lo que sigue abierto.
-
-Los textos originales se conservan sin cambios. El orden de esta lista lo define el equipo, y se puede
-ajustar en los metadatos de cada archivo.
+Aquí se reúnen los experimentos, los análisis y los materiales que surgieron del trabajo: cómo funciona una algo, qué se probó y qué quedó pendiente. No son conclusiones, son el registro de lo que se estuvo mirando, con lo que salió y lo que sigue abierto.
 
 ## Primeros pasos
 
@@ -46,8 +42,3 @@ ajustar en los metadatos de cada archivo.
   — Un recorrido por los formatos y los protocolos de comunicación de bajo ancho de banda y largo alcance.
 - **[Explorando alternativas LoRa: primer contacto con MeshCore](/exploraciones/intro-meshcore)**
   — Primer vistazo a MeshCore, la alternativa LoRa que comparamos con Meshtastic.
-
-## La bitácora
-
-Lo que no fue una exploración sino una experiencia en el terreno —encuentros, talleres y pruebas de
-campo— está en la [bitácora](/bitacora).

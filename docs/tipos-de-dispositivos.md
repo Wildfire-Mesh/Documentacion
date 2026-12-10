@@ -1,9 +1,12 @@
 ---
-date: 2026-01-26
+date: 2026-05-11
 slug: tipos-de-dispositivos
 title: 'Más alla del tamaño: La guía definitiva para elegir un dispositivo basado en su función'
 sidebar_label: Tipos de dispositivos
-sidebar_position: 2
+sidebar_position: 3
+last_update:
+  date: '2026-05-11'
+  author: Pablo Acosta Cuestas, Nicolas Pace, Agus Las Peñas
 authors: 
   - key: MrNetsky
     title: Autor
