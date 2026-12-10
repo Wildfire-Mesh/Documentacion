@@ -2,7 +2,7 @@
 date: 2026-06-27
 slug: consideraciones-previas-compras
 title: ¿Qué debes saber antes de comprar tu primer dispositivo Meshtastic?
-sidebar_label: Consideraciones técnicas previas a la compra de dispositivos
+sidebar_label: Consideraciones previas a la compra de dispositivos
 sidebar_position: 5
 last_update:
   date: '2026-06-27'

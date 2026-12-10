@@ -67,13 +67,6 @@ const config: Config = {
           editUrl: EDIT_URL,
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
-          // El índice de la sección abre la lista, pero no aparece como
-          // opción elegible en la barra lateral.
-          sidebarItemsGenerator: ({docs, defaultSidebarItemsGenerator, ...rest}) =>
-            defaultSidebarItemsGenerator({
-              ...rest,
-              docs: docs.filter((doc) => doc.id !== 'index'),
-            }),
         },
         blog: {
           showReadingTime: true,
@@ -108,8 +101,7 @@ const config: Config = {
         {to: '/proyecto', label: 'Proyecto', position: 'left'},
         {to: '/recursos', label: 'Recursos', position: 'left'},
         {
-          type: 'docSidebar',
-          sidebarId: 'documentacionSidebar',
+          to: '/exploraciones/',
           label: 'Exploraciones',
           position: 'left',
         },

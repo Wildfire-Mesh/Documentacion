@@ -23,11 +23,13 @@ direcciones cambian. Para que los enlaces externos y las marcas guardadas sigan 
 redirección en la dirección anterior de cada uno (`static/blog/<slug>/index.html`).
 
 **Resuelto 0.1 — El índice no aparece en la barra lateral.**
-`docs/index.md` sigue siendo la puerta de entrada de la sección (se ve al entrar en
-`/exploraciones`), pero no figura como opción elegible en el sidebar. Se resolvió con un
-`sidebarItemsGenerator` en `docusaurus.config.ts` que filtra ese documento antes de generar la lista; el
-resto sigue ordenándose por `sidebar_position`, así que reordenar sigue siendo editar un número en el
-frontmatter.
+`docs/index.md` sigue siendo la puerta de entrada de la sección (se ve al entrar en `/exploraciones`),
+pero no figura como opción elegible en el sidebar. Se resolvió con la convención del plugin de
+documentación: el documento con identificador `index` es el índice de la categoría y queda fuera de la lista,
+mientras la categoría conserva el enlace (`docs/_category_.json`). En la barra de navegación, "Exploraciones"
+es un enlace directo a `/exploraciones/` y queda marcado como activo en todas las páginas de la sección. El
+resto de la lista sigue ordenándose por `sidebar_position`, así que reordenar sigue siendo editar un
+número en el frontmatter.
 
 **Resuelto 0.2 — Fechas y autoría visibles.**
 El plugin de documentación ignoraba los campos `authors`, `tags` y `date` que esos archivos traían del
@@ -150,6 +152,10 @@ Los enlaces de redes, WhatsApp y GitHub están vigentes; se conservaron los que 
 ## 5. Pendientes de definición
 
 - **Rotulado de la fecha** en las exploraciones: "Última actualización" u otra cosa (punto 0.5).
+- **Migas de pan**: el boceto mostraba "Ñandé › Exploraciones" arriba del contenido. El plugin de
+  documentación solo las muestra cuando la página está dentro de una subcarpeta, y mover las exploraciones a
+  una subcarpeta cambiaría sus direcciones (`/exploraciones/exploraciones/...`). Se puede agregar con una
+  ruta propia si el cambio de direcciones es aceptable.
 - **Fechas reales** de las exploraciones, si seRelevan a publicarlas (punto 0.4).
 - **Nombres de brigadas** en la documentación y en la bitácora (punto 1.5).
 - **Nombres de las secciones** de la barra lateral de Exploraciones: hoy muestra el `sidebar_label` de
