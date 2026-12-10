@@ -75,12 +75,12 @@
 
 /* --- Valores ------------------------------------------------------------ */
 .valoresSection {
-  background-color: var(--nande-white);
+  background-color: var(--nande-fondo);
   padding: var(--nande-esp-8) 0;
 }
 
 .sectionTitle {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-h2);
   margin-bottom: var(--nande-esp-5);
 }
@@ -105,14 +105,14 @@
 }
 
 .valorTitulo {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-h4);
   font-weight: 600;
   margin-bottom: var(--nande-esp-1);
 }
 
 .valorTexto {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-sm);
   line-height: 1.55;
   margin: 0;
@@ -120,12 +120,12 @@
 
 /* --- Accesos ------------------------------------------------------------ */
 .accesosSection {
-  background-color: var(--nande-crema);
+  background-color: var(--nande-fondo-3);
   padding: var(--nande-esp-8) 0;
 }
 
 .sectionLead {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-lg);
   line-height: var(--nande-interlineado);
   margin-bottom: var(--nande-esp-6);
@@ -139,7 +139,7 @@
 }
 
 .accesoCard {
-  background-color: var(--nande-white);
+  background-color: var(--nande-fondo);
   border: 1px solid var(--nande-linea);
   border-radius: var(--nande-radio-lg);
   display: flex;
@@ -156,21 +156,21 @@
 }
 
 .accesoTitulo {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-h4);
   font-weight: 600;
   margin: 0;
 }
 
 .accesoTexto {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-sm);
   line-height: 1.55;
   margin: 0 0 var(--nande-esp-2);
 }
 
 .accesoEnlace {
-  color: var(--nande-red);
+  color: var(--nande-alerta);
   font-weight: 600;
   margin-top: auto;
   text-decoration: underline;

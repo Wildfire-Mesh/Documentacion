@@ -86,13 +86,13 @@ const config: Config = {
   ],
 
   themeConfig: {
-    // Replace with your project's social card
-    image: 'img/wfm_social_card.png',
+    // Tarjeta para compartir en redes
+    image: 'img/brand/social-card-nande.png',
     navbar: {
       title: 'ñandé',
       logo: {
         alt: 'Logo Ñandé',
-        src: 'img/brand/logo-simbolo-blanco.svg',
+        src: 'img/brand/logo-simbolo-color.svg',
       },
       items: [
         {to: '/proyecto', label: 'Proyecto', position: 'left'},
@@ -122,6 +122,10 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
+      logo: {
+        alt: 'Ñandé · el camino de regreso nos une',
+        src: 'img/brand/logo-vertical-blanco.svg',
+      },
       links: [
         {
           title: 'Ñandé',
@@ -142,6 +146,10 @@ const config: Config = {
         {
           title: 'Comunidad',
           items: [
+            {
+              label: 'Correo',
+              href: 'mailto:nandelatoficial@gmail.com',
+            },
             {
               label: 'WhatsApp',
               href: 'https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf',

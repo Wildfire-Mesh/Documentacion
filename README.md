@@ -51,6 +51,22 @@ El sitio se publica en GitHub Pages a partir de la rama `main`. El flujo editori
 las secciones institucionales son archivos `.mdx` en `src/pages/`, la documentación vive en `docs/` y la
 bitácora en `blog/`. Las traducciones al inglés se mantienen en `i18n/en/`.
 
+### Agregar un idioma
+
+La arquitectura multilingüe ya está preparada, así que sumar un idioma no requiere rehacer el sitio:
+
+1. Declarar el idioma en `docusaurus.config.ts`, dentro de `i18n.locales` e `i18n.localeConfigs`.
+2. Generar los archivos de traducción de la interfaz:
+   `pnpm docusaurus write-translations --locale <locale>`
+3. Traducir a mano el contenido, que queda en:
+   - interfaz: `i18n/<locale>/code.json` y `i18n/<locale>/docusaurus-theme-classic/`
+   - páginas: `i18n/<locale>/docusaurus-plugin-content-pages/`
+   - documentación: `i18n/<locale>/docusaurus-plugin-content-docs/`
+   - bitácora: `i18n/<locale>/docusaurus-plugin-content-blog/`
+
+Las traducciones son manuales: no hay traducción automática. El español es el idioma por defecto
+(`defaultLocale: 'es'`) y el sitio se mantiene completo en español; el inglés se completa a medida.
+
 ### Si el servidor de desarrollo se cae con un error de rspack
 
 Si `pnpm start` corta con un panic como `ModuleGraphModule ... not found`, la caché de compilación de

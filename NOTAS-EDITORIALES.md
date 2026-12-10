@@ -21,15 +21,15 @@ Se quitaron los enlaces a nico.today. Se conserva la mención de las dos experie
 allá ("A visit to rural Tanzania" y "Tracking boats with Meshtastic"), sin enlaces, y quedó un espacio
 reservado para ir sumando los blogs personales de quienes participan del proyecto.
 
+**Resuelto 1.4 — Marcadores de cita.**
+Los corchetes "[19, 21]" se eliminaron: no había ninguna fuente detrás y quedan como ruido en un texto
+del sitio.
+
 **Pendiente 1.3 — Nombres de brigadas.**
 El texto menciona "Brigada Chiviquín en Unquillo, Córdoba", y también "Sierra de los Padres y Coronel
 Dorrego (Buenos Aires), Unquillo (Córdoba) y El Bolsón (Río Negro)". El contexto del proyecto pide
 autorización explícita para publicar nombres, imágenes o logos de brigadas. Decisión: mantener los
 nombres, anonimizarlos o retirarlos.
-
-**Pendiente 1.4 — Marcadores de cita.**
-Quedaron los corchetes "[19, 21]" al final de una frase, que son referencias sin destino. Decisión:
-eliminarlos o reemplazarlos por las fuentes que correspondan.
 
 ---
 
@@ -57,26 +57,41 @@ listado paginado muestra resúmenes cortos en lugar de artículos enteros.
 
 ## 3. Identidad y recursos
 
-**Pendiente 3.1 — Tarjeta para redes sociales.**
-El sitio sigue usando `img/wfm_social_card.png`, la tarjeta de Wildfire Mesh, como imagen de compartir.
-Falta una tarjeta de Ñandé (recomendado 1200×630) hecha con el logo y la paleta oficiales.
+**Resuelto 3.1 — Tarjeta para redes sociales.**
+Se generó una tarjeta de Ñandé de 1200×630 con el símbolo oficial, la tipografía del logotipo y la paleta
+de marca (`static/img/brand/social-card-nande.png`), y el sitio la usa para los enlaces de compartir.
 
-**Pendiente 3.2 — Versiones del logo en uso.**
-Hoy se usa el símbolo (símbolo + wordmark apilados) en la barra y en el pie. La portada usa la
-ilustración `nande-hero.png`. El manual ofrece versiones del logo adaptadas a fondos verde, crema y
-oscuros, que todavía no se están usando. Decisión: cuáles se usan y dónde.
+**Resuelto 3.2 — Versiones del logo en uso.**
+La barra usa el símbolo en color (`logo-simbolo-color.svg`, equivalente a `Logo-Reducido-Color.png`) y,
+para que ese símbolo se lea, la barra pasó a fondo crema. El pie usa el lockup vertical completo
+(`logo-vertical-blanco.svg`): símbolo, nombre y bajada, en la versión blanca apta para el fondo oscuro.
 
 ---
 
-## 4. Pendientes de definición
+## 4. Decisiones tomadas
 
-- **Casilla de correo institucional.** No existe ninguna dirección publicada en el repositorio, en los
-  recursos de marca ni en la guía. El formulario de contacto funciona hoy copiando el mensaje al
-  portapapeles; con la casilla cargada en `src/components/ContactForm.tsx` (`CORREO_CONTACTO`) abre el
-  cliente de correo con el mensaje escrito.
-- **Apoyos y transparencia.** `/transparencia` es hoy un esqueleto: falta definir qué se puede publicar
-  (incluido el financiador actual) y con qué nivel de detalle, y quién valida cada texto.
-- **Idiomas.** Hoy es español e inglés. Falta decidir los siguientes idiomas y quién revisa las
-  traducciones, que son manuales.
-- **Vías de contacto.** El pie y la página de participación usan los enlaces de redes, WhatsApp y GitHub
-  que estaban en la portada anterior. Conviene confirmar que siguen vigentes.
+**Resuelto 4.1 — Casilla de correo institucional.**
+`nandelatoficial@gmail.com`. Queda cargada en `src/components/ContactForm.tsx` (`CORREO_CONTACTO`), así
+que el formulario abre el cliente de correo con el mensaje escrito; también aparece en el pie y en la
+página de contacto y participación.
+
+**Resuelto 4.2 — Financiador actual.**
+ARDC se publica como financiador actual en `/transparencia`. Los montos, acuerdos y rendiciones quedan
+pendientes hasta que el equipo defina qué puede hacerse público.
+
+**Resuelto 4.3 — Idiomas.**
+El español es el idioma por defecto y el sitio se mantiene completo en español; el inglés se traduce a
+mano y a medida. La arquitectura ya permite sumar idiomas sin rehacer el sitio: el procedimiento está en el
+README, en la sección "Agregar un idioma".
+
+**Resuelto 4.4 — Vías de contacto.**
+Los enlaces de redes, WhatsApp y GitHub están vigentes; se conservaron los que ya usaba la portada.
+
+---
+
+## 5. Pendientes de definición
+
+- **Fechas de publicación de los artículos.** Verificar o corregir los valores cargados (punto 2.1).
+- **Nombres de brigadas** en la documentación (punto 1.3).
+- **Tarjeta social en otros formatos.** La tarjeta de 1200×630 sirve para las plataformas que la toman tal
+  cual; si hace falta una versión para cada red, se puede generar desde el mismo script.

@@ -9,7 +9,7 @@ import styles from './ContactForm.module.css';
  * entrega el mensaje copiado al portapapeles y muestra los canales
  * alternativos. Con una dirección cargada, abre el cliente de correo.
  */
-const CORREO_CONTACTO = '';
+const CORREO_CONTACTO = 'nandelatoficial@gmail.com';
 
 type Valores = {
   nombre: string;

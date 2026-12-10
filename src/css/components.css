@@ -6,9 +6,11 @@
    ========================================================================== */
 
 /* --- Barra de navegación ----------------------------------------------- */
+/* Fondo crema de marca: es lo que permite usar el símbolo en color. */
 .navbar {
+  background-color: var(--nande-crema);
+  border-bottom: 1px solid var(--nande-linea);
   box-shadow: none;
-  border-bottom: 1px solid rgba(250, 242, 234, 0.16);
 }
 
 .navbar__logo {
@@ -19,11 +21,11 @@
   font-family: var(--nande-fuente-marca);
   font-weight: 700;
   letter-spacing: 0.01em;
-  color: var(--nande-white);
+  color: var(--nande-green-dark);
 }
 
 .navbar__link {
-  color: var(--nande-white);
+  color: var(--nande-green-dark);
   text-decoration: none;
   transition: text-decoration-color var(--nande-duracion) var(--nande-entrada);
   text-decoration: underline;
@@ -33,21 +35,21 @@
 
 .navbar__link:hover,
 .navbar__link:focus-visible {
-  color: var(--nande-white);
+  color: var(--nande-green-dark);
   text-decoration: underline;
-  text-decoration-color: var(--nande-orange);
+  text-decoration-color: var(--nande-green);
   text-decoration-thickness: 2px;
 }
 
 .navbar__link--active {
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: var(--nande-orange);
+  text-decoration-color: var(--nande-green-dark);
   text-decoration-thickness: 2px;
 }
 
 .navbar__toggle {
-  color: var(--nande-white);
+  color: var(--nande-green-dark);
 }
 
 .navbar__items {
@@ -77,6 +79,13 @@
   background-color: var(--nande-superficie-oscura);
   color: var(--nande-crema);
   padding: var(--nande-esp-7) 0 var(--nande-esp-5);
+}
+
+/* Lockup vertical de marca: símbolo, nombre y bajada. */
+.footer__logo {
+  height: 7.25rem;
+  margin: 0 auto var(--nande-esp-6);
+  width: auto;
 }
 
 .footer__title {

@@ -126,9 +126,9 @@
 
   --ifm-navbar-height: 4rem;
   --ifm-navbar-padding-horizontal: 1rem;
-  --ifm-navbar-background-color: var(--nande-superficie-oscura);
-  --ifm-navbar-link-color: var(--nande-white);
-  --ifm-navbar-link-hover-color: var(--nande-white);
+  --ifm-navbar-background-color: var(--nande-crema);
+  --ifm-navbar-link-color: var(--nande-green-dark);
+  --ifm-navbar-link-hover-color: var(--nande-green-dark);
 
   --ifm-footer-background-color: var(--nande-superficie-oscura);
   --ifm-footer-color: var(--nande-crema);
@@ -170,7 +170,7 @@ html[data-theme='dark'] {
   --ifm-color-content: var(--nande-crema);
   --ifm-color-content-secondary: #c3ccc0;
 
-  --ifm-navbar-background-color: var(--nande-superficie-oscura);
+  --ifm-navbar-background-color: var(--nande-crema);
   --ifm-footer-background-color: var(--nande-superficie-oscura);
 
   --docusaurus-highlighted-code-line-bg: rgba(250, 242, 234, 0.14);
@@ -199,7 +199,10 @@ html[data-theme='dark'] :focus-visible {
   outline-color: var(--nande-orange);
 }
 
-.navbar :focus-visible,
+.navbar :focus-visible {
+  outline-color: var(--nande-green-dark);
+}
+
 .footer :focus-visible {
   outline-color: var(--nande-orange);
 }

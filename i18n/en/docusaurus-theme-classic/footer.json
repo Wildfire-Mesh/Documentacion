@@ -35,6 +35,10 @@
     "message": "Contact and participation",
     "description": "The label of footer link with label=Contacto y participación linking to /participacion"
   },
+  "link.item.label.Correo": {
+    "message": "Email",
+    "description": "The label of footer link with label=Correo linking to mailto:nandelatoficial@gmail.com"
+  },
   "link.item.label.WhatsApp": {
     "message": "WhatsApp",
     "description": "The label of footer link with label=WhatsApp linking to https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf"
