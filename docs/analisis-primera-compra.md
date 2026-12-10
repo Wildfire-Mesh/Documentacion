@@ -3,6 +3,7 @@ date: 2026-05-04
 slug: analisis-primera-compra
 title: 'Análisis de los dispositivos adquiridos en nuestra primera compra'
 sidebar_label: "Análisis de dispositivos"
+sidebar_position: 6
 authors:
   - key: MrNetsky
     title: Autor
@@ -28,7 +29,7 @@ Teniendo esto en cuenta lo que nosotros buscamos es:
 - Fácil maniobrabilidad, sobre todo con guantes.
 - Independencia del teléfono.
 
-Si te interesa conocer más sobre nuestra primera compra de dispositivo LoRa, podrás ver la [<u>primera</u>](/blog/compras-12-25.md) y [<u>segunda</u>](/blog/compras-12-25-p2.md) parte de nuestro proceso.
+Si te interesa conocer más sobre nuestra primera compra de dispositivo LoRa, podrás ver la [<u>primera</u>](/blog/compras-12-25) y [<u>segunda</u>](/blog/compras-12-25-p2) parte de nuestro proceso.
 
 ## Elecrow
 
@@ -151,7 +152,7 @@ De manera similar que los ThinkNode M1 y M5 Pro, también posee dos versiones de
 
 Creemos que es un aparato que sabe adornar sus faltas, pero son muchas y significativas, por lo que, al menos para el combate contra el fuego, no es de lo más recomendable.
 
-Ya hablando de la marca, no queremos dejar pasar el mal servicio que nos ofrecieron en 2 oportunidades, siendo este el motivo por el cual se tomó la determinación de NO efectuar compras directamente a la marca y por ello adquirimos sus dispositivos a través de un revendedor (Muzi Works). Si te interesa saber más al respecto, [aquí](/blog/compras-12-25-p2.md) podrás ver toda nuestra experiencia con esta marca. Pese a esto la sensación que nos deja es que se sufrió demasiado por un hardware, que quizás, no estuvo a la altura de nuestro sufrimiento. Además mucho del hardware que han creado NO está listo para ser usado y además en su mayoría tiene un ESP32.
+Ya hablando de la marca, no queremos dejar pasar el mal servicio que nos ofrecieron en 2 oportunidades, siendo este el motivo por el cual se tomó la determinación de NO efectuar compras directamente a la marca y por ello adquirimos sus dispositivos a través de un revendedor (Muzi Works). Si te interesa saber más al respecto, [aquí](/blog/compras-12-25-p2) podrás ver toda nuestra experiencia con esta marca. Pese a esto la sensación que nos deja es que se sufrió demasiado por un hardware, que quizás, no estuvo a la altura de nuestro sufrimiento. Además mucho del hardware que han creado NO está listo para ser usado y además en su mayoría tiene un ESP32.
 
 Todos estos sucesos han llevado al desinterés por la marca, no obstante la seguiremos de cerca para ver cuáles son sus avances, pero creemos que están por detrás de marcas como Elecrow o seed studio.
 
@@ -427,7 +428,7 @@ Hablando de la marca, pese a que tenemos un sólo dispositivo, es posiblemente l
 
 El mercado si bien ofrece una cantidad interesante de nodos, bajo nuestra visión actual de lo que un nodo debe poseer, *no hay uno que cumpla con estas expectativas*, pero entendemos que es una tecnología joven, en constante desarrollo y que aún necesita mejoras. No obstante creemos que el WisMesh Tag posiblemente sea el nodo más adecuado en el escenario portable, mientras que el el aspecto de repetidor, el mejor es el SenseCAP Solar Node P1, en su versión base o Pro.
 
-Haciendo un balance de todos los [fabricantes y ensambladores](/blog/fabricantes-ensambladores) creemos que hasta el momento existen dos marcas, seed studio y Elecrow, que están por delante de las demás, seguidos de cerca por RAK, los demás fabricantes no ofrecen grandes cosas, pero en los ensambladores hay movimientos cada vez más interesantes, que seguiremos de cerca.
+Haciendo un balance de todos los [fabricantes y ensambladores](/exploraciones/fabricantes-ensambladores) creemos que hasta el momento existen dos marcas, seed studio y Elecrow, que están por delante de las demás, seguidos de cerca por RAK, los demás fabricantes no ofrecen grandes cosas, pero en los ensambladores hay movimientos cada vez más interesantes, que seguiremos de cerca.
 
 Con respectos a las diferencias entre procesadores ESP32 y nRF52. Creemos que aún faltan pruebas concluyentes pero a grandes rasgos no hay diferencias significativas por las cuales descartar a uno u otro. La eficiencia de la batería de la batería no es lo suficientemente determinante como para ponerlo por encima de los ESP32 y en contrapartida no ofrece cualidades específicas determinantes que lo pongan por encima de los nRF52.
 

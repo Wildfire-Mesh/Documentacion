@@ -3,6 +3,7 @@ date: 2026-01-28
 slug: consideraciones-previas-compras
 title: ¿Qué debes saber antes de comprar tu primer dispositivo Meshtastic?
 sidebar_label: Consideraciones técnicas previas a la compra de dispositivos
+sidebar_position: 3
 authors: 
   - key: MrNetsky
     title: Autor
@@ -37,7 +38,7 @@ Ambos incluyen conexión Bluetooth, necesaria para concetar el dispositivo con e
 Hay otras opciones, pero no encontramos dispositivos terminados con ellas, por lo que quedaron excluidas de esta lista.
 
 :::tip NOTA:
-¿Quieres saber cuales son o qué características conllevan los tipos de dispositivos aquí mencionados? <u> [***Aquí tenemos un artículo donde hablamos de ello***](/blog/tipos-de-dispositivos) </u>
+¿Quieres saber cuales son o qué características conllevan los tipos de dispositivos aquí mencionados? <u> [***Aquí tenemos un artículo donde hablamos de ello***](/exploraciones/tipos-de-dispositivos) </u>
 :::
 
 ### GPS

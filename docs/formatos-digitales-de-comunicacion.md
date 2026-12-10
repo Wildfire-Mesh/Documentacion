@@ -3,6 +3,7 @@ date: 2026-01-28
 slug: formatos-digitales-de-comunicacion
 title: Explorando los ecosistemas de comunicación de bajo ancho de banda y larga distancia
 sidebar_label: Formatos de comunicación digital Off-Grid
+sidebar_position: 5
 authors: 
   - key: MrNetsky
     title: Autor

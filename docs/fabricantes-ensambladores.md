@@ -3,6 +3,7 @@ date: 2026-01-28
 slug: fabricantes-ensambladores
 title: 'El ecosistema Meshtastic: Entre los fabricantes de módulos y los ensambladores de dispositivos'
 sidebar_label: Fabricantes y ensambladores de dispositivos
+sidebar_position: 4
 authors:
   - key: MrNetsky
     title: Autor

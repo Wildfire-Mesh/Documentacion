@@ -22,7 +22,7 @@ Este artículo detalla nuestra primera experiencia de compra de dispositivos Mes
 
 ## ¿Cuáles son y por qué elegimos estos dispositivos?
 
-Nuestro objetivo fue intentar abarcar la mayor cantidad de dispositivos que, a nuestro juicio, los combatientes pueden sacarle partido para poder llevar a cabo talleres de formación y prubas de campo. La elección sobre qué dispositivos se iban a adquirir no fue sencilla, pues hicimos un equilibrio entre la [*función*](/blog/tipos-de-dispositivos) que pueden desempeñar y sus [*especificaciones técnicas*](/blog/consideraciones-previas-compras), sin dejar afuera a ningún fabricante (tenga en cuenta que fabricante y ensamblador NO son lo mismo y [*aquí*](/blog/fabricantes-ensambladores) puede ver la diferencia). 
+Nuestro objetivo fue intentar abarcar la mayor cantidad de dispositivos que, a nuestro juicio, los combatientes pueden sacarle partido para poder llevar a cabo talleres de formación y prubas de campo. La elección sobre qué dispositivos se iban a adquirir no fue sencilla, pues hicimos un equilibrio entre la [*función*](/exploraciones/tipos-de-dispositivos) que pueden desempeñar y sus [*especificaciones técnicas*](/exploraciones/consideraciones-previas-compras), sin dejar afuera a ningún fabricante (tenga en cuenta que fabricante y ensamblador NO son lo mismo y [*aquí*](/exploraciones/fabricantes-ensambladores) puede ver la diferencia). 
 
 Si bien existe una gran cantidad de dispositivos en el mercado, luego de un análisis riguroso, los dispositivos y las cantidades que decidimos adquirir, son las siguientes:
 
@@ -58,7 +58,7 @@ En el caso de del Spec5 Voyager, su compra fue un hecho aún más experimental, 
 
 Se decidió inicialmente conformar un kit de 4 nodos portátiles, 2 tipo tarjeta y 1 nodo fijo. Creemos que es suficiente para una brigada pequeña, al menos en un inicio. No obstante, está sujeto a modificaciones, ya que aún no se realizaron pruebas de campo junto a los combatientes.
 
-Otros factores que influyeron en la decisión fueron la necesidad de testear al menos un dispositivo de cada una de las empresas manufactureras (que si te genera curiosidad saber cuales son [*aquí*](/blog/fabricantes-ensambladores) puedes verlas). También fue de nuestro interés usar distintos lugares de compra (sitio web propietario de la empresa, o sitios externos de reventa, como AliExpress o Amazon) con el fin de conseguir dispositivos en stock, comparar precios, costos(de envío, impuestos o algún otro costo extra), tiempos estimados de llegada, así como tiempos reales y cotejar los diferentes couriers disponibles (FedEx, DHL, UPS, etc.).
+Otros factores que influyeron en la decisión fueron la necesidad de testear al menos un dispositivo de cada una de las empresas manufactureras (que si te genera curiosidad saber cuales son [*aquí*](/exploraciones/fabricantes-ensambladores) puedes verlas). También fue de nuestro interés usar distintos lugares de compra (sitio web propietario de la empresa, o sitios externos de reventa, como AliExpress o Amazon) con el fin de conseguir dispositivos en stock, comparar precios, costos(de envío, impuestos o algún otro costo extra), tiempos estimados de llegada, así como tiempos reales y cotejar los diferentes couriers disponibles (FedEx, DHL, UPS, etc.).
 
 ## Proceso de compra
 
@@ -90,4 +90,4 @@ Nuestra experiencia ha revelado varios puntos críticos para cualquier proyecto 
 
 4. <u>Tiempos reales de entrega:</u> La amplia dispersión en los tiempos de tránsito (desde envíos veloces de Amazon hasta las demoras en warehouses o la falta de fechas estimadas) subraya la necesidad de calendarios de implementación holgados y tolerantes al riesgo.
 
-En conclusión, es una aventura la cual, aún no ha finalizado y nos estaremos viendo de nuevo en la [segunda parte](/blog/compras-12-25-p2.md) de esta experiencia, donde podrá ver los tiempos reales de entrega y demás observaciones pertinentes. ¡Hasta luego!
+En conclusión, es una aventura la cual, aún no ha finalizado y nos estaremos viendo de nuevo en la [segunda parte](/blog/compras-12-25-p2) de esta experiencia, donde podrá ver los tiempos reales de entrega y demás observaciones pertinentes. ¡Hasta luego!

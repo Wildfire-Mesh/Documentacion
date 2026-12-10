@@ -48,10 +48,10 @@ const accesos = [
     to: '/proyecto',
   },
   {
-    key: 'documentacion',
-    titulo: 'Documentación',
-    texto: 'Guías y materiales técnicos para el combate contra el fuego.',
-    to: '/docs/intro',
+    key: 'exploraciones',
+    titulo: 'Exploraciones',
+    texto: 'Los experimentos, análisis y materiales que surgieron del trabajo.',
+    to: '/exploraciones',
   },
   {
     key: 'bitacora',
@@ -93,7 +93,7 @@ function Hero(): ReactNode {
 
   const primaryLabel = translate({
     id: 'homepage.button',
-    message: 'Ver la documentación',
+    message: 'Ver la guía',
   });
 
   const secondaryLabel = translate({
@@ -118,10 +118,10 @@ function Hero(): ReactNode {
           <p className={styles.heroDescription}>{description}</p>
 
           <div className={styles.buttons}>
-            <Link className="button button--primary button--lg" to="/docs/intro">
+            <Link className="button button--primary button--lg" to="/recursos">
               {primaryLabel}
             </Link>
-            <Link className="button button--lg button--secondary" to="/blog">
+            <Link className="button button--lg button--secondary" to="/bitacora">
               {secondaryLabel}
             </Link>
           </div>

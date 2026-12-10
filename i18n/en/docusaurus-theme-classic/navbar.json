@@ -15,6 +15,10 @@
     "message": "Documentation",
     "description": "Navbar item with label Documentación"
   },
+  "item.label.Exploraciones": {
+    "message": "Explorations",
+    "description": "Navbar item with label Exploraciones"
+  },
   "item.label.Bitácora": {
     "message": "Logbook",
     "description": "Navbar item with label Bitácora"

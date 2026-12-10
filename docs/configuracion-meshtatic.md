@@ -3,6 +3,7 @@ date: 2026-05-18
 slug: configuracion-meshtastic
 title: Guía de configuración inicial paso a paso para tu dispositivo Meshtastic
 sidebar_label: Configuración inicial Meshtastic
+sidebar_position: 8
 authors:
   - key: MrNetsky
     title: Autor
@@ -35,7 +36,7 @@ El objetivo es que, en pocos minutos, puedas tener tu nodo funcionando y listo p
 
 ## Obtención de un dispositivo
 
-Existe un gran variedad de dispositivos y el que hayas de elegir dependerá de su [*función*](http:///blog/tipos-de-dispositivos), también hay una gran variedad de [*marcas*](http:///blog/fabricantes-ensambladores) que se dedican al universo Meshtastic. Nosotros no usaremos uno en particular para esta guía porque el proceso es similar para todos.
+Existe un gran variedad de dispositivos y el que hayas de elegir dependerá de su [*función*](http:///exploraciones/tipos-de-dispositivos), también hay una gran variedad de [*marcas*](http:///exploraciones/fabricantes-ensambladores) que se dedican al universo Meshtastic. Nosotros no usaremos uno en particular para esta guía porque el proceso es similar para todos.
 
 ## Conexión
 
@@ -126,7 +127,7 @@ El procedimiento varía según el tipo de hardware del nodo (nRF52 o ESP32). A c
   >
 
 1. Ingresá a la [herramienta de flasheo](https://flasher.meshtastic.org/).
-2. Seleccioná el dispositivo que vas a utilizar. Si no lo encontrás fácilmente, podés filtrar por marca. En caso de dispositivos ensamblados o DIY(ensamblados por uno mismo), deberás identificar el modelo de la placa base (en nuestro blog, podrá identificar qué marcas son [fabricantes y ensambladores*](/blog/fabricantes-ensambladores)). Por ejemplo un Meshnology N37 corresponde a un Wio Tracker L1. Para saber qué placa lleva, lee bien la descripción del dispositivo que vayas a comprar. En nuestro caso particular ya sabíamos qué placa traía, pero como había que armarlo, en la caja que venía la placa también especificaba esta importante información.
+2. Seleccioná el dispositivo que vas a utilizar. Si no lo encontrás fácilmente, podés filtrar por marca. En caso de dispositivos ensamblados o DIY(ensamblados por uno mismo), deberás identificar el modelo de la placa base (en nuestro blog, podrá identificar qué marcas son [fabricantes y ensambladores*](/exploraciones/fabricantes-ensambladores)). Por ejemplo un Meshnology N37 corresponde a un Wio Tracker L1. Para saber qué placa lleva, lee bien la descripción del dispositivo que vayas a comprar. En nuestro caso particular ya sabíamos qué placa traía, pero como había que armarlo, en la caja que venía la placa también especificaba esta importante información.
 3. Seleccioná la versión de firmware.
    - Alpha: inestable
    - Beta: estable  
@@ -236,7 +237,7 @@ Es una interfaz más simple, con menos independecia del teléfono, posee como fu
   >
 
 1. Ingresá a la [herramienta de flasheo](https://flasher.meshtastic.org/)
-2. Seleccioná el dispositivo que vas a utilizar. Si no lo encontrás fácilmente, podés filtrar por marca. En caso de dispositivos ensamblados o DIY(ensamblados por uno mismo), deberás identificar el modelo de la placa base (en nuestro blog, podrá identificar qué marcas son [fabricantes y ensambladores*](/blog/fabricantes-ensambladores)). Por ejemplo un Meshnology N37 corresponde a un Wio Tracker L1. Para saber qué placa lleva, lee bien la descripción del dispositivo que vayas a comprar. En nuestro caso particular ya sabíamos qué placa traía, pero como había que armarlo, en la caja que venía la placa también especificaba esta importante información.
+2. Seleccioná el dispositivo que vas a utilizar. Si no lo encontrás fácilmente, podés filtrar por marca. En caso de dispositivos ensamblados o DIY(ensamblados por uno mismo), deberás identificar el modelo de la placa base (en nuestro blog, podrá identificar qué marcas son [fabricantes y ensambladores*](/exploraciones/fabricantes-ensambladores)). Por ejemplo un Meshnology N37 corresponde a un Wio Tracker L1. Para saber qué placa lleva, lee bien la descripción del dispositivo que vayas a comprar. En nuestro caso particular ya sabíamos qué placa traía, pero como había que armarlo, en la caja que venía la placa también especificaba esta importante información.
 3. Seleccioná la versión de firmware.
    - Alpha: inestable
    - Beta: estable  

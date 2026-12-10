@@ -15,13 +15,13 @@
     "message": "Project",
     "description": "The label of footer link with label=Proyecto linking to /proyecto"
   },
-  "link.item.label.Documentación": {
-    "message": "Documentation",
-    "description": "The label of footer link with label=Documentación linking to /docs/intro"
+  "link.item.label.Exploraciones": {
+    "message": "Explorations",
+    "description": "The label of footer link with label=Exploraciones linking to /exploraciones"
   },
   "link.item.label.Bitácora": {
     "message": "Logbook",
-    "description": "The label of footer link with label=Bitácora linking to /blog"
+    "description": "The label of footer link with label=Bitácora linking to /bitacora"
   },
   "link.item.label.Recursos": {
     "message": "Resources",

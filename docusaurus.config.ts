@@ -62,6 +62,7 @@ const config: Config = {
       'classic',
       {
         docs: {
+          routeBasePath: '/exploraciones',
           sidebarPath: './sidebars.ts',
           editUrl: EDIT_URL,
         },
@@ -96,14 +97,14 @@ const config: Config = {
       },
       items: [
         {to: '/proyecto', label: 'Proyecto', position: 'left'},
+        {to: '/recursos', label: 'Recursos', position: 'left'},
         {
           type: 'docSidebar',
           sidebarId: 'documentacionSidebar',
-          label: 'Documentación',
+          label: 'Exploraciones',
           position: 'left',
         },
         {to: '/bitacora', label: 'Bitácora', position: 'left'},
-        {to: '/recursos', label: 'Recursos', position: 'left'},
         {
           to: '/transparencia',
           label: 'Financiadores y apoyos',
@@ -131,8 +132,8 @@ const config: Config = {
           title: 'Ñandé',
           items: [
             {label: 'Proyecto', to: '/proyecto'},
-            {label: 'Documentación', to: '/docs/intro'},
-            {label: 'Bitácora', to: '/blog'},
+            {label: 'Exploraciones', to: '/exploraciones'},
+            {label: 'Bitácora', to: '/bitacora'},
             {label: 'Recursos', to: '/recursos'},
           ],
         },
@@ -154,7 +155,7 @@ const config: Config = {
               label: 'WhatsApp',
               href: 'https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf',
             },
-            {label: 'GitHub', href: ORGANIZATION_URL},
+            {label: 'GitHub', href: 'https://github.com/Wildfire-Mesh/Documentacion'},
             {
               label: 'Facebook',
               href: 'https://www.facebook.com/profile.php?id=61594265843058',

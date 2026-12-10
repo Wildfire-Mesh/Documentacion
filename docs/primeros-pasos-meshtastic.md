@@ -3,6 +3,7 @@ date: 2026-01-23
 slug: primeros-pasos-meshtastic
 title: Meshtastic, la tecnología open source para la comunicación a larga distancia (LoRa)
 sidebar_label: Primeros pasos en el mundo Meshtastic
+sidebar_position: 1
 authors: 
   - key: MrNetsky
     title: Autor

@@ -3,6 +3,7 @@ date: 2026-09-01
 slug: flasheo-de-repetidores
 title: "El problema de flashear nodos ubicados en posiciones estratégicas" 
 sidebar_label: "Flasheo de repetidores"
+sidebar_position: 10
 authors:
   - key: MrNetsky
     title: Autor

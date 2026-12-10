@@ -18,7 +18,7 @@ tags:
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 :::warning Advertencia
-Esta es la segunda parte de nuestro proceso de nuestra de compras, [<u>acá</u>](/blog/compras-12-25.md) podrás ver cómo inició.
+Esta es la segunda parte de nuestro proceso de nuestra de compras, [<u>acá</u>](/blog/compras-12-25) podrás ver cómo inició.
 :::
 
 {/* truncate */}

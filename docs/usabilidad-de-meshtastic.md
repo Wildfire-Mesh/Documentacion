@@ -1,8 +1,9 @@
 ---
 date: 2026-09-03
-slug: usbilidad-de-meshtastic
+slug: usabilidad-de-meshtastic
 title: "¿Qué tan usable es Meshtastic para personas que no provienen del mundo tecnológico?" 
 sidebar_label: "Usabilidad de Meshtastic"
+sidebar_position: 11
 authors:
   - key: MrNetsky
     title: Autor

@@ -3,6 +3,7 @@ date: 2026-08-28
 slug: kit-meshtastic
 title: "¿Cómo implementar Meshtastic en el combate de incendios?"
 sidebar_label: "Kit Meshtastic"
+sidebar_position: 9
 authors:
   - key: MrNetsky
     title: Autor

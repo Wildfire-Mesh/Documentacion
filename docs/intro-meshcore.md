@@ -3,6 +3,7 @@ date: 2026-05-12
 slug: intro-meshcore
 title: 'Explorando alternativas LoRa: Primer contacto con MeshCore'
 sidebar_label: "Intro a MeshCore"
+sidebar_position: 7
 authors: 
   - key: MrNetsky
     title: Autor
@@ -18,7 +19,7 @@ tags:
 
 ##  ¿Qué es MeshCore? ¿Y qué relación tiene con Meshtastic?
 
-Si bien algo ya hemos mencionado en un [*artículo anterior*](/blog/formatos-digitales-de-comunicacion), lo mencionaremos nuevamente: MeshCore es un sistema multiplataforma que permite comunicaciones off-grid (fuera de la red) basadas en texto, mediante hardware de radio LoRa (Long Range). Similar a Meshtastic hasta el momento, pero... ¿Qué los diferencia?
+Si bien algo ya hemos mencionado en un [*artículo anterior*](/exploraciones/formatos-digitales-de-comunicacion), lo mencionaremos nuevamente: MeshCore es un sistema multiplataforma que permite comunicaciones off-grid (fuera de la red) basadas en texto, mediante hardware de radio LoRa (Long Range). Similar a Meshtastic hasta el momento, pero... ¿Qué los diferencia?
 
 {/* truncate */}
 
