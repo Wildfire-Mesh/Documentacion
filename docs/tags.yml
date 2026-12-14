@@ -1,0 +1,26 @@
+# Temas de las exploraciones
+#
+# Registro de las etiquetas que usan los archivos de docs/. El plugin de
+# documentación no lee este archivo: las etiquetas se conservan en el
+# frontmatter de cada exploración y este archivo las documenta para poder
+# mantener el listado al día.
+
+dispositivos:
+  label: "Hardware y clientes Meshtastic"
+  description: "Experiencias y análisis técnico y operativo de los dispositivos que conforman el ecosistema Meshtastic."
+
+meshtastic:
+  label: "Meshtastic"
+  description: "Guías, configuraciones y despliegue de nodos utilizando el protocolo Meshtastic para redes de radio de largo alcance."
+
+importacion:
+  label: "Importación de equipamiento"
+  description: "Experiencias comprando hardware Meshtastic en el exterior (USA/China)."
+
+meshcore:
+  label: "MeshCore"
+  description: "Artículos técnicos sobre esta tecnología y su implementación."
+
+bitacora:
+  label: "Bitácora de campo"
+  description: "Relatos y datos obtenidos durante operativos y pruebas reales en el terreno."

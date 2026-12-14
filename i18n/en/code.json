@@ -430,6 +430,15 @@
   "contactform.error.mensaje": {
     "message": "Tell us a little more: at least 20 characters."
   },
+  "nande.published.atDateBy": {
+    "message": "Published{atDate}{byUser}"
+  },
+  "nande.published.atDate": {
+    "message": " on {date}"
+  },
+  "nande.published.byUser": {
+    "message": " by {user}"
+  },
   "theme.IconExternalLink.ariaLabel": {
     "message": "(opens in new tab)",
     "description": "The ARIA label for the external link icon"

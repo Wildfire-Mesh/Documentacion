@@ -48,10 +48,12 @@ No son fechas reales de publicación: se eligieron para que el sitio muestre act
 respeten el orden de los `sidebar_position`. Si en algún momento se conocen las fechas reales, se cambian en
 el frontmatter de cada archivo.
 
-**Pendiente 0.5 — Cómo se rotula la fecha.**
-La visible dice "Última actualización" porque es el mecanismo que da el plugin de documentación. Si
-prefiere que diga "Publicado el" o que no se muestre, se cambia o se desactiva en `docusaurus.config.ts`
-(`showLastUpdateTime`).
+**Resuelto 0.5 — La fecha visible es la de publicación.**
+Los artículos no se actualizan una vez publicados, así que la línea al pie de cada exploración dice
+"Publicado el <fecha> por <autores>" (en inglés, "Published on ... by ..."). Se resuelve con un componente
+propio (`src/theme/LastUpdated/index.tsx`) y el dato sigue viviendo en el `last_update` del frontmatter.
+La guía de Meshtastic, en cambio, sí se mantiene actualizada, y por eso lleva su propio apartado de
+"Última actualización" con la fecha de la última revisión del material (21 de octubre de 2026).
 
 **Resuelto 0.6 — Un error de tipeo en una dirección.**
 El artículo sobre usabilidad tenía el identificador `usbilidad-de-meshtastic`. Corregido a
@@ -82,10 +84,10 @@ reservado para ir sumando los blogs personales de quienes participan del proyect
 Los corchetes "[19, 21]" se eliminaron: no había ninguna fuente detrás y quedan como ruido en un texto
 del sitio.
 
-**Pendiente 1.5 — Nombres de brigadas.**
-El texto de proyecto menciona "las brigadas Inchín, La Chilca y Chiviquín", y los artículos de la bitácora
-nombran a la brigada Chiviquín y a La Chilca. El contexto del proyecto pide autorización explícita para
-publicar nombres, imágenes o logos de brigadas. Decisión: mantener los nombres, anonimizarlos o retirarlos.
+**Resuelto 1.5 — Nombres de brigadas.**
+Las brigadas autorizaron nombrarles en los artículos de la bitácora, así que ahí se mantienen. En el resto
+del sitio no se mencionan: se quitaron de la página de Proyecto y de la exploración del kit. Cuando cada
+brigada autorice, se puede sumar su logo y su apoyo en otras secciones.
 
 ---
 
@@ -108,9 +110,16 @@ que es la etiqueta que ya existía.
 Los artículos que no lo tenían ahora llevan marcador de truncado después del primer párrafo, así que el
 listado paginado muestra resúmenes cortos en lugar de artículos enteros.
 
-**Nota 2.5 — Etiqueta meshcore.**
-Con los artículos de MeshCore pasados a Exploraciones, la etiqueta `meshcore` dejó de tener artículos
-asociados y su página desapareció. Si se quiere recuperar, hay que volver a declararla en `blog/tags.yml`.
+**Resuelto 2.5 — Etiquetas según el contenido de cada sección.**
+`blog/tags.yml` quedó con las cinco etiquetas que usan los artículos de la bitácora (la de `meshcore` se
+quitó porque no le queda ningún artículo). Se creó `docs/tags.yml` con las cinco que usan las
+exploraciones. Ojo: el plugin de documentación no consume los tags, así que ese archivo es un registro
+para mantener el listado al día.
+
+**Resuelto 2.6 — La bitácora muestra los artículos al costado.**
+La página de la bitácora tiene una columna lateral con los ocho artículos y su fecha de publicación. La
+lista se genera sola desde el frontmatter de `blog/*.md` (script `scripts/sync-articulos.mjs`, que se
+ejecuta antes de cada build y al arrancar el servidor), así que no hay que mantenerla a mano.
 
 ---
 
@@ -160,3 +169,8 @@ Los enlaces de redes, WhatsApp y GitHub están vigentes; se conservaron los que 
 - **Nombres de brigadas** en la documentación y en la bitácora (punto 1.5).
 - **Nombres de las secciones** de la barra lateral de Exploraciones: hoy muestra el `sidebar_label` de
   cada archivo.
+- **Temas de las exploraciones**: las etiquetas están en el frontmatter y registradas en `docs/tags.yml`,
+  pero el plugin no las muestra. Si querés verlas en cada exploración, se puede sumar una línea de
+  "Temas" con el mismo mecanismo de la fecha.
+- **Fechas de la lista de /bitacora**: la lista del cuerpo de la página se mantiene a mano; la barra
+  lateral se genera sola.

@@ -99,13 +99,16 @@ const config: Config = {
       },
       items: [
         {to: '/proyecto', label: 'Proyecto', position: 'left'},
-        {to: '/recursos', label: 'Recursos', position: 'left'},
         {
-          to: '/exploraciones/',
-          label: 'Exploraciones',
+          type: 'dropdown',
+          label: 'Recursos',
           position: 'left',
+          items: [
+            {to: '/recursos', label: 'Recursos'},
+            {to: '/exploraciones/', label: 'Exploraciones'},
+            {to: '/bitacora', label: 'Bitácora'},
+          ],
         },
-        {to: '/bitacora', label: 'Bitácora', position: 'left'},
         {
           to: '/transparencia',
           label: 'Financiadores y apoyos',
