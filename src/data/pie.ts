@@ -13,15 +13,13 @@ export const pieSecciones: ItemPie[] = [
   {label: 'Proyecto', to: '/proyecto'},
   {label: 'Exploraciones', to: '/exploraciones/'},
   {label: 'Bitácora', to: '/bitacora'},
-  {label: 'Recursos', to: '/recursos'},
   {label: 'Financiadores y apoyos', to: '/transparencia'},
-  {label: 'Contacto y participación', to: '/participacion'},
 ];
 
 export const pieComunidad: ItemPie[] = [
   {label: 'Correo', href: 'mailto:nandelatoficial@gmail.com'},
-  {label: 'WhatsApp', href: 'https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf'},
   {label: 'GitHub', href: 'https://github.com/Wildfire-Mesh/Documentacion'},
+  {label: 'WhatsApp', href: 'https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf'},
   {label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61594265843058'},
   {label: 'X', href: 'https://x.com/nandelatok'},
   {label: 'Instagram', href: 'https://www.instagram.com/nandelatok/'},

@@ -8,26 +8,26 @@
   align-items: center;
   display: flex;
   flex-wrap: wrap;
-  gap: var(--nande-esp-5) var(--nande-esp-6);
+  gap: var(--nande-esp-4) var(--nande-esp-6);
   justify-content: space-between;
 }
 
 .marca {
   align-items: center;
   display: flex;
-  gap: var(--nande-esp-3);
+  gap: var(--nande-esp-4);
 }
 
 .simbolo {
   display: block;
-  height: 2.75rem;
-  width: 2.75rem;
+  height: 3.5rem;
+  width: 3.5rem;
 }
 
 .nombre {
   color: var(--nande-white);
   font-family: var(--nande-fuente-marca);
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.1;
   margin: 0;
@@ -35,29 +35,11 @@
 
 .bajada {
   color: var(--nande-green-light);
-  font-size: var(--nande-texto-xs);
-  margin: 0.15rem 0 0;
-}
-
-.enlaces {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--nande-esp-2) var(--nande-esp-4);
-}
-
-.enlaces a {
-  color: var(--nande-crema);
   font-size: var(--nande-texto-sm);
-  text-decoration: none;
+  margin: 0.2rem 0 0;
 }
 
-.enlaces a:hover,
-.enlaces a:focus-visible {
-  color: var(--nande-white);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
+/* --- Comunidad ---------------------------------------------------------- */
 .comunidad {
   align-items: center;
   display: flex;
@@ -80,31 +62,41 @@
   color: var(--nande-white);
 }
 
-.enlaceDirecto {
-  color: var(--nande-green-light);
+/* --- Secciones, en una línea centrada ----------------------------------- */
+.enlaces {
+  border-top: 2px solid var(--nande-orange);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-2) var(--nande-esp-6);
+  justify-content: center;
+  margin-top: var(--nande-esp-5);
+  padding-top: var(--nande-esp-4);
+}
+
+.enlaces a {
+  color: var(--nande-crema);
   font-size: var(--nande-texto-sm);
-  padding: var(--nande-esp-2);
   text-decoration: none;
 }
 
-.enlaceDirecto:hover,
-.enlaceDirecto:focus-visible {
+.enlaces a:hover,
+.enlaces a:focus-visible {
   color: var(--nande-white);
   text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration-color: var(--nande-orange);
+  text-underline-offset: 4px;
 }
 
+/* --- Créditos ------------------------------------------------------------ */
 .pie {
   align-items: center;
-  border-top: 1px solid rgba(250, 242, 234, 0.16);
   color: var(--nande-green-light);
   display: flex;
   flex-wrap: wrap;
   font-size: var(--nande-texto-xs);
   gap: var(--nande-esp-2) var(--nande-esp-4);
   justify-content: space-between;
-  margin-top: var(--nande-esp-5);
-  padding-top: var(--nande-esp-3);
+  margin-top: var(--nande-esp-4);
 }
 
 .pie p {
@@ -119,5 +111,9 @@
   .fila {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .enlaces {
+    justify-content: flex-start;
   }
 }

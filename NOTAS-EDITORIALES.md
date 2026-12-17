@@ -179,11 +179,16 @@ README, en la sección "Agregar un idioma".
 Los enlaces de redes, WhatsApp y GitHub están vigentes; se conservaron los que ya usaba la portada.
 
 **Resuelto 4.5 — Pie de página compacto.**
-El pie pasó de un bloque alto con el logo vertical y tres columnas a una sola línea: la marca (símbolo,
-nombre y bajada) a la izquierda, las secciones del sitio en el centro y la comunidad con iconos a la
-derecha; debajo, una línea fina con el copyright y el crédito de Docusaurus. El contenido del pie vive en
-`src/data/pie.ts`, que es la única fuente y alimenta tanto la configuración como el componente del pie.
-El estado anterior quedó guardado en la etiqueta `footer-actual-2026-12-17`.
+El pie pasó de un bloque alto con el logo vertical y tres columnas a tres líneas: arriba la marca (símbolo
+más grande, nombre y bajada) con la comunidad en iconos a la derecha; en el medio, las secciones del sitio
+en una línea centrada sobre un filete naranja; abajo, el copyright y el crédito de Docusaurus. El contenido
+del pie vive en `src/data/pie.ts`, que es la única fuente y alimenta tanto la configuración como el
+componente del pie. El estado anterior quedó guardado en la etiqueta `footer-actual-2026-12-17`.
+
+**Pendiente 4.6 — La página de contacto y participación quedó fuera del pie.**
+Se quitó del pie porque la portada ya ofrece "Cómo participar" y porque "Recursos" queda representado por
+Exploraciones y Bitácora. Con eso, la única puerta permanente a `/participacion` es el llamado de la
+portada: si conviene, se vuelve a sumar el enlace en `src/data/pie.ts`.
 
 ---
 
