@@ -1,26 +1,41 @@
 /**
- * CSS específico de la página de inicio
- * Todos los valores provienen de los tokens de src/css/custom.css
+ * CSS de la página de inicio.
+ * Todos los valores vienen de los tokens de src/css/custom.css.
  */
 
+/* Textura de anillos concéntricos: la del símbolo de Ñandé. */
+.anillos {
+  background-image: repeating-radial-gradient(
+      circle at 16% 24%,
+      rgba(169, 191, 165, 0.1) 0 1px,
+      transparent 1px 34px
+    ),
+    repeating-radial-gradient(
+      circle at 84% 76%,
+      rgba(169, 191, 165, 0.08) 0 1px,
+      transparent 1px 46px
+    );
+}
+
+/* --- Hero ---------------------------------------------------------------- */
 .hero {
   background-color: var(--nande-crema);
   color: var(--nande-green-dark);
-  padding: var(--nande-esp-8) 0 var(--nande-esp-7);
+  padding: var(--nande-esp-8) 0;
 }
 
-.heroContent {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+.heroContenido {
   align-items: center;
+  display: grid;
   gap: var(--nande-esp-7);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
 }
 
-.heroText {
+.heroTexto {
   max-width: 34rem;
 }
 
-.eyebrow {
+.heroAntetitulo {
   color: var(--nande-red);
   font-size: var(--nande-texto-sm);
   font-weight: 600;
@@ -29,177 +44,311 @@
   text-transform: uppercase;
 }
 
-.heroTitle {
-  font-family: var(--nande-fuente-marca);
-  font-size: 4rem;
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1.05;
-  margin-bottom: var(--nande-esp-2);
-}
-
-.heroTagline {
-  color: var(--nande-green-dark);
-  font-size: 1.5rem;
-  font-weight: 500;
-  line-height: 1.3;
+.heroTitular {
+  font-size: clamp(2.5rem, 5.5vw, 3.75rem);
+  letter-spacing: -0.02em;
+  line-height: 1.08;
   margin-bottom: var(--nande-esp-4);
 }
 
-.heroDescription {
-  color: var(--nande-green-dark);
+.heroBajada {
   font-size: var(--nande-texto-lg);
   line-height: var(--nande-interlineado);
   margin-bottom: var(--nande-esp-5);
   max-width: var(--nande-medida);
 }
 
-.buttons {
+.heroBotones {
   display: flex;
   flex-wrap: wrap;
   gap: var(--nande-esp-3);
 }
 
-/* La ilustración se muestra completa: el archivo es una pieza con
-   encuadre propio y no se recorta ni se deforma. */
-.heroVisual {
-  display: flex;
-  align-items: center;
+.heroNota {
+  border-left: 2px solid var(--nande-green);
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  margin-top: var(--nande-esp-5);
+  max-width: 34rem;
+  padding-left: var(--nande-esp-3);
 }
 
-.heroVisual img {
+.heroPanel {
+  align-items: center;
+  background-color: var(--nande-green-dark);
+  border-radius: var(--nande-radio-lg);
+  display: flex;
+  justify-content: center;
+  padding: var(--nande-esp-7) var(--nande-esp-5);
+}
+
+.heroLockup {
   display: block;
   height: auto;
-  width: 100%;
+  max-width: 100%;
+  width: 220px;
 }
 
-/* --- Valores ------------------------------------------------------------ */
-.valoresSection {
-  background-color: var(--nande-fondo);
-  padding: var(--nande-esp-8) 0;
+/* --- Contadores ----------------------------------------------------------- */
+.contadoresSeccion {
+  background-color: var(--nande-green-dark);
+  color: var(--nande-crema);
+  padding: var(--nande-esp-6) 0;
 }
 
-.sectionTitle {
-  color: var(--ifm-color-content);
-  font-size: var(--nande-texto-h2);
-  margin-bottom: var(--nande-esp-5);
+.contadoresSeccion {
+  background-image: repeating-radial-gradient(
+    circle at 12% 30%,
+    rgba(169, 191, 165, 0.1) 0 1px,
+    transparent 1px 30px
+  );
 }
 
-.valoresGrid {
+.contadores {
   display: grid;
   gap: var(--nande-esp-5);
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
-.valorItem {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--nande-esp-3);
+.contador {
+  border-left: 2px solid var(--nande-orange);
+  padding-left: var(--nande-esp-3);
 }
 
-.valorIcon {
-  color: var(--nande-green);
-  flex: none;
-  height: 2rem;
-  width: 2rem;
-}
-
-.valorTitulo {
-  color: var(--ifm-color-content);
-  font-size: var(--nande-texto-h4);
+.contadorValor {
+  color: var(--nande-white);
+  display: block;
+  font-size: 2.25rem;
   font-weight: 600;
-  margin-bottom: var(--nande-esp-1);
+  line-height: 1.1;
 }
 
-.valorTexto {
-  color: var(--ifm-color-content);
+.contadorEtiqueta {
+  color: var(--nande-green-light);
+  display: block;
   font-size: var(--nande-texto-sm);
-  line-height: 1.55;
-  margin: 0;
+  margin-top: 0.15rem;
 }
 
-/* --- Accesos ------------------------------------------------------------ */
-.accesosSection {
-  background-color: var(--nande-fondo-3);
+/* --- Qué hacemos --------------------------------------------------------- */
+.hacemosSeccion {
+  background-color: var(--nande-white);
   padding: var(--nande-esp-8) 0;
 }
 
-.sectionLead {
-  color: var(--ifm-color-content);
-  font-size: var(--nande-texto-lg);
-  line-height: var(--nande-interlineado);
-  margin-bottom: var(--nande-esp-6);
-  max-width: var(--nande-medida);
+.tituloSeccion {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h2);
+  margin-bottom: var(--nande-esp-5);
 }
 
-.accesosGrid {
+.hacemosGrilla {
   display: grid;
-  gap: var(--nande-esp-4);
+  gap: var(--nande-esp-5);
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.accesoCard {
-  background-color: var(--nande-fondo);
+.hacemosItem {
   border: 1px solid var(--nande-linea);
   border-radius: var(--nande-radio-lg);
-  display: flex;
-  flex-direction: column;
-  gap: var(--nande-esp-2);
   padding: var(--nande-esp-5);
-  transition: border-color var(--nande-duracion) var(--nande-entrada),
-    box-shadow var(--nande-duracion) var(--nande-entrada);
 }
 
-.accesoCard:hover {
-  border-color: var(--nande-linea-fuerte);
-  box-shadow: var(--nande-sombra-2);
+.hacemosIcono {
+  color: var(--nande-green);
+  height: 2.5rem;
+  margin-bottom: var(--nande-esp-3);
+  width: 2.5rem;
 }
 
-.accesoTitulo {
-  color: var(--ifm-color-content);
+.hacemosTitulo {
+  color: var(--nande-green-dark);
   font-size: var(--nande-texto-h4);
   font-weight: 600;
+  margin-bottom: var(--nande-esp-2);
+}
+
+.hacemosTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
   margin: 0;
 }
 
-.accesoTexto {
-  color: var(--ifm-color-content);
-  font-size: var(--nande-texto-sm);
-  line-height: 1.55;
-  margin: 0 0 var(--nande-esp-2);
-}
-
-.accesoEnlace {
-  color: var(--nande-alerta);
-  font-weight: 600;
-  margin-top: auto;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  width: fit-content;
-}
-
-.accesoEnlace:hover {
-  text-decoration-thickness: 2px;
-}
-
-/* --- Cierre ------------------------------------------------------------- */
-.ctaSection {
+/* --- Lo que estamos explorando ------------------------------------------- */
+.explorandoSeccion {
   background-color: var(--nande-green-dark);
   color: var(--nande-crema);
   padding: var(--nande-esp-8) 0;
 }
 
-.ctaContent {
+.explorandoSeccion {
+  background-image: repeating-radial-gradient(
+      circle at 86% 18%,
+      rgba(169, 191, 165, 0.12) 0 1px,
+      transparent 1px 38px
+    ),
+    repeating-radial-gradient(
+      circle at 8% 86%,
+      rgba(169, 191, 165, 0.08) 0 1px,
+      transparent 1px 52px
+    );
+}
+
+.tituloSeccionClaro {
+  color: var(--nande-white);
+  font-size: var(--nande-texto-h2);
+  margin-bottom: var(--nande-esp-3);
+}
+
+.explorandoBajada {
+  color: var(--nande-green-light);
+  font-size: var(--nande-texto-lg);
+  margin-bottom: var(--nande-esp-5);
+  max-width: var(--nande-medida);
+}
+
+.explorandoGrilla {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.explorandoItem {
+  background-color: rgba(250, 242, 234, 0.06);
+  border: 1px solid rgba(169, 191, 165, 0.28);
+  border-radius: var(--nande-radio-lg);
+  padding: var(--nande-esp-4);
+}
+
+.explorandoEstado {
+  color: var(--nande-orange);
+  display: inline-block;
+  font-size: var(--nande-texto-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--nande-esp-2);
+  text-transform: uppercase;
+}
+
+.explorandoTitulo {
+  color: var(--nande-white);
+  font-size: var(--nande-texto-h4);
+  font-weight: 600;
+  margin-bottom: var(--nande-esp-2);
+}
+
+.explorandoTexto {
+  color: var(--nande-green-light);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- El trabajo en el terreno --------------------------------------------- */
+.galeriaSeccion {
+  background-color: var(--nande-crema);
+  padding: var(--nande-esp-8) 0;
+}
+
+.galeria {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.galeriaItem {
+  margin: 0;
+}
+
+.galeriaImagen {
+  border-radius: var(--nande-radio-lg);
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.galeriaPie {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-sm);
+  margin-top: var(--nande-esp-2);
+}
+
+/* --- Por dónde empezar ---------------------------------------------------- */
+.puertasSeccion {
+  background-color: var(--nande-white);
+  padding: var(--nande-esp-8) 0;
+}
+
+.puertasGrilla {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.puerta {
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  color: var(--nande-green-dark);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-2);
+  padding: var(--nande-esp-5);
+  text-decoration: none;
+  transition: border-color var(--nande-duracion) var(--nande-entrada),
+    box-shadow var(--nande-duracion) var(--nande-entrada);
+}
+
+.puerta:hover {
+  border-color: var(--nande-linea-fuerte);
+  box-shadow: var(--nande-sombra-2);
+  color: var(--nande-green-dark);
+  text-decoration: none;
+}
+
+.puertaTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h4);
+  font-weight: 600;
+  margin: 0;
+}
+
+.puertaTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.puertaEnlace {
+  color: var(--nande-red);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  margin-top: auto;
+  padding-top: var(--nande-esp-2);
+}
+
+/* --- Cierre --------------------------------------------------------------- */
+.cierreSeccion {
+  background-color: var(--nande-green-dark);
+  color: var(--nande-crema);
+  padding: var(--nande-esp-8) 0;
+}
+
+.cierreContenido {
   text-align: center;
 }
 
-.ctaTitulo {
+.cierreTitulo {
   color: var(--nande-white);
-  font-size: var(--nande-texto-h2);
+  font-size: var(--nande-texto-h1);
   margin-bottom: var(--nande-esp-4);
 }
 
-.ctaTexto {
+.cierreTexto {
   color: var(--nande-crema);
   font-size: var(--nande-texto-lg);
   line-height: var(--nande-interlineado);
@@ -207,7 +356,7 @@
   max-width: 46rem;
 }
 
-.ctaBoton {
+.cierreBoton {
   background-color: var(--nande-orange);
   border: 2px solid var(--nande-orange);
   border-radius: var(--nande-radio);
@@ -220,55 +369,43 @@
     border-color var(--nande-duracion) var(--nande-entrada);
 }
 
-.ctaBoton:hover {
+.cierreBoton:hover {
   background-color: var(--nande-white);
   border-color: var(--nande-white);
   color: var(--nande-green-dark);
+  text-decoration: none;
 }
 
+/* --- Responsive ----------------------------------------------------------- */
 @media screen and (max-width: 996px) {
   .hero {
-    padding: var(--nande-esp-6) 0 var(--nande-esp-5);
+    padding: var(--nande-esp-6) 0;
   }
 
-  .heroContent {
+  .heroContenido {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--nande-esp-5);
   }
 
-  .heroText {
-    max-width: none;
-  }
-
-  .heroTitle {
-    font-size: 3rem;
-  }
-
-  .heroTagline {
-    font-size: 1.25rem;
-  }
-
-  .valoresGrid {
+  .contadores,
+  .explorandoGrilla,
+  .puertasGrilla {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--nande-esp-4);
   }
 
-  .accesosGrid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .hacemosGrilla,
+  .galeria {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media screen and (max-width: 600px) {
-  .heroTitle {
-    font-size: 2.5rem;
-  }
-
-  .valoresGrid,
-  .accesosGrid {
+  .contadores,
+  .explorandoGrilla,
+  .puertasGrilla {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .buttons {
+  .heroBotones {
     flex-direction: column;
     align-items: stretch;
   }

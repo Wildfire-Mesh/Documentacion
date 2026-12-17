@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+
+import {useCurrentLocale} from '@site/src/utils/locale';
 
 import styles from './ListaSidebar.module.css';
 
@@ -20,8 +21,7 @@ type Props = {
  * las secciones de Bitácora y Exploraciones.
  */
 export default function ListaSidebar({titulo, items}: Props): ReactNode {
-  const {siteConfig} = useDocusaurusContext();
-  const currentLocale = (siteConfig.i18n as {currentLocale?: string}).currentLocale;
+  const currentLocale = useCurrentLocale();
   const locale = currentLocale === 'en' ? 'en' : 'es';
   const formato = new Intl.DateTimeFormat(locale, {
     day: 'numeric',

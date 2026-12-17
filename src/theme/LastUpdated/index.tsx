@@ -1,6 +1,6 @@
 import type {ReactNode} from 'react';
 import Translate from '@docusaurus/Translate';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import {useCurrentLocale} from '@site/src/utils/locale';
 
 type Props = {
   lastUpdatedAt?: number;
@@ -15,12 +15,11 @@ export default function LastUpdated({
   lastUpdatedAt,
   lastUpdatedBy,
 }: Props): ReactNode {
-  const {siteConfig} = useDocusaurusContext();
   if (!lastUpdatedAt) {
     return null;
   }
 
-  const currentLocale = (siteConfig.i18n as {currentLocale?: string}).currentLocale;
+  const currentLocale = useCurrentLocale();
   const locale = currentLocale === 'en' ? 'en' : 'es';
   const atDate = new Date(lastUpdatedAt);
   const formatted = new Intl.DateTimeFormat(locale, {

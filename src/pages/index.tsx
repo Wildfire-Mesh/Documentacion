@@ -3,260 +3,188 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import {translate} from '@docusaurus/Translate';
 import {
   IconComunidad,
-  IconPrevencion,
-  IconTecnologia,
+  IconDocumento,
   IconTerritorio,
 } from '@site/src/components/BrandIcons';
+import {articulos} from '@site/src/data/articulos';
+import {exploraciones} from '@site/src/data/exploraciones';
+import {portada} from '@site/src/data/portada';
+import {useCurrentLocale} from '@site/src/utils/locale';
 
 import styles from './index.module.css';
 
-const valores = [
-  {
-    key: 'comunidad',
-    icon: IconComunidad,
-    titulo: 'Comunidad',
-    texto: 'Personas que comparten conocimiento real en el terreno.',
-  },
-  {
-    key: 'tecnologia',
-    icon: IconTecnologia,
-    titulo: 'Tecnología',
-    texto: 'Comunicación fuera de la red, cuando más se necesita.',
-  },
-  {
-    key: 'territorio',
-    icon: IconTerritorio,
-    titulo: 'Territorio',
-    texto: 'Experiencias desde la realidad de nuestros bosques.',
-  },
-  {
-    key: 'prevencion',
-    icon: IconPrevencion,
-    titulo: 'Prevención',
-    texto: 'Información para actuar antes y mejor.',
-  },
-];
-
-const accesos = [
-  {
-    key: 'proyecto',
-    titulo: 'Proyecto',
-    texto: 'Quiénes somos, por qué existimos y cómo trabajamos.',
-    to: '/proyecto',
-  },
-  {
-    key: 'exploraciones',
-    titulo: 'Exploraciones',
-    texto: 'Los experimentos, análisis y materiales que surgieron del trabajo.',
-    to: '/exploraciones',
-  },
-  {
-    key: 'bitacora',
-    titulo: 'Bitácora',
-    texto: 'Experiencias, pruebas y aprendizajes del terreno.',
-    to: '/blog',
-  },
-  {
-    key: 'recursos',
-    titulo: 'Recursos',
-    texto: 'La guía de Meshtastic, descargas y materiales de talleres.',
-    to: '/recursos',
-  },
-  {
-    key: 'transparencia',
-    titulo: 'Financiadores y apoyos',
-    texto: 'Quiénes sostienen el proyecto y qué se publica sobre el uso de los recursos.',
-    to: '/transparencia',
-  },
-];
-
-function Hero(): ReactNode {
-  const eyebrow = translate({
-    id: 'homepage.eyebrow',
-    message:
-      'Comunicaciones complementarias para el combate contra el fuego',
-  });
-
-  const tagline = translate({
-    id: 'homepage.tagline',
-    message: 'el camino de regreso nos une',
-  });
-
-  const description = translate({
-    id: 'homepage.description',
-    message:
-      'Tecnología, comunidad y territorio para un futuro más seguro frente a los incendios forestales.',
-  });
-
-  const primaryLabel = translate({
-    id: 'homepage.button',
-    message: 'Ver la guía',
-  });
-
-  const secondaryLabel = translate({
-    id: 'homepage.blogButton',
-    message: 'Explorar la bitácora',
-  });
-
-  const heroImage = useBaseUrl('/img/nande-hero.png');
-
-  return (
-    <header className={styles.hero}>
-      <div className={`container ${styles.heroContent}`}>
-        <div className={styles.heroText}>
-          <p className={styles.eyebrow}>{eyebrow}</p>
-
-          <Heading as="h1" className={styles.heroTitle}>
-            ñandé
-          </Heading>
-
-          <p className={styles.heroTagline}>{tagline}</p>
-
-          <p className={styles.heroDescription}>{description}</p>
-
-          <div className={styles.buttons}>
-            <Link className="button button--primary button--lg" to="/recursos">
-              {primaryLabel}
-            </Link>
-            <Link className="button button--lg button--secondary" to="/bitacora">
-              {secondaryLabel}
-            </Link>
-          </div>
-        </div>
-
-        <div className={styles.heroVisual}>
-          <img src={heroImage} alt="" width={2069} height={760} />
-        </div>
-      </div>
-    </header>
-  );
-}
-
-function Valores(): ReactNode {
-  const titulo = translate({
-    id: 'homepage.valores.title',
-    message: 'En qué creemos',
-  });
-
-  return (
-    <section className={styles.valoresSection} aria-labelledby="valores">
-      <div className="container">
-        <Heading as="h2" id="valores" className={styles.sectionTitle}>
-          {titulo}
-        </Heading>
-
-        <div className={styles.valoresGrid}>
-          {valores.map((valor) => {
-            const Icon = valor.icon;
-            return (
-              <div className={styles.valorItem} key={valor.key}>
-                <Icon className={styles.valorIcon} />
-                <div>
-                  <h3 className={styles.valorTitulo}>{valor.titulo}</h3>
-                  <p className={styles.valorTexto}>{valor.texto}</p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Accesos(): ReactNode {
-  const titulo = translate({
-    id: 'homepage.accesos.title',
-    message: 'Por dónde empezar',
-  });
-
-  const descripcion = translate({
-    id: 'homepage.accesos.description',
-    message:
-      'Cada sección responde a una pregunta distinta: quiénes somos, qué sabemos, qué estamos probando y qué está pasando.',
-  });
-
-  return (
-    <section className={styles.accesosSection} aria-labelledby="accesos">
-      <div className="container">
-        <Heading as="h2" id="accesos" className={styles.sectionTitle}>
-          {titulo}
-        </Heading>
-
-        <p className={styles.sectionLead}>{descripcion}</p>
-
-        <div className={styles.accesosGrid}>
-          {accesos.map((acceso) => (
-            <article className={styles.accesoCard} key={acceso.key}>
-              <h3 className={styles.accesoTitulo}>{acceso.titulo}</h3>
-              <p className={styles.accesoTexto}>{acceso.texto}</p>
-              <Link className={styles.accesoEnlace} to={acceso.to}>
-                {translate({
-                  id: 'homepage.accesos.link',
-                  message: 'Ver más',
-                })}
-                <span aria-hidden="true"> →</span>
-              </Link>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Cta(): ReactNode {
-  const titulo = translate({
-    id: 'homepage.cta.title',
-    message: 'Todos conectados combatiendo el fuego',
-  });
-
-  const texto = translate({
-    id: 'homepage.cta.description',
-    message:
-      'Contanos una experiencia, reportá un problema o sumate a un taller. La comunicación de emergencia se mejora entre quienes la usan.',
-  });
-
-  const etiqueta = translate({
-    id: 'homepage.cta.button',
-    message: 'Cómo participar',
-  });
-
-  return (
-    <section className={styles.ctaSection} aria-labelledby="cta">
-      <div className={`container ${styles.ctaContent}`}>
-        <Heading as="h2" id="cta" className={styles.ctaTitulo}>
-          {titulo}
-        </Heading>
-        <p className={styles.ctaTexto}>{texto}</p>
-        <Link className={styles.ctaBoton} to="/participacion">
-          {etiqueta}
-        </Link>
-      </div>
-    </section>
-  );
-}
+const ICONOS = {
+  documento: IconDocumento,
+  terreno: IconTerritorio,
+  aprendizaje: IconComunidad,
+};
 
 export default function Home(): ReactNode {
+  const currentLocale = useCurrentLocale();
+  const es = currentLocale !== 'en';
+  const t = (texto: {es: string; en: string}) => (es ? texto.es : texto.en);
+
+  const lockup = useBaseUrl('/img/brand/logo-vertical-blanco.svg');
+  const imagenes = portada.galeria.items.map((item) => ({
+    ...item,
+    src: useBaseUrl(item.imagen),
+  }));
+
+  const contadores = portada.contadores.map((contador) => {
+    if (contador.clave === 'exploraciones') {
+      return {...contador, valor: exploraciones.length};
+    }
+    if (contador.clave === 'articulos') {
+      return {...contador, valor: articulos.length};
+    }
+    return {...contador, valor: contador.valor ?? 0};
+  });
+
   return (
     <Layout
-      title={translate({
-        id: 'homepage.title',
-        message: 'ñandé · el camino de regreso nos une',
-      })}
-      description={translate({
-        id: 'homepage.metaDescription',
-        message:
-          'Ñandé fortalece las comunicaciones complementarias de los combatientes del fuego con herramientas digitales abiertas: documentación, guías y bitácora del trabajo con Meshtastic.',
-      })}>
-      <Hero />
+      title={t(portada.heroe.titular)}
+      description={t(portada.heroe.bajada)}>
+      <header className={styles.hero}>
+        <div className={`container ${styles.heroContenido}`}>
+          <div className={styles.heroTexto}>
+            <p className={styles.heroAntetitulo}>{t(portada.heroe.antetitulo)}</p>
+            <Heading as="h1" className={styles.heroTitular}>
+              {t(portada.heroe.titular)}
+            </Heading>
+            <p className={styles.heroBajada}>{t(portada.heroe.bajada)}</p>
+            <div className={styles.heroBotones}>
+              <Link className="button button--primary button--lg" to="/recursos">
+                {t(portada.heroe.botonPrimario)}
+              </Link>
+              <Link className="button button--secondary button--lg" to="/bitacora">
+                {t(portada.heroe.botonSecundario)}
+              </Link>
+            </div>
+            <p className={styles.heroNota}>{t(portada.heroe.pieDeHero)}</p>
+          </div>
+          <div className={styles.heroPanel}>
+            <img
+              src={lockup}
+              alt="Ñandé · el camino de regreso nos une"
+              className={styles.heroLockup}
+              width={220}
+              height={220}
+            />
+          </div>
+        </div>
+      </header>
+
       <main>
-        <Valores />
-        <Accesos />
-        <Cta />
+        <section className={styles.contadoresSeccion} aria-label="Ñandé en números">
+          <div className={`container ${styles.contadores}`}>
+            {contadores.map((contador) => (
+              <div className={styles.contador} key={contador.clave}>
+                <span className={styles.contadorValor}>{contador.valor}</span>
+                <span className={styles.contadorEtiqueta}>{t(contador.etiqueta)}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className={styles.hacemosSeccion} aria-labelledby="hacemos">
+          <div className="container">
+            <Heading as="h2" id="hacemos" className={styles.tituloSeccion}>
+              {t(portada.hacemos.titulo)}
+            </Heading>
+            <div className={styles.hacemosGrilla}>
+              {portada.hacemos.items.map((item) => {
+                const Icono = ICONOS[item.icono];
+                return (
+                  <article className={styles.hacemosItem} key={item.clave}>
+                    <Icono className={styles.hacemosIcono} />
+                    <h3 className={styles.hacemosTitulo}>{t(item.titulo)}</h3>
+                    <p className={styles.hacemosTexto}>{t(item.texto)}</p>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.explorandoSeccion} aria-labelledby="explorando">
+          <div className="container">
+            <Heading as="h2" id="explorando" className={styles.tituloSeccionClaro}>
+              {t(portada.explorando.titulo)}
+            </Heading>
+            <p className={styles.explorandoBajada}>{t(portada.explorando.bajada)}</p>
+            <div className={styles.explorandoGrilla}>
+              {portada.explorando.items.map((item) => (
+                <article className={styles.explorandoItem} key={item.clave}>
+                  <span className={styles.explorandoEstado}>
+                    {item.estado === 'objetivo'
+                      ? es
+                        ? 'Objetivo'
+                        : 'Goal'
+                      : es
+                        ? 'En exploración'
+                        : 'Being explored'}
+                  </span>
+                  <h3 className={styles.explorandoTitulo}>{t(item.titulo)}</h3>
+                  <p className={styles.explorandoTexto}>{t(item.texto)}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.galeriaSeccion} aria-labelledby="galeria">
+          <div className="container">
+            <Heading as="h2" id="galeria" className={styles.tituloSeccion}>
+              {t(portada.galeria.titulo)}
+            </Heading>
+            <ul className={styles.galeria}>
+              {imagenes.map((item) => (
+                <li className={styles.galeriaItem} key={item.clave}>
+                  <img
+                    src={item.src}
+                    alt={t(item.alt)}
+                    className={styles.galeriaImagen}
+                    loading="lazy"
+                  />
+                  <p className={styles.galeriaPie}>{t(item.pie)}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className={styles.puertasSeccion} aria-labelledby="puertas">
+          <div className="container">
+            <Heading as="h2" id="puertas" className={styles.tituloSeccion}>
+              {t(portada.puertas.titulo)}
+            </Heading>
+            <div className={styles.puertasGrilla}>
+              {portada.puertas.items.map((item) => (
+                <Link className={styles.puerta} to={item.href} key={item.clave}>
+                  <h3 className={styles.puertaTitulo}>{t(item.titulo)}</h3>
+                  <p className={styles.puertaTexto}>{t(item.texto)}</p>
+                  <span className={styles.puertaEnlace}>
+                    {es ? 'Ver más' : 'See more'} <span aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.cierreSeccion} aria-labelledby="cierre">
+          <div className={`container ${styles.cierreContenido}`}>
+            <Heading as="h2" id="cierre" className={styles.cierreTitulo}>
+              {t(portada.cierre.titular)}
+            </Heading>
+            <p className={styles.cierreTexto}>{t(portada.cierre.texto)}</p>
+            <Link className={styles.cierreBoton} to="/participacion">
+              {t(portada.cierre.boton)}
+            </Link>
+          </div>
+        </section>
       </main>
     </Layout>
   );

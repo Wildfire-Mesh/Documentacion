@@ -1,8 +1,8 @@
 import type {ReactNode} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {exploraciones} from '@site/src/data/exploraciones';
+import {useCurrentLocale} from '@site/src/utils/locale';
 
 import styles from './styles.module.css';
 
@@ -30,7 +30,6 @@ export default function DocSidebarItemLink({
   level,
   ...props
 }: Props): ReactNode {
-  const {siteConfig} = useDocusaurusContext();
   const {href, label, className, autoAddBaseUrl} = item;
   const isActive = Boolean(
     activePath &&
@@ -39,7 +38,7 @@ export default function DocSidebarItemLink({
         href === `${activePath}/`),
   );
 
-  const currentLocale = (siteConfig.i18n as {currentLocale?: string}).currentLocale;
+  const currentLocale = useCurrentLocale();
   const locale = currentLocale === 'en' ? 'en' : 'es';
   const formato = new Intl.DateTimeFormat(locale, {
     day: 'numeric',
