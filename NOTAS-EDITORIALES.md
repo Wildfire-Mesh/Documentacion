@@ -178,6 +178,13 @@ README, en la sección "Agregar un idioma".
 **Resuelto 4.4 — Vías de contacto.**
 Los enlaces de redes, WhatsApp y GitHub están vigentes; se conservaron los que ya usaba la portada.
 
+**Resuelto 4.5 — Pie de página compacto.**
+El pie pasó de un bloque alto con el logo vertical y tres columnas a una sola línea: la marca (símbolo,
+nombre y bajada) a la izquierda, las secciones del sitio en el centro y la comunidad con iconos a la
+derecha; debajo, una línea fina con el copyright y el crédito de Docusaurus. El contenido del pie vive en
+`src/data/pie.ts`, que es la única fuente y alimenta tanto la configuración como el componente del pie.
+El estado anterior quedó guardado en la etiqueta `footer-actual-2026-12-17`.
+
 ---
 
 ## 5. Pendientes de definición

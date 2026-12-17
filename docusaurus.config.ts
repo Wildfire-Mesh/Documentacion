@@ -1,4 +1,5 @@
 import {themes as prismThemes} from 'prism-react-renderer';
+import {pieComunidad, pieCopyright, pieSecciones} from './src/data/pie';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
@@ -127,54 +128,11 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
-      logo: {
-        alt: 'Ñandé · el camino de regreso nos une',
-        src: 'img/brand/logo-vertical-blanco.svg',
-      },
       links: [
-        {
-          title: 'Ñandé',
-          items: [
-            {label: 'Proyecto', to: '/proyecto'},
-            {label: 'Exploraciones', to: '/exploraciones'},
-            {label: 'Bitácora', to: '/bitacora'},
-            {label: 'Recursos', to: '/recursos'},
-          ],
-        },
-        {
-          title: 'Transparencia',
-          items: [
-            {label: 'Financiadores y apoyos', to: '/transparencia'},
-            {label: 'Contacto y participación', to: '/participacion'},
-          ],
-        },
-        {
-          title: 'Comunidad',
-          items: [
-            {
-              label: 'Correo',
-              href: 'mailto:nandelatoficial@gmail.com',
-            },
-            {
-              label: 'WhatsApp',
-              href: 'https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf',
-            },
-            {label: 'GitHub', href: 'https://github.com/Wildfire-Mesh/Documentacion'},
-            {
-              label: 'Facebook',
-              href: 'https://www.facebook.com/profile.php?id=61594265843058',
-            },
-            {label: 'X', href: 'https://x.com/nandelatok'},
-            {
-              label: 'Instagram',
-              href: 'https://www.instagram.com/nandelatok/',
-            },
-            {label: 'TikTok', href: 'https://www.tiktok.com/@nandelatok'},
-            {label: 'YouTube', href: 'https://www.youtube.com/@nandelat'},
-          ],
-        },
+        {title: 'Secciones', items: pieSecciones},
+        {title: 'Comunidad', items: pieComunidad},
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ñandé · Wildfire Mesh.`,
+      copyright: pieCopyright,
     },
     prism: {
       theme: prismThemes.github,
