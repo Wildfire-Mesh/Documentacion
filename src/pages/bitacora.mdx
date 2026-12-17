@@ -5,9 +5,10 @@ keywords: [bitácora, registro, encuentros, talleres, pruebas de campo, compras]
 hide_table_of_contents: true
 ---
 
-import BitacoraLayout from '@site/src/components/BitacoraLayout';
+import SeccionLayout from '@site/src/components/SeccionLayout';
+import ArticulosSidebar from '@site/src/components/ArticulosSidebar';
 
-<BitacoraLayout>
+<SeccionLayout sidebar={<ArticulosSidebar />}>
 
 # Bitácora
 
@@ -49,4 +50,4 @@ publicaron; lo que cambia es la forma de encontrarlos.
 El [listado completo del blog](/blog) está paginado, con búsqueda y archivo por año. Desde ahí también se
 puede suscribir al RSS para recibir las entradas nuevas.
 
-</BitacoraLayout>
+</SeccionLayout>

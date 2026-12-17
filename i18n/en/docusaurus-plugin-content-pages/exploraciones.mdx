@@ -1,7 +1,13 @@
 ---
 title: Explorations
 description: "The experiments, analysis and materials that came out of the work with the technologies and the brigades: how things work, what was tested and what is still open."
+hide_table_of_contents: true
 ---
+
+import SeccionLayout from '@site/src/components/SeccionLayout';
+import ExploracionesSidebar from '@site/src/components/ExploracionesSidebar';
+
+<SeccionLayout sidebar={<ExploracionesSidebar />}>
 
 # Explorations
 
@@ -42,3 +48,5 @@ been looking at, with what came out of it and what is still open.
   — A tour through the formats and the protocols of low bandwidth, long-range communication.
 - **[Exploring LoRa alternatives: first contact with MeshCore](/exploraciones/intro-meshcore)**
   — A first look at MeshCore, the LoRa alternative we compare with Meshtastic.
+
+</SeccionLayout>

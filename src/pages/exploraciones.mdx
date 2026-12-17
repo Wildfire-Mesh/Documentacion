@@ -1,8 +1,13 @@
 ---
 title: Exploraciones
-sidebar_position: 1
 description: "Los experimentos, análisis y materiales que surgieron del trabajo con las tecnologías y las brigadas: cómo funcionan, qué se probó y qué quedó pendiente."
+hide_table_of_contents: true
 ---
+
+import SeccionLayout from '@site/src/components/SeccionLayout';
+import ExploracionesSidebar from '@site/src/components/ExploracionesSidebar';
+
+<SeccionLayout sidebar={<ExploracionesSidebar />}>
 
 # Exploraciones
 
@@ -42,3 +47,5 @@ Aquí se reúnen los experimentos, los análisis y los materiales que surgieron 
   — Un recorrido por los formatos y los protocolos de comunicación de bajo ancho de banda y largo alcance.
 - **[Explorando alternativas LoRa: primer contacto con MeshCore](/exploraciones/intro-meshcore)**
   — Primer vistazo a MeshCore, la alternativa LoRa que comparamos con Meshtastic.
+
+</SeccionLayout>

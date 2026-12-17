@@ -5,9 +5,10 @@ keywords: [logbook, record, meetings, workshops, field tests, purchases]
 hide_table_of_contents: true
 ---
 
-import BitacoraLayout from '@site/src/components/BitacoraLayout';
+import SeccionLayout from '@site/src/components/SeccionLayout';
+import ArticulosSidebar from '@site/src/components/ArticulosSidebar';
 
-<BitacoraLayout>
+<SeccionLayout sidebar={<ArticulosSidebar />}>
 
 # Logbook
 
@@ -45,4 +46,4 @@ published; what changes is how you find them.
 The [full blog listing](/blog) is paginated, with search and a per-year archive. From there you can also
 subscribe to the RSS feed to receive new entries.
 
-</BitacoraLayout>
+</SeccionLayout>

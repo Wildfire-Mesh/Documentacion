@@ -438,6 +438,7 @@ html[data-theme='dark'] .docCard {
 .menu__link {
   color: var(--nande-green-dark);
   font-size: var(--nande-texto-sm);
+  font-weight: 500;
   line-height: 1.4;
   transition: background-color var(--nande-duracion) var(--nande-entrada);
 }

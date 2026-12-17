@@ -15,6 +15,7 @@ El contenido quedó repartido en tres secciones, con las direcciones nuevas:
 | Sección | Dónde vive | Dirección | Cómo se ordena |
 |---|---|---|---|
 | **Exploraciones** | `docs/` | `/exploraciones` | `sidebar_position` en el frontmatter de cada archivo |
+| (portada de sección) | `src/pages/` | `/exploraciones/`, `/bitacora` | a mano |
 | **Bitácora** | `blog/` | `/bitacora` | `date` en el frontmatter de cada artículo |
 | **Recursos** | `src/pages/recursos.mdx` | `/recursos` | a mano |
 
@@ -115,6 +116,12 @@ listado paginado muestra resúmenes cortos en lugar de artículos enteros.
 quitó porque no le queda ningún artículo). Se creó `docs/tags.yml` con las cinco que usan las
 exploraciones. Ojo: el plugin de documentación no consume los tags, así que ese archivo es un registro
 para mantener el listado al día.
+
+**Resuelto 2.5 — Las dos secciones se ven igual.**
+Las portadas de Bitácora y Exploraciones usan el mismo componente de sección: columna lateral con las piezas
+y sus fechas, y el contenido al lado, sin índice de contenidos ni migas de pan. La portada de Exploraciones
+pasó de ser un documento de `docs/` a ser una página (`src/pages/exploraciones.mdx`), con el mismo texto y
+los mismos enlaces; los artículos siguen en `docs/` con sus direcciones.
 
 **Resuelto 2.6 — La bitácora y las exploraciones muestran los artículos al costado.**
 La página de la bitácora tiene una columna lateral con los ocho artículos y su fecha de publicación, y la
