@@ -1,0 +1,10 @@
+.linkLabel {
+  display: block;
+}
+
+.fecha {
+  color: var(--ifm-color-content-secondary);
+  display: block;
+  font-size: var(--nande-texto-xs);
+  margin-top: 0.1rem;
+}

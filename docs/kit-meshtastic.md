@@ -54,7 +54,7 @@ Otra de nuestras preocupaciones era el uso de los equipos con guantes. Consider�
 Con el tiempo descubrimos que algunas de estas suposiciones eran correctas y otras no tanto.
 
 ## La charla con una brigada de combatientes del fuego
-La conversación con la brigada de combatientes del fuego resultó reveladora.
+La conversación con la brigada de Chiviquín resultó reveladora.
 
 Nos permitió obtener un panorama mucho más cercano a la realidad operativa y contrastar varias de nuestras ideas con la experiencia de quienes efectivamente combaten incendios.
 

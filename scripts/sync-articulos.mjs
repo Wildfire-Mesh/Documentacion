@@ -67,3 +67,37 @@ export const articulos: Articulo[] = ${JSON.stringify(articulos, null, 2)};
 mkdirSync(join(raiz, 'src/data'), {recursive: true});
 writeFileSync(join(raiz, 'src/data/articulos.ts'), salida);
 console.log(`articulos: ${articulos.length} artículos sincronizados`);
+
+// Exploraciones: los archivos de docs/ ordenados por sidebar_position.
+const carpetaDocs = join(raiz, 'docs');
+const exploraciones = readdirSync(carpetaDocs)
+  .filter((archivo) => archivo.endsWith('.md') && !archivo.startsWith('index'))
+  .map((archivo) => {
+    const texto = readFileSync(join(carpetaDocs, archivo), 'utf8');
+    const [, frontmatter = ''] = texto.split(/^---$/m);
+    return {
+      slug: valor(frontmatter, 'slug') ?? archivo.replace(/\.md$/, ''),
+      titulo: valor(frontmatter, 'title') ?? archivo,
+      etiqueta:
+        valor(frontmatter, 'sidebar_label') ?? valor(frontmatter, 'title') ?? archivo,
+      fecha: valor(frontmatter, 'date') ?? '',
+      posicion: Number(valor(frontmatter, 'sidebar_position') ?? 999),
+    };
+  })
+  .filter((exploracion) => exploracion.fecha)
+  .sort((a, b) => a.posicion - b.posicion);
+
+const salidaExploraciones = `// Generado por scripts/sync-articulos.mjs — no editar a mano.
+export type Exploracion = {
+  slug: string;
+  titulo: string;
+  etiqueta: string;
+  fecha: string;
+  posicion: number;
+};
+
+export const exploraciones: Exploracion[] = ${JSON.stringify(exploraciones, null, 2)};
+`;
+
+writeFileSync(join(raiz, 'src/data/exploraciones.ts'), salidaExploraciones);
+console.log(`exploraciones: ${exploraciones.length} sincronizadas`);

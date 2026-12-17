@@ -102,9 +102,9 @@ const config: Config = {
         {
           type: 'dropdown',
           label: 'Recursos',
+          to: '/recursos',
           position: 'left',
           items: [
-            {to: '/recursos', label: 'Recursos'},
             {to: '/exploraciones/', label: 'Exploraciones'},
             {to: '/bitacora', label: 'Bitácora'},
           ],

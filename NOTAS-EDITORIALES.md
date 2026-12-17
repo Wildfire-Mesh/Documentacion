@@ -85,9 +85,9 @@ Los corchetes "[19, 21]" se eliminaron: no había ninguna fuente detrás y queda
 del sitio.
 
 **Resuelto 1.5 — Nombres de brigadas.**
-Las brigadas autorizaron nombrarles en los artículos de la bitácora, así que ahí se mantienen. En el resto
-del sitio no se mencionan: se quitaron de la página de Proyecto y de la exploración del kit. Cuando cada
-brigada autorice, se puede sumar su logo y su apoyo en otras secciones.
+Las brigadas autorizaron mencionarles en los artículos, así que los nombres se mantienen donde ya estaban:
+en la bitácora, en la página de Proyecto y en la exploración del kit. Lo que sigue sin autorización es
+mostrar el logo de una brigada o su apoyo al proyecto en el sitio: eso requiere consultarlas primero.
 
 ---
 
@@ -116,10 +116,17 @@ quitó porque no le queda ningún artículo). Se creó `docs/tags.yml` con las c
 exploraciones. Ojo: el plugin de documentación no consume los tags, así que ese archivo es un registro
 para mantener el listado al día.
 
-**Resuelto 2.6 — La bitácora muestra los artículos al costado.**
-La página de la bitácora tiene una columna lateral con los ocho artículos y su fecha de publicación. La
-lista se genera sola desde el frontmatter de `blog/*.md` (script `scripts/sync-articulos.mjs`, que se
-ejecuta antes de cada build y al arrancar el servidor), así que no hay que mantenerla a mano.
+**Resuelto 2.6 — La bitácora y las exploraciones muestran los artículos al costado.**
+La página de la bitácora tiene una columna lateral con los ocho artículos y su fecha de publicación, y la
+de Exploraciones, con sus once exploraciones y fechas. Las dos listas se generan solas desde el frontmatter
+de `blog/*.md` y `docs/*.md` (script `scripts/sync-articulos.mjs`, que se ejecuta antes de cada build y al
+arrancar el servidor), así que no hay que mantenerlas a mano. La barra de Exploraciones la agrega un
+componente propio (`src/theme/DocSidebarItem/Link/index.tsx`), porque el plugin no muestra las fechas.
+
+**Resuelto 2.7 — El submenú de Recursos.**
+El rótulo "Recursos" de la barra es un enlace a `/recursos` y, al pasar el mouse, despliega el menú con las
+secciones que lo componen: Exploraciones y Bitácora. El enlace y el menú usan el dropdown nativo del tema,
+así que en el teléfono el comportamiento también es el esperado.
 
 ---
 
@@ -147,6 +154,14 @@ página de contacto y participación.
 ARDC se publica como financiador actual en `/transparencia`. El colectivo publica sus gastos y sus
 ingresos de forma abierta en Open Collective, y la página enlaza a la donación, a los gastos y a las
 transacciones. Los montos en el sitio quedan pendientes hasta que el equipo defina qué puede publicarse.
+
+Dónde aparece hoy el financiador y Open Collective:
+
+- **ARDC** aparece en la página de Financiadores y apoyos (escrita para el sitio, con la autorización del
+  equipo) y dos veces en la **guía en PDF**, que es material publicado por el equipo.
+- **Open Collective** aparece solamente en la página de Financiadores y apoyos, con los enlaces para
+  donar, para ver gastos y transacciones, y la mención al colectivo y su entidad anfitriona.
+- En la bitácora y en las exploraciones no se menciona a ninguno de los dos.
 
 **Resuelto 4.3 — Idiomas.**
 El español es el idioma por defecto y el sitio se mantiene completo en español; el inglés se traduce a
