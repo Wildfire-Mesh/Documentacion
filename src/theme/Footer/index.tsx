@@ -48,7 +48,7 @@ export default function Footer(): ReactNode {
             />
             <div>
               <p className={styles.nombre}>ñandé</p>
-              <p className={styles.bajada}>el camino de regreso nos une</p>
+              <p className={styles.bajada}>El camino de regreso nos une</p>
             </div>
           </div>
 

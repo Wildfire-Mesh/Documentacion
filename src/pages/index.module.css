@@ -3,6 +3,19 @@
  * Todos los valores vienen de los tokens de src/css/custom.css.
  */
 
+/* --- Superficie continua de la página ------------------------------------ */
+/* Un solo degradé, desde el cielo de la ilustración hasta el pie. */
+.pagina {
+  background: linear-gradient(
+    180deg,
+    var(--nande-crema) 0%,
+    #f6ebdf 22%,
+    #efe1d0 46%,
+    #e6d2ba 72%,
+    #dcc5aa 100%
+  );
+}
+
 /* --- Hero: la ilustración oficial es el fondo ---------------------------- */
 .hero {
   background-color: var(--nande-crema);
@@ -32,6 +45,23 @@
   );
   inset: 0;
   position: absolute;
+  z-index: 1;
+}
+
+/* Niebla: el bosque se disuelve en la página, sin borde recto. */
+.heroNiebla {
+  background: linear-gradient(
+    180deg,
+    rgba(250, 242, 234, 0) 0%,
+    rgba(250, 242, 234, 0.55) 52%,
+    rgba(250, 242, 234, 0.92) 82%,
+    var(--nande-crema) 100%
+  );
+  bottom: 0;
+  height: 34%;
+  left: 0;
+  position: absolute;
+  right: 0;
   z-index: 1;
 }
 
@@ -77,8 +107,6 @@
 
 /* --- Los cuatro valores --------------------------------------------------- */
 .valoresSeccion {
-  background-color: var(--nande-crema);
-  border-top: 1px solid var(--nande-linea);
   padding: var(--nande-esp-6) 0;
 }
 
@@ -123,7 +151,6 @@
 
 /* --- Por dónde empezar ---------------------------------------------------- */
 .puertasSeccion {
-  background-color: var(--nande-white);
   padding: var(--nande-esp-8) 0;
 }
 
@@ -183,21 +210,12 @@
 
 /* --- Cierre --------------------------------------------------------------- */
 .cierreSeccion {
-  background-color: var(--nande-crema);
-  border-top: 1px solid var(--nande-linea);
   color: var(--nande-green-dark);
   padding: var(--nande-esp-8) 0;
 }
 
 .cierreContenido {
   text-align: center;
-}
-
-.cierreLockup {
-  display: block;
-  height: 9rem;
-  margin: 0 auto var(--nande-esp-5);
-  width: auto;
 }
 
 .cierreTitulo {
@@ -212,6 +230,17 @@
   line-height: var(--nande-interlineado);
   margin: 0 auto var(--nande-esp-5);
   max-width: 46rem;
+}
+
+/* --- Transición hacia el pie ---------------------------------------------- */
+.transicionPie {
+  background: linear-gradient(
+    180deg,
+    rgba(31, 42, 31, 0) 0%,
+    rgba(31, 42, 31, 0.55) 55%,
+    var(--nande-superficie-oscura) 100%
+  );
+  height: 7rem;
 }
 
 /* --- Responsive ----------------------------------------------------------- */
