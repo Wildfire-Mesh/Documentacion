@@ -3,10 +3,23 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import {
+  IconComunidad,
+  IconPrevencion,
+  IconTecnologia,
+  IconTerritorio,
+} from '@site/src/components/BrandIcons';
 import {portada} from '@site/src/data/portada';
 import {useCurrentLocale} from '@site/src/utils/locale';
 
 import styles from './index.module.css';
+
+const ICONOS = {
+  comunidad: IconComunidad,
+  tecnologia: IconTecnologia,
+  territorio: IconTerritorio,
+  prevencion: IconPrevencion,
+};
 
 export default function Home(): ReactNode {
   const currentLocale = useCurrentLocale();
@@ -39,6 +52,19 @@ export default function Home(): ReactNode {
           </div>
 
           <p className={styles.heroNota}>{t(portada.heroe.pieDeHero)}</p>
+        </div>
+
+        <div className={styles.valores}>
+          {portada.valores.items.map((valor) => {
+            const Icono = ICONOS[valor.icono];
+            return (
+              <div className={styles.valor} key={valor.clave}>
+                <Icono className={styles.valorIcono} />
+                <h2 className={styles.valorTitulo}>{t(valor.titulo)}</h2>
+                <p className={styles.valorTexto}>{t(valor.texto)}</p>
+              </div>
+            );
+          })}
         </div>
 
         <div className={styles.heroBanda}>

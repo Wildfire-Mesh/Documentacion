@@ -5,6 +5,13 @@
 
 export type Texto = {es: string; en: string};
 
+export type ItemConIcono = {
+  clave: string;
+  titulo: Texto;
+  texto: Texto;
+  icono: 'comunidad' | 'tecnologia' | 'territorio' | 'prevencion';
+};
+
 export type ItemPuerta = {
   clave: string;
   titulo: Texto;
@@ -35,6 +42,48 @@ export const portada = {
       en:
         'Meshtastic is the technology we work with today; it does not define what Ñandé can become.',
     },
+  },
+
+  valores: {
+    titulo: {es: 'En qué creemos', en: 'What we believe in'},
+    items: [
+      {
+        clave: 'comunidad',
+        titulo: {es: 'Comunidad', en: 'Community'},
+        texto: {
+          es: 'Personas que comparten conocimiento real en el terreno.',
+          en: 'People who share real knowledge on the ground.',
+        },
+        icono: 'comunidad',
+      },
+      {
+        clave: 'tecnologia',
+        titulo: {es: 'Tecnología', en: 'Technology'},
+        texto: {
+          es: 'Comunicación fuera de la red, cuando más se necesita.',
+          en: 'Communication beyond the network, when it is needed most.',
+        },
+        icono: 'tecnologia',
+      },
+      {
+        clave: 'territorio',
+        titulo: {es: 'Territorio', en: 'Territory'},
+        texto: {
+          es: 'Experiencias desde la realidad de nuestros bosques.',
+          en: 'Experience coming from the reality of our forests.',
+        },
+        icono: 'territorio',
+      },
+      {
+        clave: 'prevencion',
+        titulo: {es: 'Prevención', en: 'Prevention'},
+        texto: {
+          es: 'Información para actuar antes y mejor.',
+          en: 'Information to act earlier and better.',
+        },
+        icono: 'prevencion',
+      },
+    ] as ItemConIcono[],
   },
 
   puertas: {

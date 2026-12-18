@@ -50,6 +50,43 @@
   max-width: 38rem;
 }
 
+/* --- Los cuatro valores, antes de la ilustración ------------------------- */
+.valores {
+  display: grid;
+  gap: var(--nande-esp-5);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: var(--nande-esp-7);
+  text-align: left;
+}
+
+.valor {
+  border-left: 2px solid var(--nande-green);
+  padding-left: var(--nande-esp-3);
+}
+
+.valorIcono {
+  color: var(--nande-green);
+  height: 2rem;
+  margin-bottom: var(--nande-esp-2);
+  width: 2rem;
+}
+
+.valorTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h4);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: var(--nande-esp-1);
+  text-transform: uppercase;
+}
+
+.valorTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.55;
+  margin: 0;
+}
+
 /* La ilustración oficial cierra el hero como una banda ancha. */
 .heroBanda {
   margin-top: var(--nande-esp-7);
@@ -172,12 +209,14 @@
     padding-top: var(--nande-esp-6);
   }
 
+  .valores,
   .puertasGrilla {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media screen and (max-width: 600px) {
+  .valores,
   .puertasGrilla {
     grid-template-columns: minmax(0, 1fr);
   }
