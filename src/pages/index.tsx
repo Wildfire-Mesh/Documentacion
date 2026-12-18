@@ -115,16 +115,12 @@ export default function Home(): ReactNode {
                 {t(portada.cierre.titular)}
               </Heading>
               <p className={styles.cierreTexto}>{t(portada.cierre.texto)}</p>
-              <Link
-                className="button button--primary button--lg"
-                to="/participacion">
+              <Link className={styles.cierreBoton} to="/participacion">
                 {t(portada.cierre.boton)}
               </Link>
             </div>
           </section>
         </main>
-
-        <div className={styles.transicionPie} aria-hidden="true" />
       </div>
     </Layout>
   );

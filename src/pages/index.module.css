@@ -6,14 +6,7 @@
 /* --- Superficie continua de la página ------------------------------------ */
 /* Un solo degradé, desde el cielo de la ilustración hasta el pie. */
 .pagina {
-  background: linear-gradient(
-    180deg,
-    var(--nande-crema) 0%,
-    #f6ebdf 22%,
-    #efe1d0 46%,
-    #e6d2ba 72%,
-    #dcc5aa 100%
-  );
+  background-color: #f4ece1;
 }
 
 /* --- Hero: la ilustración oficial es el fondo ---------------------------- */
@@ -48,17 +41,17 @@
   z-index: 1;
 }
 
-/* Niebla: el bosque se disuelve en la página, sin borde recto. */
+/* Niebla: el bosque se disuelve y deja ver el degradé de la página. */
 .heroNiebla {
   background: linear-gradient(
     180deg,
-    rgba(250, 242, 234, 0) 0%,
-    rgba(250, 242, 234, 0.55) 52%,
-    rgba(250, 242, 234, 0.92) 82%,
-    var(--nande-crema) 100%
+    rgba(244, 236, 225, 0) 0%,
+    rgba(244, 236, 225, 0.45) 45%,
+    rgba(244, 236, 225, 0.9) 78%,
+    #f4ece1 100%
   );
   bottom: 0;
-  height: 34%;
+  height: 22%;
   left: 0;
   position: absolute;
   right: 0;
@@ -74,7 +67,7 @@
 }
 
 .heroTexto {
-  max-width: 26rem;
+  max-width: 28rem;
 }
 
 .heroAntetitulo {
@@ -101,12 +94,19 @@
 
 .heroBotones {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: var(--nande-esp-3);
 }
 
+/* Si no entran completos, el rótulo parte; los botones nunca se apilan. */
+.heroBotones .button {
+  white-space: normal;
+}
+
 /* --- Los cuatro valores --------------------------------------------------- */
+/* El degradé va del cielo de la ilustración hacia la arena. */
 .valoresSeccion {
+  background: linear-gradient(180deg, #f4ece1 0%, #eadcc7 100%);
   padding: var(--nande-esp-6) 0;
 }
 
@@ -150,7 +150,9 @@
 }
 
 /* --- Por dónde empezar ---------------------------------------------------- */
+/* De la arena al atardecer. */
 .puertasSeccion {
+  background: linear-gradient(180deg, #eadcc7 0%, #d9bb92 100%);
   padding: var(--nande-esp-8) 0;
 }
 
@@ -167,6 +169,7 @@
 }
 
 .puerta {
+  background-color: rgba(255, 255, 255, 0.88);
   border: 1px solid var(--nande-linea);
   border-radius: var(--nande-radio-lg);
   color: var(--nande-green-dark);
@@ -209,9 +212,19 @@
 }
 
 /* --- Cierre --------------------------------------------------------------- */
+/* El atardecer se apaga hasta el verde del pie: el degradé ocurre en el aire,
+   arriba, y el contenido queda sobre el tono ya oscuro. */
 .cierreSeccion {
-  color: var(--nande-green-dark);
-  padding: var(--nande-esp-8) 0;
+  background: linear-gradient(
+    180deg,
+    #d9bb92 0%,
+    #9a7d55 18%,
+    #4d573c 38%,
+    #2b352a 62%,
+    #1f2a1f 100%
+  );
+  color: var(--nande-crema);
+  padding: 11rem 0 var(--nande-esp-8);
 }
 
 .cierreContenido {
@@ -219,28 +232,38 @@
 }
 
 .cierreTitulo {
-  color: var(--nande-green-dark);
+  color: var(--nande-crema);
   font-size: var(--nande-texto-h1);
   margin-bottom: var(--nande-esp-4);
 }
 
 .cierreTexto {
-  color: var(--ifm-color-content-secondary);
+  color: var(--nande-crema);
   font-size: var(--nande-texto-lg);
   line-height: var(--nande-interlineado);
   margin: 0 auto var(--nande-esp-5);
   max-width: 46rem;
+  opacity: 0.92;
 }
 
-/* --- Transición hacia el pie ---------------------------------------------- */
-.transicionPie {
-  background: linear-gradient(
-    180deg,
-    rgba(31, 42, 31, 0) 0%,
-    rgba(31, 42, 31, 0.55) 55%,
-    var(--nande-superficie-oscura) 100%
-  );
-  height: 7rem;
+.cierreBoton {
+  background-color: var(--nande-crema);
+  border: 2px solid var(--nande-crema);
+  border-radius: var(--nande-radio);
+  color: var(--nande-green-dark);
+  display: inline-block;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  transition: background-color var(--nande-duracion) var(--nande-entrada),
+    border-color var(--nande-duracion) var(--nande-entrada);
+}
+
+.cierreBoton:hover {
+  background-color: var(--nande-orange);
+  border-color: var(--nande-orange);
+  color: var(--nande-green-dark);
+  text-decoration: none;
 }
 
 /* --- Responsive ----------------------------------------------------------- */
