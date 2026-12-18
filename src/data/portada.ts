@@ -37,11 +37,6 @@ export const portada = {
     },
     botonPrimario: {es: 'Ver la guía', en: 'See the guide'},
     botonSecundario: {es: 'Explorar la bitácora', en: 'Explore the logbook'},
-    pieDeHero: {
-      es: 'Meshtastic es la tecnología con la que trabajamos hoy; no define lo que Ñandé puede llegar a ser.',
-      en:
-        'Meshtastic is the technology we work with today; it does not define what Ñandé can become.',
-    },
   },
 
   valores: {

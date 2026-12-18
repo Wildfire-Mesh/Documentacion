@@ -33,52 +33,56 @@ export default function Home(): ReactNode {
       title={t(portada.heroe.titular)}
       description={t(portada.heroe.bajada)}>
       <header className={styles.hero}>
-        <div className={`container ${styles.heroTexto}`}>
-          <p className={styles.heroAntetitulo}>{t(portada.heroe.antetitulo)}</p>
+        <img
+          src={ilustracion}
+          alt=""
+          className={styles.heroIlustracion}
+          width={2000}
+          height={735}
+        />
+        <div className={styles.heroVelo} aria-hidden="true" />
+        <div className={`container ${styles.heroContenido}`}>
+          <div className={styles.heroTexto}>
+            <p className={styles.heroAntetitulo}>
+              {t(portada.heroe.antetitulo)}
+            </p>
 
-          <Heading as="h1" className={styles.heroTitular}>
-            {t(portada.heroe.titular)}
-          </Heading>
+            <Heading as="h1" className={styles.heroTitular}>
+              {t(portada.heroe.titular)}
+            </Heading>
 
-          <p className={styles.heroBajada}>{t(portada.heroe.bajada)}</p>
+            <p className={styles.heroBajada}>{t(portada.heroe.bajada)}</p>
 
-          <div className={styles.heroBotones}>
-            <Link className="button button--primary button--lg" to="/recursos">
-              {t(portada.heroe.botonPrimario)}
-            </Link>
-            <Link className="button button--secondary button--lg" to="/bitacora">
-              {t(portada.heroe.botonSecundario)}
-            </Link>
+            <div className={styles.heroBotones}>
+              <Link className="button button--primary button--lg" to="/recursos">
+                {t(portada.heroe.botonPrimario)}
+              </Link>
+              <Link className="button button--secondary button--lg" to="/bitacora">
+                {t(portada.heroe.botonSecundario)}
+              </Link>
+            </div>
           </div>
-
-          <p className={styles.heroNota}>{t(portada.heroe.pieDeHero)}</p>
-        </div>
-
-        <div className={styles.valores}>
-          {portada.valores.items.map((valor) => {
-            const Icono = ICONOS[valor.icono];
-            return (
-              <div className={styles.valor} key={valor.clave}>
-                <Icono className={styles.valorIcono} />
-                <h2 className={styles.valorTitulo}>{t(valor.titulo)}</h2>
-                <p className={styles.valorTexto}>{t(valor.texto)}</p>
-              </div>
-            );
-          })}
-        </div>
-
-        <div className={styles.heroBanda}>
-          <img
-            src={ilustracion}
-            alt=""
-            className={styles.heroIlustracion}
-            width={2000}
-            height={735}
-          />
         </div>
       </header>
 
       <main>
+        <section className={styles.valoresSeccion} aria-labelledby="valores">
+          <div className="container">
+            <div className={styles.valores}>
+              {portada.valores.items.map((valor) => {
+                const Icono = ICONOS[valor.icono];
+                return (
+                  <div className={styles.valor} key={valor.clave}>
+                    <Icono className={styles.valorIcono} />
+                    <h2 className={styles.valorTitulo}>{t(valor.titulo)}</h2>
+                    <p className={styles.valorTexto}>{t(valor.texto)}</p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
         <section className={styles.puertasSeccion} aria-labelledby="puertas">
           <div className="container">
             <Heading as="h2" id="puertas" className={styles.tituloSeccion}>
