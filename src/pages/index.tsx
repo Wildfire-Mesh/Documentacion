@@ -27,7 +27,7 @@ export default function Home(): ReactNode {
   const t = (texto: {es: string; en: string}) => (es ? texto.es : texto.en);
 
   const ilustracion = useBaseUrl('/img/portada/hero.jpg');
-  const lockup = useBaseUrl('/img/brand/logo-vertical-blanco.svg');
+  const lockup = useBaseUrl('/img/brand/logo-vertical-color.svg');
 
   return (
     <Layout
@@ -116,7 +116,7 @@ export default function Home(): ReactNode {
               {t(portada.cierre.titular)}
             </Heading>
             <p className={styles.cierreTexto}>{t(portada.cierre.texto)}</p>
-            <Link className={styles.cierreBoton} to="/participacion">
+            <Link className="button button--primary button--lg" to="/participacion">
               {t(portada.cierre.boton)}
             </Link>
           </div>

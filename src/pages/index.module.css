@@ -183,8 +183,9 @@
 
 /* --- Cierre --------------------------------------------------------------- */
 .cierreSeccion {
-  background-color: var(--nande-green-dark);
-  color: var(--nande-crema);
+  background-color: var(--nande-crema);
+  border-top: 1px solid var(--nande-linea);
+  color: var(--nande-green-dark);
   padding: var(--nande-esp-8) 0;
 }
 
@@ -200,37 +201,17 @@
 }
 
 .cierreTitulo {
-  color: var(--nande-white);
+  color: var(--nande-green-dark);
   font-size: var(--nande-texto-h1);
   margin-bottom: var(--nande-esp-4);
 }
 
 .cierreTexto {
-  color: var(--nande-crema);
+  color: var(--ifm-color-content-secondary);
   font-size: var(--nande-texto-lg);
   line-height: var(--nande-interlineado);
   margin: 0 auto var(--nande-esp-5);
   max-width: 46rem;
-}
-
-.cierreBoton {
-  background-color: var(--nande-orange);
-  border: 2px solid var(--nande-orange);
-  border-radius: var(--nande-radio);
-  color: var(--nande-green-dark);
-  display: inline-block;
-  font-weight: 600;
-  padding: 0.75rem 1.5rem;
-  text-decoration: none;
-  transition: background-color var(--nande-duracion) var(--nande-entrada),
-    border-color var(--nande-duracion) var(--nande-entrada);
-}
-
-.cierreBoton:hover {
-  background-color: var(--nande-white);
-  border-color: var(--nande-white);
-  color: var(--nande-green-dark);
-  text-decoration: none;
 }
 
 /* --- Responsive ----------------------------------------------------------- */
@@ -286,7 +267,16 @@
   }
 
   .heroBotones {
-    align-items: stretch;
-    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: var(--nande-esp-2);
+  }
+
+  .heroBotones .button {
+    flex: 1 1 0;
+    font-size: 0.95rem;
+    min-width: 0;
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    white-space: normal;
   }
 }
