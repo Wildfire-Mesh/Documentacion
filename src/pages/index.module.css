@@ -192,6 +192,13 @@
   text-align: center;
 }
 
+.cierreLockup {
+  display: block;
+  height: 9rem;
+  margin: 0 auto var(--nande-esp-5);
+  width: auto;
+}
+
 .cierreTitulo {
   color: var(--nande-white);
   font-size: var(--nande-texto-h1);

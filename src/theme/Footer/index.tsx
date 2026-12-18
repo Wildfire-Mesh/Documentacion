@@ -32,7 +32,7 @@ const ICONOS: Record<string, string> = {
  * centrada y los créditos finos debajo.
  */
 export default function Footer(): ReactNode {
-  const lockup = useBaseUrl('/img/brand/logo-vertical-blanco.svg');
+  const simbolo = useBaseUrl('/img/brand/logo-simbolo-blanco.svg');
 
   return (
     <footer className={styles.footer}>
@@ -40,12 +40,16 @@ export default function Footer(): ReactNode {
         <div className={styles.fila}>
           <div className={styles.marca}>
             <img
-              src={lockup}
-              alt="Ñandé · el camino de regreso nos une"
-              className={styles.lockup}
-              width={160}
-              height={160}
+              src={simbolo}
+              alt=""
+              className={styles.simbolo}
+              width={56}
+              height={56}
             />
+            <div>
+              <p className={styles.nombre}>ñandé</p>
+              <p className={styles.bajada}>el camino de regreso nos une</p>
+            </div>
           </div>
 
           <div className={styles.comunidad}>

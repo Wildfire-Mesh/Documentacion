@@ -27,6 +27,7 @@ export default function Home(): ReactNode {
   const t = (texto: {es: string; en: string}) => (es ? texto.es : texto.en);
 
   const ilustracion = useBaseUrl('/img/portada/hero.jpg');
+  const lockup = useBaseUrl('/img/brand/logo-vertical-blanco.svg');
 
   return (
     <Layout
@@ -104,6 +105,13 @@ export default function Home(): ReactNode {
 
         <section className={styles.cierreSeccion} aria-labelledby="cierre">
           <div className={`container ${styles.cierreContenido}`}>
+            <img
+              src={lockup}
+              alt="Ñandé · el camino de regreso nos une"
+              className={styles.cierreLockup}
+              width={160}
+              height={160}
+            />
             <Heading as="h2" id="cierre" className={styles.cierreTitulo}>
               {t(portada.cierre.titular)}
             </Heading>
