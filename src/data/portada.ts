@@ -5,27 +5,6 @@
 
 export type Texto = {es: string; en: string};
 
-export type ItemConIcono = {
-  clave: string;
-  titulo: Texto;
-  texto: Texto;
-  icono: 'documento' | 'terreno' | 'aprendizaje';
-};
-
-export type ItemExploracion = {
-  clave: string;
-  titulo: Texto;
-  texto: Texto;
-  estado: 'en-exploracion' | 'objetivo';
-};
-
-export type ItemGaleria = {
-  clave: string;
-  imagen: string;
-  alt: Texto;
-  pie: Texto;
-};
-
 export type ItemPuerta = {
   clave: string;
   titulo: Texto;
@@ -58,134 +37,6 @@ export const portada = {
     },
   },
 
-  contadores: [
-    {clave: 'exploraciones', valor: null, etiqueta: {es: 'Exploraciones', en: 'Explorations'}},
-    {clave: 'articulos', valor: null, etiqueta: {es: 'Artículos de bitácora', en: 'Logbook articles'}},
-    {clave: 'guias', valor: 1, etiqueta: {es: 'Guía completa', en: 'Complete guide'}},
-    {clave: 'idiomas', valor: 2, etiqueta: {es: 'Idiomas', en: 'Languages'}},
-  ],
-
-  hacemos: {
-    titulo: {es: 'Qué hacemos hoy', en: 'What we do today'},
-    items: [
-      {
-        clave: 'documentar',
-        titulo: {es: 'Documentar y capacitar', en: 'Document and train'},
-        texto: {
-          es: 'Una guía en español, materiales de taller y soporte técnico para que el uso de la herramienta no dependa de ser experto.',
-          en: 'A guide in Spanish, workshop material and technical support so that using the tool does not require being an expert.',
-        },
-        icono: 'documento',
-      },
-      {
-        clave: 'terreno',
-        titulo: {es: 'Probar en el terreno', en: 'Test in the field'},
-        texto: {
-          es: 'Equipos, cobertura y conversaciones con las brigadas: lo que se prueba en el monte es lo que manda.',
-          en: 'Devices, coverage and conversations with the brigades: what gets tested in the field is what counts.',
-        },
-        icono: 'terreno',
-      },
-      {
-        clave: 'aprendizaje',
-        titulo: {es: 'Publicar el aprendizaje', en: 'Publish the learning'},
-        texto: {
-          es: 'Bitácora abierta con lo que funcionó y lo que no, para que nadie tenga que repetir los mismos errores.',
-          en: 'An open logbook with what worked and what did not, so nobody has to repeat the same mistakes.',
-        },
-        icono: 'aprendizaje',
-      },
-    ] as ItemConIcono[],
-  },
-
-  explorando: {
-    titulo: {es: 'Lo que estamos explorando', en: 'What we are exploring'},
-    bajada: {
-      es: 'Estas líneas no son funcionalidades disponibles: son preguntas que todavía estamos respondiendo.',
-      en: 'These lines are not available features: they are questions we are still answering.',
-    },
-    items: [
-      {
-        clave: 'dron',
-        titulo: {es: 'Repetidor aéreo con dron', en: 'Aerial repeater with a drone'},
-        texto: {
-          es: 'Un dron que extienda la cobertura de radio en terrenos donde la geografía la dificulta.',
-          en: 'A drone extending radio coverage over terrain where geography gets in the way.',
-        },
-        estado: 'en-exploracion',
-      },
-      {
-        clave: 'vitales',
-        titulo: {es: 'Telemetría LoRa y signos vitales', en: 'LoRa telemetry and vital signs'},
-        texto: {
-          es: 'Recopilar datos de salud de los combatientes y compartirlos por la red, con las etiquetas de bajo costo que todavía estamos evaluando.',
-          en: 'Collecting health data from firefighters and sharing it over the network, with the low-cost tags we are still evaluating.',
-        },
-        estado: 'en-exploracion',
-      },
-      {
-        clave: 'gps',
-        titulo: {es: 'Uso del GPS en el terreno', en: 'Using GPS in the field'},
-        texto: {
-          es: 'Hacer el GPS más práctico, preciso y cómodo de usar con guantes, movimiento y poca luz.',
-          en: 'Making GPS more practical, precise and comfortable with gloves, movement and little light.',
-        },
-        estado: 'en-exploracion',
-      },
-      {
-        clave: 'protocolos',
-        titulo: {es: 'Protocolos reutilizables', en: 'Reusable protocols'},
-        texto: {
-          es: 'Procedimientos que puedan compartirse y adaptarse entre contextos distintos.',
-          en: 'Procedures that can be shared and adapted across different contexts.',
-        },
-        estado: 'objetivo',
-      },
-    ] as ItemExploracion[],
-  },
-
-  galeria: {
-    titulo: {es: 'El trabajo en el terreno', en: 'The work in the field'},
-    items: [
-      {
-        clave: 'kit',
-        imagen: '/img/portada/kit.jpg',
-        alt: {
-          es: 'Los nodos y accesorios del kit usado en los primeros talleres.',
-          en: 'The nodes and accessories of the kit used in the first workshops.',
-        },
-        pie: {
-          es: 'El kit de los primeros talleres',
-          en: 'The kit of the first workshops',
-        },
-      },
-      {
-        clave: 'dron',
-        imagen: '/img/portada/dron.jpg',
-        alt: {
-          es: 'El dron con la antena repetidora, en pruebas.',
-          en: 'The drone with the repeater antenna, under test.',
-        },
-        pie: {
-          es: 'El repetidor aéreo, en pruebas',
-          en: 'The aerial repeater, under test',
-        },
-      },
-      {
-        clave: 'compra',
-        imagen: '/img/portada/equipamiento.jpg',
-        alt: {
-          es: 'El equipamiento recibido de la primera compra.',
-          en: 'The equipment received from the first purchase.',
-        },
-        pie: {
-          es: 'El equipamiento de la primera compra',
-          en: 'The equipment of the first purchase',
-        },
-      },
-    ] as ItemGaleria[],
-  },
-
   puertas: {
     titulo: {es: 'Por dónde empezar', en: 'Where to start'},
     items: [
@@ -208,22 +59,22 @@ export const portada = {
         href: '/bitacora',
       },
       {
-        clave: 'recursos',
-        titulo: {es: 'Recursos y guía', en: 'Resources and guide'},
+        clave: 'proyecto',
+        titulo: {es: 'Proyecto', en: 'Project'},
         texto: {
-          es: 'La guía para el combate del fuego, descargas y materiales de taller.',
-          en: 'The wildfire fighting guide, downloads and workshop material.',
+          es: 'Quiénes somos, por qué existimos y en qué estado está cada línea de trabajo.',
+          en: 'Who we are, why we exist and where each line of work stands.',
         },
-        href: '/recursos',
+        href: '/proyecto',
       },
       {
-        clave: 'participacion',
-        titulo: {es: 'Contacto y participación', en: 'Contact and participation'},
+        clave: 'transparencia',
+        titulo: {es: 'Financiadores y apoyos', en: 'Funders and support'},
         texto: {
-          es: 'Cómo escribirnos, cómo proponer una mejora y cómo acompañar un taller.',
-          en: 'How to reach us, propose an improvement or support a workshop.',
+          es: 'Quiénes sostienen el proyecto y cómo se puede aportar.',
+          en: 'Who supports the project and how to contribute.',
         },
-        href: '/participacion',
+        href: '/transparencia',
       },
     ] as ItemPuerta[],
   },

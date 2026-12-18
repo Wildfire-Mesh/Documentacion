@@ -18,25 +18,10 @@
   gap: var(--nande-esp-4);
 }
 
-.simbolo {
+.lockup {
   display: block;
-  height: 3.5rem;
-  width: 3.5rem;
-}
-
-.nombre {
-  color: var(--nande-white);
-  font-family: var(--nande-fuente-marca);
-  font-size: 1.5rem;
-  font-weight: 700;
-  line-height: 1.1;
-  margin: 0;
-}
-
-.bajada {
-  color: var(--nande-green-light);
-  font-size: var(--nande-texto-sm);
-  margin: 0.2rem 0 0;
+  height: 8rem;
+  width: auto;
 }
 
 /* --- Comunidad ---------------------------------------------------------- */

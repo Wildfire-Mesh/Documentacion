@@ -3,36 +3,15 @@
  * Todos los valores vienen de los tokens de src/css/custom.css.
  */
 
-/* Textura de anillos concéntricos: la del símbolo de Ñandé. */
-.anillos {
-  background-image: repeating-radial-gradient(
-      circle at 16% 24%,
-      rgba(169, 191, 165, 0.1) 0 1px,
-      transparent 1px 34px
-    ),
-    repeating-radial-gradient(
-      circle at 84% 76%,
-      rgba(169, 191, 165, 0.08) 0 1px,
-      transparent 1px 46px
-    );
-}
-
 /* --- Hero ---------------------------------------------------------------- */
 .hero {
   background-color: var(--nande-crema);
   color: var(--nande-green-dark);
-  padding: var(--nande-esp-8) 0;
-}
-
-.heroContenido {
-  align-items: center;
-  display: grid;
-  gap: var(--nande-esp-7);
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  padding: var(--nande-esp-8) 0 0;
 }
 
 .heroTexto {
-  max-width: 34rem;
+  max-width: 44rem;
 }
 
 .heroAntetitulo {
@@ -65,73 +44,25 @@
 }
 
 .heroNota {
-  border-left: 2px solid var(--nande-green);
   color: var(--ifm-color-content-secondary);
   font-size: var(--nande-texto-sm);
   margin-top: var(--nande-esp-5);
-  max-width: 34rem;
-  padding-left: var(--nande-esp-3);
+  max-width: 38rem;
 }
 
-.heroPanel {
-  align-items: center;
-  background-color: var(--nande-green-dark);
-  border-radius: var(--nande-radio-lg);
-  display: flex;
-  justify-content: center;
-  padding: var(--nande-esp-7) var(--nande-esp-5);
+/* La ilustración oficial cierra el hero como una banda ancha. */
+.heroBanda {
+  margin-top: var(--nande-esp-7);
 }
 
-.heroLockup {
+.heroIlustracion {
   display: block;
   height: auto;
-  max-width: 100%;
-  width: 220px;
+  width: 100%;
 }
 
-/* --- Contadores ----------------------------------------------------------- */
-.contadoresSeccion {
-  background-color: var(--nande-green-dark);
-  color: var(--nande-crema);
-  padding: var(--nande-esp-6) 0;
-}
-
-.contadoresSeccion {
-  background-image: repeating-radial-gradient(
-    circle at 12% 30%,
-    rgba(169, 191, 165, 0.1) 0 1px,
-    transparent 1px 30px
-  );
-}
-
-.contadores {
-  display: grid;
-  gap: var(--nande-esp-5);
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.contador {
-  border-left: 2px solid var(--nande-orange);
-  padding-left: var(--nande-esp-3);
-}
-
-.contadorValor {
-  color: var(--nande-white);
-  display: block;
-  font-size: 2.25rem;
-  font-weight: 600;
-  line-height: 1.1;
-}
-
-.contadorEtiqueta {
-  color: var(--nande-green-light);
-  display: block;
-  font-size: var(--nande-texto-sm);
-  margin-top: 0.15rem;
-}
-
-/* --- Qué hacemos --------------------------------------------------------- */
-.hacemosSeccion {
+/* --- Por dónde empezar ---------------------------------------------------- */
+.puertasSeccion {
   background-color: var(--nande-white);
   padding: var(--nande-esp-8) 0;
 }
@@ -140,147 +71,6 @@
   color: var(--nande-green-dark);
   font-size: var(--nande-texto-h2);
   margin-bottom: var(--nande-esp-5);
-}
-
-.hacemosGrilla {
-  display: grid;
-  gap: var(--nande-esp-5);
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.hacemosItem {
-  border: 1px solid var(--nande-linea);
-  border-radius: var(--nande-radio-lg);
-  padding: var(--nande-esp-5);
-}
-
-.hacemosIcono {
-  color: var(--nande-green);
-  height: 2.5rem;
-  margin-bottom: var(--nande-esp-3);
-  width: 2.5rem;
-}
-
-.hacemosTitulo {
-  color: var(--nande-green-dark);
-  font-size: var(--nande-texto-h4);
-  font-weight: 600;
-  margin-bottom: var(--nande-esp-2);
-}
-
-.hacemosTexto {
-  color: var(--ifm-color-content-secondary);
-  font-size: var(--nande-texto-sm);
-  line-height: 1.6;
-  margin: 0;
-}
-
-/* --- Lo que estamos explorando ------------------------------------------- */
-.explorandoSeccion {
-  background-color: var(--nande-green-dark);
-  color: var(--nande-crema);
-  padding: var(--nande-esp-8) 0;
-}
-
-.explorandoSeccion {
-  background-image: repeating-radial-gradient(
-      circle at 86% 18%,
-      rgba(169, 191, 165, 0.12) 0 1px,
-      transparent 1px 38px
-    ),
-    repeating-radial-gradient(
-      circle at 8% 86%,
-      rgba(169, 191, 165, 0.08) 0 1px,
-      transparent 1px 52px
-    );
-}
-
-.tituloSeccionClaro {
-  color: var(--nande-white);
-  font-size: var(--nande-texto-h2);
-  margin-bottom: var(--nande-esp-3);
-}
-
-.explorandoBajada {
-  color: var(--nande-green-light);
-  font-size: var(--nande-texto-lg);
-  margin-bottom: var(--nande-esp-5);
-  max-width: var(--nande-medida);
-}
-
-.explorandoGrilla {
-  display: grid;
-  gap: var(--nande-esp-4);
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.explorandoItem {
-  background-color: rgba(250, 242, 234, 0.06);
-  border: 1px solid rgba(169, 191, 165, 0.28);
-  border-radius: var(--nande-radio-lg);
-  padding: var(--nande-esp-4);
-}
-
-.explorandoEstado {
-  color: var(--nande-orange);
-  display: inline-block;
-  font-size: var(--nande-texto-xs);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  margin-bottom: var(--nande-esp-2);
-  text-transform: uppercase;
-}
-
-.explorandoTitulo {
-  color: var(--nande-white);
-  font-size: var(--nande-texto-h4);
-  font-weight: 600;
-  margin-bottom: var(--nande-esp-2);
-}
-
-.explorandoTexto {
-  color: var(--nande-green-light);
-  font-size: var(--nande-texto-sm);
-  line-height: 1.6;
-  margin: 0;
-}
-
-/* --- El trabajo en el terreno --------------------------------------------- */
-.galeriaSeccion {
-  background-color: var(--nande-crema);
-  padding: var(--nande-esp-8) 0;
-}
-
-.galeria {
-  display: grid;
-  gap: var(--nande-esp-4);
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.galeriaItem {
-  margin: 0;
-}
-
-.galeriaImagen {
-  border-radius: var(--nande-radio-lg);
-  display: block;
-  height: auto;
-  width: 100%;
-}
-
-.galeriaPie {
-  color: var(--nande-green-dark);
-  font-size: var(--nande-texto-sm);
-  margin-top: var(--nande-esp-2);
-}
-
-/* --- Por dónde empezar ---------------------------------------------------- */
-.puertasSeccion {
-  background-color: var(--nande-white);
-  padding: var(--nande-esp-8) 0;
 }
 
 .puertasGrilla {
@@ -379,34 +169,21 @@
 /* --- Responsive ----------------------------------------------------------- */
 @media screen and (max-width: 996px) {
   .hero {
-    padding: var(--nande-esp-6) 0;
+    padding-top: var(--nande-esp-6);
   }
 
-  .heroContenido {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .contadores,
-  .explorandoGrilla,
   .puertasGrilla {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .hacemosGrilla,
-  .galeria {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media screen and (max-width: 600px) {
-  .contadores,
-  .explorandoGrilla,
   .puertasGrilla {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .heroBotones {
-    flex-direction: column;
     align-items: stretch;
+    flex-direction: column;
   }
 }

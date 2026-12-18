@@ -160,7 +160,7 @@ página de contacto y participación.
 **Resuelto 4.2 — Financiador actual.**
 ARDC se publica como financiador actual en `/transparencia`. El colectivo publica sus gastos y sus
 ingresos de forma abierta en Open Collective, y la página enlaza a la donación, a los gastos y a las
-transacciones. Los montos en el sitio quedan pendientes hasta que el equipo defina qué puede publicarse.
+transacciones. Cuando haya más apoyos se verá cómo gestionarlos.
 
 Dónde aparece hoy el financiador y Open Collective:
 
@@ -190,6 +190,11 @@ Se quitó del pie porque la portada ya ofrece "Cómo participar" y porque "Recur
 Exploraciones y Bitácora. Con eso, la única puerta permanente a `/participacion` es el llamado de la
 portada: si conviene, se vuelve a sumar el enlace en `src/data/pie.ts`.
 
+**Resuelto 4.5 — Tipografía del sitio.**
+El paquete de la fuente declara la familia como "Lexend Variable" y el sitio pedía "Lexend", así que todo
+el sitio se estaba viendo con la tipografía del sistema. Corregido: ahora todo el texto usa Lexend, y
+Century Gothic queda solo para el nombre del logotipo, como pide el manual.
+
 ---
 
 ## 5. Pendientes de definición
@@ -203,6 +208,8 @@ portada: si conviene, se vuelve a sumar el enlace en `src/data/pie.ts`.
 - **Nombres de brigadas** en la documentación y en la bitácora (punto 1.5).
 - **Nombres de las secciones** de la barra lateral de Exploraciones: hoy muestra el `sidebar_label` de
   cada archivo.
+- **Reutilizar en la página de Proyecto** los bloques de "Qué hacemos hoy" y "Lo que estamos explorando",
+  que quedaron fuera de la portada.
 - **Temas de las exploraciones**: las etiquetas están en el frontmatter y registradas en `docs/tags.yml`,
   pero el plugin no las muestra. Si querés verlas en cada exploración, se puede sumar una línea de
   "Temas" con el mismo mecanismo de la fecha.

@@ -47,8 +47,10 @@
   /* Color de alerta: legible sobre la superficie de cada modo */
   --nande-alerta: var(--nande-red);
 
-  /* Tipografía: Lexend es el sistema tipográfico de la marca */
-  --nande-fuente: 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Tipografía: Lexend es el sistema tipográfico de la marca.
+     El paquete variable declara la familia como "Lexend Variable". */
+  --nande-fuente: 'Lexend Variable', 'Lexend', system-ui, -apple-system,
+    'Segoe UI', sans-serif;
   --nande-fuente-marca: 'Century Gothic', var(--nande-fuente);
   --nande-fuente-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --nande-peso-cuerpo: 400;
