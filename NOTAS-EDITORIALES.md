@@ -215,3 +215,25 @@ Century Gothic queda solo para el nombre del logotipo, como pide el manual.
   "Temas" con el mismo mecanismo de la fecha.
 - **Fechas de la lista de /bitacora**: la lista del cuerpo de la página se mantiene a mano; la barra
   lateral se genera sola.
+
+---
+
+## 6. Modo oscuro
+
+**Resuelto 6.1 — La barra, el menú de temas y el pie en modo oscuro.**
+La barra superior conservaba el crema de marca en los dos temas y varios textos estaban fijos en el
+verde oscuro (`--nande-green-dark`): sobre fondo oscuro quedaban invisibles, entre ellos los íconos del
+interruptor de tema y las opciones del menú de temas. Ahora hay tokens semánticos
+(`--nande-texto`, `--nande-superficie-navbar`, `--nande-texto-navbar`, `--nande-texto-marca`) que el
+tema oscuro redefine, y ningún componente vuelve a fijar un color de tema claro.
+
+**Decisión 6.2 — El pie sigue siendo oscuro en los dos temas.**
+El pie oscuro es parte de la identidad (la noche del paisaje del manual) y funciona bien sobre la
+portada clara; pasarlo a claro lo duplicaría con el crema de la página. En modo oscuro el pie baja un
+tono (`#16201a`) para que se siga leyendo como una capa propia, y la portada cierra en ese mismo verde
+para que el encuentro sea invisible.
+
+**Resuelto 6.3 — La portada tiene su propia versión oscura.**
+El degradé de la portada se rehízo en la paleta oscura: mismo recorrido (cielo, crema, arena,
+atardecer) con los tonos de la marca sobre fondo oscuro, el velo del hero en verde profundo y los
+textos en crema. La ilustración baja un 14 % de opacidad para no deslumbrar.

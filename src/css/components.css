@@ -6,9 +6,10 @@
    ========================================================================== */
 
 /* --- Barra de navegación ----------------------------------------------- */
-/* Fondo crema de marca: es lo que permite usar el símbolo en color. */
+/* Fondo crema de marca: es lo que permite usar el símbolo en color.
+   En el tema oscuro el token invierte a un verde profundo. */
 .navbar {
-  background-color: var(--nande-crema);
+  background-color: var(--nande-superficie-navbar);
   border-bottom: 1px solid var(--nande-linea);
   box-shadow: none;
 }
@@ -21,11 +22,11 @@
   font-family: var(--nande-fuente-marca);
   font-weight: 700;
   letter-spacing: 0.01em;
-  color: var(--nande-green-dark);
+  color: var(--nande-texto-marca);
 }
 
 .navbar__link {
-  color: var(--nande-green-dark);
+  color: var(--nande-texto-navbar);
   text-decoration: none;
   transition: text-decoration-color var(--nande-duracion) var(--nande-entrada);
   text-decoration: underline;
@@ -35,7 +36,7 @@
 
 .navbar__link:hover,
 .navbar__link:focus-visible {
-  color: var(--nande-green-dark);
+  color: var(--nande-texto-navbar);
   text-decoration: underline;
   text-decoration-color: var(--nande-green);
   text-decoration-thickness: 2px;
@@ -44,12 +45,18 @@
 .navbar__link--active {
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: var(--nande-green-dark);
+  text-decoration-color: var(--nande-texto-navbar);
   text-decoration-thickness: 2px;
 }
 
 .navbar__toggle {
-  color: var(--nande-green-dark);
+  color: var(--nande-texto-navbar);
+}
+
+/* Interruptor de tema: hereda el color de la barra para que el ícono del
+   modo activo se vea en los dos temas. */
+.navbar .clean-btn {
+  color: var(--nande-texto-navbar);
 }
 
 .navbar__items {
@@ -65,13 +72,13 @@
 }
 
 .dropdown__link {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   border-radius: var(--nande-radio-sm);
 }
 
 .dropdown__link:hover {
   background-color: var(--nande-fondo-2);
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
 }
 
 /* --- Pie de página ------------------------------------------------------ */
@@ -85,7 +92,7 @@
 }
 
 .alert__title {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-weight: 600;
 }
 
@@ -113,10 +120,6 @@
   color: var(--nande-red);
 }
 
-html[data-theme='dark'] .alert__title {
-  color: var(--nande-crema);
-}
-
 /* --- Tarjetas ------------------------------------------------------------ */
 .card,
 .docCard {
@@ -142,7 +145,7 @@ html[data-theme='dark'] .alert__title {
 
 .card__header h2,
 .card__header h3 {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
 }
 
 html[data-theme='dark'] .card,
@@ -155,7 +158,7 @@ html[data-theme='dark'] .docCard {
 .theme-doc-sidebar-menu .menu__link,
 .blogSidebar .menu__link,
 .menu__link {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-sm);
   font-weight: 500;
   line-height: 1.4;
@@ -166,14 +169,14 @@ html[data-theme='dark'] .docCard {
 .blogSidebar .menu__link:hover,
 .menu__link:hover {
   background-color: var(--nande-fondo-2);
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
 }
 
 .theme-doc-sidebar-menu .menu__link--active,
 .blogSidebar .menu__link--active,
 .menu__link--active {
   background-color: var(--nande-fondo-2);
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-weight: 600;
 }
 
@@ -188,11 +191,11 @@ html[data-theme='dark'] .docCard {
 }
 
 .table-of-contents__link:hover {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
 }
 
 .table-of-contents__link--active {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-weight: 600;
 }
 
@@ -218,7 +221,7 @@ html[data-theme='dark'] .docCard {
 }
 
 .pagination-nav__label {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-weight: 600;
 }
 
@@ -233,7 +236,7 @@ html[data-theme='dark'] .docCard {
   background-color: var(--nande-fondo-2);
   border: 1px solid var(--nande-linea);
   border-radius: var(--nande-radio-pill);
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-xs);
   padding: 0.15rem 0.6rem;
 }
@@ -243,20 +246,15 @@ html[data-theme='dark'] .docCard {
 .input {
   border: 1px solid var(--nande-linea-fuerte);
   border-radius: var(--nande-radio);
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-family: var(--nande-fuente);
 }
 
 .clean-input:focus,
 .input:focus {
-  border-color: var(--nande-green-dark);
+  border-color: var(--ifm-color-primary);
   box-shadow: 0 0 0 3px rgba(31, 42, 31, 0.16);
   outline: none;
-}
-
-html[data-theme='dark'] .clean-input,
-html[data-theme='dark'] .input {
-  color: var(--nande-crema);
 }
 
 /* --- Barras de progreso y separadores ------------------------------------ */

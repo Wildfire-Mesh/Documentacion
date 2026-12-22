@@ -221,7 +221,7 @@
     #9a7d55 18%,
     #4d573c 38%,
     #2b352a 62%,
-    #1f2a1f 100%
+    var(--nande-superficie-oscura) 100%
   );
   color: var(--nande-crema);
   padding: 11rem 0 var(--nande-esp-8);
@@ -264,6 +264,92 @@
   border-color: var(--nande-orange);
   color: var(--nande-green-dark);
   text-decoration: none;
+}
+
+/* --- Modo oscuro ---------------------------------------------------------- */
+/* La portada es una sola superficie: en el modo oscuro se repiten los mismos
+   tonos, ya en la paleta de la marca sobre fondo oscuro. */
+html[data-theme='dark'] .pagina,
+html[data-theme='dark'] .hero {
+  background-color: #171f19;
+}
+
+html[data-theme='dark'] .heroIlustracion {
+  opacity: 0.86;
+}
+
+html[data-theme='dark'] .heroVelo {
+  background: linear-gradient(
+    100deg,
+    #171f19 0%,
+    rgba(23, 31, 25, 0.94) 26%,
+    rgba(23, 31, 25, 0.45) 42%,
+    rgba(23, 31, 25, 0) 60%
+  );
+}
+
+html[data-theme='dark'] .heroNiebla {
+  background: linear-gradient(
+    180deg,
+    rgba(23, 31, 25, 0) 0%,
+    rgba(23, 31, 25, 0.45) 45%,
+    rgba(23, 31, 25, 0.9) 78%,
+    #171f19 100%
+  );
+}
+
+html[data-theme='dark'] .heroTitular,
+html[data-theme='dark'] .heroBajada {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .heroAntetitulo {
+  color: var(--nande-orange);
+}
+
+html[data-theme='dark'] .valoresSeccion {
+  background: linear-gradient(180deg, #171f19 0%, #1f2a22 100%);
+}
+
+html[data-theme='dark'] .puertasSeccion {
+  background: linear-gradient(180deg, #1f2a22 0%, #29342b 100%);
+}
+
+html[data-theme='dark'] .cierreSeccion {
+  background: linear-gradient(
+    180deg,
+    #29342b 0%,
+    #1d2721 45%,
+    var(--nande-superficie-oscura) 100%
+  );
+}
+
+html[data-theme='dark'] .valorTitulo,
+html[data-theme='dark'] .tituloSeccion,
+html[data-theme='dark'] .puertaTitulo {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .valorTexto,
+html[data-theme='dark'] .puertaTexto {
+  color: var(--ifm-color-content-secondary);
+}
+
+html[data-theme='dark'] .valor {
+  border-left-color: var(--nande-linea-fuerte);
+}
+
+html[data-theme='dark'] .puerta {
+  background-color: rgba(23, 31, 25, 0.75);
+  border-color: var(--nande-linea);
+}
+
+html[data-theme='dark'] .puerta:hover {
+  border-color: var(--nande-linea-fuerte);
+}
+
+html[data-theme='dark'] .puertaEnlace {
+  color: var(--nande-orange);
 }
 
 /* --- Responsive ----------------------------------------------------------- */

@@ -7,7 +7,7 @@
 }
 
 .titulo {
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   font-size: var(--nande-texto-sm);
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -27,7 +27,7 @@
 
 .enlace {
   border-radius: var(--nande-radio-sm);
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
   display: block;
   font-size: var(--nande-texto-sm);
   line-height: 1.35;
@@ -37,7 +37,7 @@
 
 .enlace:hover {
   background-color: var(--nande-fondo-2);
-  color: var(--nande-green-dark);
+  color: var(--ifm-color-content);
 }
 
 .nombre {

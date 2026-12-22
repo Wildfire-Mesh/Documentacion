@@ -47,6 +47,13 @@
   /* Color de alerta: legible sobre la superficie de cada modo */
   --nande-alerta: var(--nande-red);
 
+  /* Tokens semánticos: son los que consume cada componente, y el tema
+     oscuro los redefine. Ningún componente debe fijar un color de texto. */
+  --nande-texto: var(--nande-green-dark);
+  --nande-superficie-navbar: var(--nande-crema);
+  --nande-texto-navbar: var(--nande-green-dark);
+  --nande-texto-marca: var(--nande-green-dark);
+
   /* Tipografía: Lexend es el sistema tipográfico de la marca.
      El paquete variable declara la familia como "Lexend Variable". */
   --nande-fuente: 'Lexend Variable', 'Lexend', system-ui, -apple-system,
@@ -128,9 +135,9 @@
 
   --ifm-navbar-height: 4rem;
   --ifm-navbar-padding-horizontal: 1rem;
-  --ifm-navbar-background-color: var(--nande-crema);
-  --ifm-navbar-link-color: var(--nande-green-dark);
-  --ifm-navbar-link-hover-color: var(--nande-green-dark);
+  --ifm-navbar-background-color: var(--nande-superficie-navbar);
+  --ifm-navbar-link-color: var(--nande-texto-navbar);
+  --ifm-navbar-link-hover-color: var(--nande-texto-navbar);
 
   --ifm-footer-background-color: var(--nande-superficie-oscura);
   --ifm-footer-color: var(--nande-crema);
@@ -172,7 +179,20 @@ html[data-theme='dark'] {
   --ifm-color-content: var(--nande-crema);
   --ifm-color-content-secondary: #c3ccc0;
 
-  --ifm-navbar-background-color: var(--nande-crema);
+  /* La barra se oscurece: sobre crema, los iconos y los enlaces del tema
+     oscuro quedaban invisibles. */
+  --nande-texto: var(--nande-crema);
+  --nande-superficie-navbar: #16201a;
+  --nande-texto-navbar: var(--nande-crema);
+  --nande-texto-marca: var(--nande-crema);
+
+  --ifm-navbar-background-color: var(--nande-superficie-navbar);
+  --ifm-navbar-link-color: var(--nande-texto-navbar);
+  --ifm-navbar-link-hover-color: var(--nande-white);
+  --ifm-navbar-link-active-color: var(--nande-crema);
+  --ifm-dropdown-link-color: var(--nande-crema);
+  --ifm-dropdown-background-color: var(--nande-fondo-2);
+
   --ifm-footer-background-color: var(--nande-superficie-oscura);
 
   --docusaurus-highlighted-code-line-bg: rgba(250, 242, 234, 0.14);
@@ -202,7 +222,7 @@ html[data-theme='dark'] :focus-visible {
 }
 
 .navbar :focus-visible {
-  outline-color: var(--nande-green-dark);
+  outline-color: var(--nande-texto-navbar);
 }
 
 .footer :focus-visible {
