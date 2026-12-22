@@ -274,8 +274,8 @@ oscuro.
 
 **Resuelto 8.1 — La página dejó de ser un texto.**
 `/transparencia` pasó a tener identidad propia: banda de encabezado con el degradé de la portada, tarjetas
-de financiadores con su rótulo de rol, bloques de acceso a Open Collective, un panel de transparencia que
-explica el circuito del registro público, y un mosaico del equipamiento con fotos del trabajo en terreno.
+de financiadores, bloques de acceso a Open Collective, un panel de transparencia, el mosaico del
+equipamiento y un bloque final de ").aportar sin dinero" que deriva al formulario de contacto.
 
 **Resuelto 8.2 — Una sola fuente y ningún sistema de gestión.**
 Todo el contenido vive en `src/data/financiadores.ts`, en español e inglés. Para sumar un financiador, una
@@ -285,23 +285,47 @@ no se renderizan, así que la página no muestra espacios vacíos.
 **Resuelto 8.3 — Datos públicos de Open Collective.**
 `scripts/sync-opencollective.mjs` consulta la API GraphQL pública del colectivo (sin token) y escribe
 `src/data/opencollective.json`, que se versiona. Si la API no responde, el build sigue con el último dato
-guardado. La página muestra el circuito de transparencia y los enlaces al registro; **no muestra cifras**:
-la constante `publicarCifras` de `src/components/financiadores/Financiadores.tsx` las habilita cuando el
-equipo lo autorice.
+guardado.
 
-**Pendiente 8.4 — Confirmar quién es ARDC.**
-El sitio `ardc.org.au` redirige a `ardc.edu.au`, la *Australian Research Data Commons*, que no es lo mismo
-que *Amateur Radio Digital Communications*. La tarjeta usa el nombre tal como lo escribe el equipo y el
-enlace a `https://ardc.edu.au/`; hay que confirmar la organización y pedir su logotipo.
+**Resuelto 8.4 — El bloque de transparencia no publica cifras.**
+Se siguió el patrón que usan los proyectos grandes de código abierto sin fines de lucro (la guía de
+transparencia financiera de FOSShub, la página de Finanzadores de Soapbox y los principios de 2i2c):
+publicar **quién recibe el dinero, con qué nombre aparece el proyecto, en qué se usa, qué se puede
+consultar, qué no se publica y cada cuánto se informa**, y enlazar el registro abierto. No hay montos.
+La fila de totales queda implementada detrás de `publicarCifras` en
+`src/components/financiadores/Financiadores.tsx`, para activarla solo con autorización del equipo.
 
-**Pendiente 8.5 — Logotipos de terceros.**
-Ni ARDC ni Open Collective tienen logotipo en la página: las tarjetas работа con tratamiento tipográfico.
-Se necesitan los logos con su autorización antes de sumarlos.
+**Resuelto 8.5 — ARDC es Amateur Radio Digital Communications.**
+No es la *Australian Research Data Commons* (ese es otro organismo, en `ardc.edu.au`). ARDC es la fundación
+de California que apoya la radioafición y las comunicaciones digitales (`https://www.ardc.net/`), y su
+media kit autoriza a las organizaciones subvencionadas a usar el logotipo con la leyenda "hecho posible por una
+subvención de". El logotipo se descargó de su propio media kit y quedó en
+`static/img/financiadores/ardc-logo.jpg`.
 
-**Pendiente 8.6 — Organizaciones colaboradoras y brigadas.**
-Las dos categorías están implementadas y vacías. Cargarlas requiere la autorización de cada organización
-para publicar su nombre y su logotipo, y la confirmación de que las fotos de terreno puedan usarse acá.
+**Resuelto 8.6 — La aclaración de nombre.**
+La página incluye una nota que explica que Ñandé y WildFire Mesh son el mismo proyecto, que el nombre
+actual es Ñandé y que en Open Collective y ante ARDC el proyecto sigue figurando como WildFire Mesh.
 
-**Pendiente 8.7 — Qué cifras se publican.**
-La constante `publicarCifras` deja lista la fila de totales (recibido, gastado, cantidad de gastos
-publicados). Hay que decidir cuáles se autorizan antes de activarla.
+**Resuelto 8.7 — Las tres brigadas.**
+Chiviquín, La Chilca e Inchín aparecen con su rol y el enlace a su Instagram (tomados del blog del primer
+taller). **El consentimiento todavía no está pedido.** Para dar de baja una brigada alcanza con borrar su
+entrada en `financiadores.organizaciones.brigadas` (en `src/data/financiadores.ts`): si el arreglo queda
+vacío, el grupo no se muestra. Lo mismo corre para las organizaciones colaboradoras
+(`financiadores.organizaciones.colaboradoras`) y para los financiadores
+(`financiadores.apoyantes.items`). Para sacar solo la foto del taller, se borra el bloque `<figure>` de
+`TarjetasOrganizaciones` en `src/components/financiadores/Financiadores.tsx`.
+
+**Resuelto 8.8 — El equipamiento.**
+La lista es la que el proyecto suministró a cada brigada: un SenseCAP Solar Node P1 (con las baterías
+aportadas por el proyecto; el modelo que las incluye de fábrica es el P1 Pro y esta unidad no tiene GPS),
+un SenseCAP Card Tracker T-1000-E, un WisMesh Tag, un ThinkNode M1 y un Meshnology N37 (basado en el Wio
+Tracker L1). Las fotos salen del análisis de dispositivos de la bitácora.
+
+**Resuelto 8.9 — Las fotos.**
+Se usa la del primer taller práctico (San Isidro), que es la experiencia compartida con las tres brigadas.
+No se usan las fotos de la experiencia con La Chilca: son otra experiencia y no van en esta sección.
+
+**Resuelto 8.10 — El enganche con el contacto.**
+La página cierra con "Aportar sin dinero": seis formas de aportar que no requieren dinero (reportar un
+problema, documentar una experiencia, traducir, acompañar una capacitación, sumar materiales o dispositivos
+y conectar una brigada) y un botón que deriva a `/participacion`.

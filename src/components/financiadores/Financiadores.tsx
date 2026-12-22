@@ -1,4 +1,5 @@
 import type {ReactNode} from 'react';
+import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {financiadores} from '@site/src/data/financiadores';
 import datosColectivo from '@site/src/data/opencollective.json';
@@ -13,11 +14,10 @@ import styles from './Financiadores.module.css';
  * inglés) y los datos públicos del colectivo de Open Collective llegan desde
  * src/data/opencollective.json, que genera scripts/sync-opencollective.mjs.
  *
- * Las cifras no se publican mientras el equipo no las autorice: la constante
- * `publicarCifras` de este archivo lo controla.
+ * La página no publica cifras: la constante `publicarCifras` de este archivo
+ * las habilita solo cuando el equipo lo autoriza.
  */
 
-/** Publicar o no las cifras del colectivo. Requiere autorización del equipo. */
 const publicarCifras = false;
 
 function useTextos() {
@@ -27,6 +27,16 @@ function useTextos() {
     es,
     t: (texto: {es: string; en: string}) => (es ? texto.es : texto.en),
   };
+}
+
+/**
+ * Convierte los **marcados** de los textos en negrita, para que un dato
+ * clave dentro de un párrafo se destaque sin escribir HTML en los datos.
+ */
+function conNegrita(texto: string): ReactNode[] {
+  return texto.split('**').map((parte, indice) =>
+    indice % 2 === 1 ? <strong key={indice}>{parte}</strong> : parte,
+  );
 }
 
 function fechaCorta(iso: string | null): string {
@@ -82,61 +92,80 @@ export function BandaFinanciadores(): ReactNode {
   );
 }
 
-/** Financiadores, organizaciones colaboradoras y brigadas, por tipo de vínculo. */
+/** Aclaración de nombre: Ñandé y WildFire Mesh son el mismo proyecto. */
+export function NotaNombre(): ReactNode {
+  const {t} = useTextos();
+  return (
+    <aside className={styles.nota}>
+      <p className={styles.notaTitulo}>{t(financiadores.nombre.titulo)}</p>
+      <p className={styles.notaTexto}>{conNegrita(t(financiadores.nombre.texto))}</p>
+    </aside>
+  );
+}
+
+/** Los financiadores, en tarjetas. */
 export function TarjetasFinanciadores(): ReactNode {
   const {t} = useTextos();
+  return (
+    <div className={styles.tarjetas}>
+      {financiadores.apoyantes.items.map((item) => (
+        <article className={styles.tarjeta} key={item.clave}>
+          {item.marca ? (
+            <p className={styles.tarjetaMarca}>{t(item.marca)}</p>
+          ) : null}
+          {item.logo ? (
+            <img
+              src={useBaseUrl(item.logo)}
+              alt={item.nombre}
+              className={styles.tarjetaLogo}
+            />
+          ) : (
+            <span className={styles.tarjetaNombre}>{item.nombre}</span>
+          )}
+          <div className={styles.tarjetaCabecera}>
+            {item.logo ? null : (
+              <span className={styles.tarjetaNombre}>{item.nombre}</span>
+            )}
+            <span className={styles.tarjetaRol}>{t(item.rol)}</span>
+          </div>
+          <p className={styles.tarjetaTexto}>{t(item.descripcion)}</p>
+          {item.href ? (
+            <a
+              className={styles.tarjetaEnlace}
+              href={item.href}
+              target="_blank"
+              rel="noopener noreferrer">
+              {item.enlace ? t(item.enlace) : item.nombre}
+              <span aria-hidden="true"> →</span>
+            </a>
+          ) : null}
+        </article>
+      ))}
+    </div>
+  );
+}
 
-  type ItemGrupo = {
-    clave: string;
-    nombre: string;
-    descripcion: {es: string; en: string};
-    href?: string;
-    logo?: string;
-    rol?: {es: string; en: string};
-    enlace?: {es: string; en: string};
-  };
+/** Organizaciones colaboradoras y brigadas. */
+export function TarjetasOrganizaciones(): ReactNode {
+  const {t} = useTextos();
+  const base = useBaseUrl('/');
 
-  const grupos: {
-    clave: string;
-    titulo: {es: string; en: string};
-    items: ItemGrupo[];
-  }[] = [
-    {
-      clave: 'financiadores',
-      titulo: financiadores.organizaciones.categorias[0].titulo,
-      items: financiadores.apoyantes.items.map((item) => ({
-        clave: item.clave,
-        nombre: item.nombre,
-        descripcion: item.descripcion,
-        href: item.href,
-        logo: item.logo,
-        rol: item.rol,
-        enlace: item.enlace,
-      })),
-    },
+  const grupos = [
     {
       clave: 'colaboradoras',
       titulo: financiadores.organizaciones.categorias[1].titulo,
-      items: financiadores.organizaciones.colaboradoras.map((item) => ({
-        clave: item.clave,
-        nombre: item.nombre,
-        descripcion: item.descripcion,
-        href: item.href,
-        logo: item.logo,
-      })),
+      items: financiadores.organizaciones.colaboradoras,
     },
     {
       clave: 'brigadas',
       titulo: financiadores.organizaciones.categorias[2].titulo,
-      items: financiadores.organizaciones.brigadas.map((item) => ({
-        clave: item.clave,
-        nombre: item.nombre,
-        descripcion: item.descripcion,
-        href: item.href,
-        logo: item.logo,
-      })),
+      items: financiadores.organizaciones.brigadas,
     },
   ].filter((grupo) => grupo.items.length > 0);
+
+  if (grupos.length === 0) {
+    return null;
+  }
 
   return (
     <div className={styles.grupos}>
@@ -146,19 +175,9 @@ export function TarjetasFinanciadores(): ReactNode {
           <div className={styles.tarjetas}>
             {grupo.items.map((item) => (
               <article className={styles.tarjeta} key={item.clave}>
-                <div className={styles.tarjetaCabeza}>
-                  {item.logo ? (
-                    <img
-                      src={useBaseUrl(item.logo)}
-                      alt={item.nombre}
-                      className={styles.tarjetaLogo}
-                    />
-                  ) : (
-                    <span className={styles.tarjetaNombre}>{item.nombre}</span>
-                  )}
-                  {item.rol ? (
-                    <span className={styles.tarjetaRol}>{t(item.rol)}</span>
-                  ) : null}
+                <div className={styles.tarjetaCabecera}>
+                  <span className={styles.tarjetaNombre}>{item.nombre}</span>
+                  <span className={styles.tarjetaRol}>{t(item.rol)}</span>
                 </div>
                 <p className={styles.tarjetaTexto}>{t(item.descripcion)}</p>
                 {item.href ? (
@@ -176,6 +195,24 @@ export function TarjetasFinanciadores(): ReactNode {
           </div>
         </section>
       ))}
+
+      <figure className={styles.terrenoFoto}>
+        <img
+          src={`${base}img/financiadores/taller-brigadas.jpg`}
+          alt={t({
+            es: 'La primera capacitación práctica de Ñandé, con las brigadas Chiviquín, La Chilca e Inchín y los equipos entregados.',
+            en: 'Ñandé’s first hands-on workshop, with the Chiviquín, La Chilca and Inchín brigades and the equipment provided.',
+          })}
+          className={styles.terrenoImagen}
+          loading="lazy"
+        />
+        <figcaption className={styles.terrenoPie}>
+          {t({
+            es: 'Primera capacitación práctica, en San Isidro (Santa María, Córdoba).',
+            en: 'First hands-on workshop, in San Isidro (Santa María, Córdoba).',
+          })}
+        </figcaption>
+      </figure>
     </div>
   );
 }
@@ -203,24 +240,23 @@ export function BloqueAportar(): ReactNode {
   );
 }
 
-/** Transparencia: cómo funciona el registro público y dónde se consulta. */
+/** Transparencia: quién recibe, en qué se usa, qué se publica y dónde. */
 export function PanelTransparencia(): ReactNode {
   const {t, es} = useTextos();
   const fecha = fechaCorta(datosColectivo.ultimaTransaccion);
 
   return (
     <div className={styles.panel}>
-      <ol className={styles.pasos}>
-        {financiadores.transparencia.pasos.map((paso, indice) => (
-          <li className={styles.paso} key={paso.clave}>
-            <span className={styles.pasoNumero}>{indice + 1}</span>
-            <div>
-              <p className={styles.pasoTitulo}>{t(paso.titulo)}</p>
-              <p className={styles.pasoTexto}>{t(paso.texto)}</p>
-            </div>
-          </li>
+      <dl className={styles.fichas}>
+        {financiadores.transparencia.pasos.map((paso) => (
+          <div className={styles.ficha} key={paso.clave}>
+            <dt className={styles.fichaPregunta}>{t(paso.pregunta)}</dt>
+            <dd className={styles.fichaRespuesta}>
+              {conNegrita(t(paso.respuesta))}
+            </dd>
+          </div>
         ))}
-      </ol>
+      </dl>
 
       {publicarCifras && datosColectivo.totales.recibido !== null ? (
         <div className={styles.cifras}>
@@ -273,7 +309,7 @@ export function PanelTransparencia(): ReactNode {
   );
 }
 
-/** Equipamiento puesto a disposición de las brigadas y fotos del trabajo. */
+/** El equipamiento que el proyecto suministró a cada brigada. */
 export function MosaicoEquipamiento(): ReactNode {
   const {t} = useTextos();
   const base = useBaseUrl('/');
@@ -296,31 +332,31 @@ export function MosaicoEquipamiento(): ReactNode {
           </figure>
         ))}
       </div>
+    </div>
+  );
+}
 
-      <div className={styles.terreno}>
-        <figure className={styles.terrenoFoto}>
-          <img
-            src={`${base}img/financiadores/taller-1.jpg`}
-            alt={t({
-              es: 'El primer taller práctico de Ñandé, con el equipo y los dispositivos en manos de los participantes.',
-              en: 'Ñandé’s first hands-on workshop, with the team and the devices in the participants’ hands.',
-            })}
-            className={styles.terrenoImagen}
-            loading="lazy"
-          />
-        </figure>
-        <figure className={styles.terrenoFoto}>
-          <img
-            src={`${base}img/financiadores/brigada-caminata.jpg`}
-            alt={t({
-              es: 'Una brigada en marcha con el equipo de Ñandé en el terreno.',
-              en: 'A brigade on the move with the Ñandé equipment in the field.',
-            })}
-            className={styles.terrenoImagen}
-            loading="lazy"
-          />
-        </figure>
-      </div>
+/** Las formas de aportar que no requieren dinero. */
+export function OtrasAportaciones(): ReactNode {
+  const {t} = useTextos();
+  return (
+    <div className={styles.otras}>
+      <p className={styles.otrasBajada}>
+        {t(financiadores.otrasAportaciones.bajada)}
+      </p>
+      <ul className={styles.otrasLista}>
+        {financiadores.otrasAportaciones.items.map((item) => (
+          <li className={styles.otra} key={item.clave}>
+            <p className={styles.otraTitulo}>{t(item.titulo)}</p>
+            <p className={styles.otraTexto}>{t(item.texto)}</p>
+          </li>
+        ))}
+      </ul>
+      <Link
+        className="button button--primary button--lg"
+        to="/participacion">
+        {t(financiadores.otrasAportaciones.boton)}
+      </Link>
     </div>
   );
 }
