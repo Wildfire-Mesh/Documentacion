@@ -1,57 +1,33 @@
 ---
 title: Financiadores y apoyos
-description: "Quiénes apoyan el proyecto, cómo se puede aportar y qué se publica sobre el uso de los recursos. La información se publica solo cuando el equipo de Ñandé la valida."
+description: "Quiénes apoyan el proyecto, cómo se puede aportar y dónde se publican los datos del colectivo. Toda la información financiera viene del registro público de Open Collective."
 keywords: [transparencia, financiadores, apoyos, recursos, ARDC, open collective, donaciones]
 ---
 
+import {
+  BandaFinanciadores,
+  TarjetasFinanciadores,
+  BloqueAportar,
+  PanelTransparencia,
+  MosaicoEquipamiento,
+} from '@site/src/components/financiadores/Financiadores';
+
 # Financiadores y apoyos
 
-## Apoyo actual
+<BandaFinanciadores />
 
-**ARDC** es el financiador actual del proyecto.
+## Apoyan el proyecto
 
-La información financiera detallada —montos, acuerdos y uso de los recursos— se publica cuando el equipo de
-Ñandé la valida. Hasta ese momento, esta página no muestra cifras.
+<TarjetasFinanciadores />
 
 ## Cómo aportar
 
-El proyecto recibe aportaciones por [Open Collective](https://opencollective.com/wildfiremesh), donde el
-colectivo publica de forma abierta los gastos, los ingresos y el balance:
+<BloqueAportar />
 
-- **[Hacer una aportación](https://opencollective.com/wildfiremesh/donate)** — una donación única o
-  recurrente.
-- **[Todas las formas de aportar](https://opencollective.com/wildfiremesh/contribute)** — spoiler
-  apadrinamiento y otras modalidades.
-- **[Gastos](https://opencollective.com/wildfiremesh/expenses)** y
-  **[transacciones](https://opencollective.com/wildfiremesh/transactions)** — el detalle de en qué se usa
-  cada aportación.
+## Transparencia financiera
 
-El colectivo se gestiona en Open Collective Europe Foundation, y el proyecto aparece con el nombre de
-**WildFire Mesh**.
+<PanelTransparencia />
 
-## Estado de la gestión
+## Equipamiento y apoyo a las brigadas
 
-El proyecto es gestionado por la organización **WildFire Mesh**, que también es la figura que aparece en los
-registros de la entidad que administra los apoyos. Los detalles de esa gestión se publicarán una vez
-confirmados por el equipo.
-
-## Qué se publica acá
-
-- **Quiénes apoyan el proyecto** — las organizaciones y personas que sostienen el trabajo, con la
-  autorización que cada una haya dado.
-- **Qué se financió** — equipamiento, materiales, traducción, impresión y logística asociados a hitos
-  concretos.
-- **Cómo se gestionan los recursos** — el vínculo con la organización que administra los fondos, cuando el
-  equipo defina qué puede hacerse público.
-- **Actividades y resultados documentados** — entregas de equipamiento, capacitaciones y pruebas, con fecha
-  y evidencia.
-
-## Próximos pasos
-
-1. Definir qué montos, acuerdos y rendiciones se pueden publicar en el sitio.
-2. Reunir las fechas y las evidencias de los hitos a documentar.
-3. Definir la periodicidad con la que esta página se actualizará.
-
----
-
-*Última revisión: 10 de diciembre de 2026.*
+<MosaicoEquipamiento />

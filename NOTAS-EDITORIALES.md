@@ -267,3 +267,41 @@ ahora se limita a 48 rem.
 **Resuelto 7.6 — Contraste del botón primario en modo oscuro.**
 El verde claro de la marca llevaba texto blanco; en oscuro el texto va en verde
 oscuro.
+
+---
+
+## 8. Financiadores y apoyos: página renovada
+
+**Resuelto 8.1 — La página dejó de ser un texto.**
+`/transparencia` pasó a tener identidad propia: banda de encabezado con el degradé de la portada, tarjetas
+de financiadores con su rótulo de rol, bloques de acceso a Open Collective, un panel de transparencia que
+explica el circuito del registro público, y un mosaico del equipamiento con fotos del trabajo en terreno.
+
+**Resuelto 8.2 — Una sola fuente y ningún sistema de gestión.**
+Todo el contenido vive en `src/data/financiadores.ts`, en español e inglés. Para sumar un financiador, una
+organización colaboradora o una brigada alcanza con agregar una entrada; los grupos sin entradas confirmadas
+no se renderizan, así que la página no muestra espacios vacíos.
+
+**Resuelto 8.3 — Datos públicos de Open Collective.**
+`scripts/sync-opencollective.mjs` consulta la API GraphQL pública del colectivo (sin token) y escribe
+`src/data/opencollective.json`, que se versiona. Si la API no responde, el build sigue con el último dato
+guardado. La página muestra el circuito de transparencia y los enlaces al registro; **no muestra cifras**:
+la constante `publicarCifras` de `src/components/financiadores/Financiadores.tsx` las habilita cuando el
+equipo lo autorice.
+
+**Pendiente 8.4 — Confirmar quién es ARDC.**
+El sitio `ardc.org.au` redirige a `ardc.edu.au`, la *Australian Research Data Commons*, que no es lo mismo
+que *Amateur Radio Digital Communications*. La tarjeta usa el nombre tal como lo escribe el equipo y el
+enlace a `https://ardc.edu.au/`; hay que confirmar la organización y pedir su logotipo.
+
+**Pendiente 8.5 — Logotipos de terceros.**
+Ni ARDC ni Open Collective tienen logotipo en la página: las tarjetas работа con tratamiento tipográfico.
+Se necesitan los logos con su autorización antes de sumarlos.
+
+**Pendiente 8.6 — Organizaciones colaboradoras y brigadas.**
+Las dos categorías están implementadas y vacías. Cargarlas requiere la autorización de cada organización
+para publicar su nombre y su logotipo, y la confirmación de que las fotos de terreno puedan usarse acá.
+
+**Pendiente 8.7 — Qué cifras se publican.**
+La constante `publicarCifras` deja lista la fila de totales (recibido, gastado, cantidad de gastos
+publicados). Hay que decidir cuáles se autorizan antes de activarla.

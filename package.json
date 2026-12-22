@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "start": "node scripts/sync-articulos.mjs && docusaurus start",
+    "start": "node scripts/sync-articulos.mjs && node scripts/sync-opencollective.mjs && docusaurus start",
     "start:clean": "node -e \"const fs=require('fs');['node_modules/.cache','.docusaurus'].forEach(d=>fs.rmSync(d,{recursive:true,force:true}))\" && docusaurus start",
-    "build": "node scripts/sync-articulos.mjs && docusaurus build",
+    "build": "node scripts/sync-articulos.mjs && node scripts/sync-opencollective.mjs && docusaurus build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",

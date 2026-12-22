@@ -1,0 +1,401 @@
+/**
+ * Estilos de la página "Financiadores y apoyos".
+ * Todos los valores vienen de los tokens de src/css/custom.css.
+ */
+
+/* --- Banda de encabezado -------------------------------------------------- */
+.banda {
+  background: linear-gradient(180deg, #f4ece1 0%, #eadcc7 100%);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  margin-bottom: var(--nande-esp-6);
+  padding: var(--nande-esp-6);
+}
+
+.bandaAntetitulo {
+  color: var(--nande-red);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--nande-esp-3);
+  text-transform: uppercase;
+}
+
+.bandaBajada {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-lg);
+  line-height: var(--nande-interlineado);
+  margin-bottom: var(--nande-esp-5);
+  max-width: 46rem;
+}
+
+.bandaBotones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-3);
+}
+
+/* --- Grupos y tarjetas ---------------------------------------------------- */
+.grupos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-6);
+}
+
+.grupo {
+  margin-bottom: var(--nande-esp-5);
+}
+
+.grupoTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--nande-esp-3);
+  text-transform: uppercase;
+}
+
+.tarjetas {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.tarjeta {
+  background-color: var(--nande-fondo);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-3);
+  padding: var(--nande-esp-5);
+  transition: border-color var(--nande-duracion) var(--nande-entrada),
+    box-shadow var(--nande-duracion) var(--nande-entrada);
+}
+
+.tarjeta:hover {
+  border-color: var(--nande-linea-fuerte);
+  box-shadow: var(--nande-sombra-2);
+}
+
+.tarjetaCabeza {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-3);
+  justify-content: space-between;
+}
+
+.tarjetaNombre {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h3);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+}
+
+.tarjetaLogo {
+  height: 2.5rem;
+  width: auto;
+}
+
+.tarjetaRol {
+  background-color: var(--nande-fondo-2);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-pill);
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.7rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.tarjetaTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tarjetaEnlace {
+  color: var(--nande-red);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  margin-top: auto;
+  text-decoration: none;
+}
+
+.tarjetaEnlace:hover {
+  color: var(--nande-red);
+  text-decoration: underline;
+}
+
+/* --- Bloques de texto y enlaces ------------------------------------------- */
+.bloque {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-5);
+}
+
+.bloqueTexto {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  line-height: var(--nande-interlineado);
+  margin: 0;
+  max-width: 48rem;
+}
+
+.enlaces {
+  display: grid;
+  gap: var(--nande-esp-3);
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.enlace {
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-1);
+  padding: var(--nande-esp-4);
+  text-decoration: none;
+  transition: background-color var(--nande-duracion) var(--nande-entrada),
+    border-color var(--nande-duracion) var(--nande-entrada);
+}
+
+.enlace:hover {
+  background-color: var(--nande-fondo-2);
+  border-color: var(--nande-linea-fuerte);
+  text-decoration: none;
+}
+
+.enlaceTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+}
+
+.enlace:hover .enlaceTitulo {
+  color: var(--nande-green-dark);
+}
+
+.enlaceTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.5;
+}
+
+/* --- Panel de transparencia ----------------------------------------------- */
+.panel {
+  background-color: var(--nande-fondo-2);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-5);
+  padding: var(--nande-esp-5);
+}
+
+.pasos {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.paso {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--nande-esp-3);
+}
+
+.pasoNumero {
+  align-items: center;
+  background-color: var(--nande-green);
+  border-radius: 50%;
+  color: var(--nande-white);
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  height: 1.75rem;
+  justify-content: center;
+  width: 1.75rem;
+}
+
+.pasoTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+  margin-bottom: var(--nande-esp-1);
+}
+
+.pasoTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.cifras {
+  border-bottom: 1px solid var(--nande-linea);
+  border-top: 1px solid var(--nande-linea);
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  padding: var(--nande-esp-4) 0;
+}
+
+.cifra {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-1);
+}
+
+.cifraValor {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h2);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.cifraEtiqueta {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.sello {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-xs);
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+/* --- Equipamiento -------------------------------------------------------- */
+.mosaico {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+}
+
+.equipo {
+  background-color: var(--nande-fondo);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  margin: 0;
+  overflow: hidden;
+}
+
+.equipoImagen {
+  background-color: var(--nande-fondo-2);
+  display: block;
+  height: 15rem;
+  object-fit: contain;
+  width: 100%;
+}
+
+.equipoPie {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-1);
+  padding: var(--nande-esp-4);
+}
+
+.equipoNombre {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+}
+
+.equipoTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.5;
+}
+
+/* --- Fotos del trabajo en terreno ----------------------------------------- */
+.terreno {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.terrenoFoto {
+  border-radius: var(--nande-radio-lg);
+  margin: 0;
+  overflow: hidden;
+}
+
+.terrenoImagen {
+  aspect-ratio: 3 / 2;
+  background-color: var(--nande-fondo-2);
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* --- Modo oscuro ---------------------------------------------------------- */
+html[data-theme='dark'] .banda {
+  background: linear-gradient(180deg, #1b241d 0%, #232e26 100%);
+}
+
+html[data-theme='dark'] .bandaAntetitulo {
+  color: var(--nande-orange);
+}
+
+html[data-theme='dark'] .bandaBajada,
+html[data-theme='dark'] .tarjetaNombre,
+html[data-theme='dark'] .tarjetaRol,
+html[data-theme='dark'] .grupoTitulo,
+html[data-theme='dark'] .enlaceTitulo,
+html[data-theme='dark'] .pasoTitulo,
+html[data-theme='dark'] .cifraValor,
+html[data-theme='dark'] .equipoNombre {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .tarjeta,
+html[data-theme='dark'] .equipo {
+  background-color: rgba(23, 31, 25, 0.6);
+}
+
+html[data-theme='dark'] .panel {
+  background-color: rgba(23, 31, 25, 0.6);
+}
+
+html[data-theme='dark'] .enlace:hover {
+  background-color: rgba(23, 31, 25, 0.9);
+}
+
+/* --- Responsive ----------------------------------------------------------- */
+@media screen and (max-width: 996px) {
+  .banda {
+    padding: var(--nande-esp-5);
+  }
+
+  .mosaico {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .bandaBotones {
+    flex-direction: column;
+  }
+
+  .tarjetas,
+  .enlaces,
+  .pasos,
+  .cifras,
+  .mosaico,
+  .terreno {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+}

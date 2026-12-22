@@ -1,0 +1,629 @@
+{
+  "colectivo": "WildfireMesh",
+  "slug": "wildfiremesh",
+  "moneda": "USD",
+  "actualizado": "2026-12-22T14:39:16.444Z",
+  "totales": {
+    "recibido": 62775,
+    "gastado": 0,
+    "balance": 25677
+  },
+  "conteo": {
+    "gastos": 42,
+    "transacciones": 45
+  },
+  "ultimaTransaccion": "2026-12-09T02:56:53.350Z",
+  "gastos": [
+    {
+      "id": "ex_nxZoJbspKgoVui8s7OYpC",
+      "descripcion": "Factura de pago de impuestos por la compra de equipamento ya reintegrado.",
+      "monto": 52986964,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_Kh9R7Y81Q3bkUVrf2nm5I",
+      "descripcion": "Compra de 3 SenseCAP T-1000E",
+      "monto": 21165,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_9Q4y5FHx5oVA3aNV7f2Ym",
+      "descripcion": "Compra de 3 SenseCAP Solar Node P1 Pro",
+      "monto": 31919,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_LKthUGT9VmdhEwfMtUHyJ",
+      "descripcion": "Compra de 3 Heltec MeshPocket Qi2 Power Bank 10.000mAh",
+      "monto": 37671,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_fMOrBJGMdzWuq0OAJkoj5",
+      "descripcion": "Compra de 3 T-Deck",
+      "monto": 40084,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_2itaDZS6wqbvG9WvaEvZ2",
+      "descripcion": "Compra de 3 ThinkNode M5 Pro",
+      "monto": 19487,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_kqazTmF55ObdEmPupz0kK",
+      "descripcion": "Compra de 3 Wio Tracker L1 Pro",
+      "monto": 23321,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_OtaBRJRtr24uER9OpdbIR",
+      "descripcion": "Compra de 1 Spec5 Voyager",
+      "monto": 32357,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_M88OVkwYYORkkPAMw1Z3E",
+      "descripcion": "Compra de 3 WisMesh Tag en AliExpress",
+      "monto": 11700,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_4zhEzr7vYUVYfNxCP5c6B",
+      "descripcion": "Compra de dos packs de nodos Meshnology N37 vía Amazon.",
+      "monto": 24730,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_34ZOm8bqUZk9emuCmLCDt",
+      "descripcion": "Prestación de servicios profesionales del mes de Mayo",
+      "monto": 60000,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_XzZdzP0GUgAYp5yLvmyML",
+      "descripcion": "Prestación de servicios profesionales del mes de Abril",
+      "monto": 60000,
+      "estado": "APPROVED",
+      "fecha": null
+    },
+    {
+      "id": "ex_unvaeGJXQGnQLWWyrnw7n",
+      "descripcion": "Silicagel 500gr",
+      "monto": 2361158,
+      "estado": "PAID",
+      "fecha": "2026-12-09T02:56:52.000Z"
+    },
+    {
+      "id": "ex_tRebWGRyy10APbYm9LLyE",
+      "descripcion": "3d printing filament yellow, black and white",
+      "monto": 5397000,
+      "estado": "PAID",
+      "fecha": "2026-12-09T02:56:52.000Z"
+    },
+    {
+      "id": "ex_T2ip4Z2cQdK0QhBYFBLMX",
+      "descripcion": "Prestación de servicios profesionales",
+      "monto": 74700,
+      "estado": "PAID",
+      "fecha": "2026-12-08T11:19:07.000Z"
+    },
+    {
+      "id": "ex_BB1m5BMoBWO5mhV5vWmLe",
+      "descripcion": "Prestación de servicios profesionales",
+      "monto": 64700,
+      "estado": "PAID",
+      "fecha": "2026-12-08T11:19:07.000Z"
+    },
+    {
+      "id": "ex_Al1LUdTEQQOpiS1e4deZO",
+      "descripcion": "Prestación de servicios profesionales",
+      "monto": 74700,
+      "estado": "PAID",
+      "fecha": "2026-12-08T11:19:07.000Z"
+    },
+    {
+      "id": "ex_oEkIXhxpNgkdJoT6aoojX",
+      "descripcion": "Postproducción audiovisual proyecto \"Nande\"",
+      "monto": 76000000,
+      "estado": "PAID",
+      "fecha": "2026-12-02T03:08:30.000Z"
+    },
+    {
+      "id": "ex_iS1RRrXYnZiL7h62it9Nz",
+      "descripcion": "Registro audiovisual de taller",
+      "monto": 30500000,
+      "estado": "PAID",
+      "fecha": "2026-12-02T03:08:30.000Z"
+    },
+    {
+      "id": "ex_E04Yd1amJmS6vhHjPmNgg",
+      "descripcion": "Expenses pending to be reimbursed",
+      "monto": 87681,
+      "estado": "PAID",
+      "fecha": "2026-11-11T02:52:41.000Z"
+    },
+    {
+      "id": "ex_R3NhNCqXvjXypBkFRN7ZB",
+      "descripcion": "Administracion del Proyecto Wildfiremesh",
+      "monto": 518800,
+      "estado": "INCOMPLETE",
+      "fecha": null
+    },
+    {
+      "id": "ex_KAVhJjnfdWCq7ymFdnuiY",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Junio 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": 80000,
+      "estado": "PAID",
+      "fecha": "2026-09-08T13:37:44.000Z"
+    },
+    {
+      "id": "ex_TWhBpriFsIgRZm6DOiCks",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Mayo 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": 80000,
+      "estado": "PAID",
+      "fecha": "2026-09-08T13:37:45.000Z"
+    },
+    {
+      "id": "ex_k6kQ88jOcI3QzsW1mC27T",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Abril 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": 80000,
+      "estado": "PAID",
+      "fecha": "2026-09-08T13:37:55.000Z"
+    },
+    {
+      "id": "ex_odhTThWUrpyUeajGfKpsV",
+      "descripcion": "office toilet seat",
+      "monto": 5195864,
+      "estado": "PAID",
+      "fecha": "2026-07-20T20:15:51.000Z"
+    },
+    {
+      "id": "ex_RUNq1MllhxzfOx54pPYUN",
+      "descripcion": "Office chair",
+      "monto": 27219799,
+      "estado": "PAID",
+      "fecha": "2026-07-16T15:01:32.000Z"
+    },
+    {
+      "id": "ex_CpwR4KV8eHPxjJ5IMT6R9",
+      "descripcion": "Reintegro pago honorarios servicios profesionales mayo, julio y agosto",
+      "monto": 180000,
+      "estado": "PAID",
+      "fecha": "2026-07-13T12:26:31.000Z"
+    },
+    {
+      "id": "ex_jm4LxvyQEE5U7N18aBQHw",
+      "descripcion": "Gestión de Proyecto WildfireMesh Mayo, Junio y Julio 2026",
+      "monto": 360000,
+      "estado": "PAID",
+      "fecha": "2026-07-13T12:26:31.000Z"
+    },
+    {
+      "id": "ex_NYEWBWOylPwZB7G2JLD5Q",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Marzo 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": 80000,
+      "estado": "PAID",
+      "fecha": "2026-07-06T20:00:45.000Z"
+    },
+    {
+      "id": "ex_o80kV89p33U37gKtDrvxs",
+      "descripcion": "stove for office",
+      "monto": 17849915,
+      "estado": "PAID",
+      "fecha": "2026-05-27T15:28:37.000Z"
+    },
+    {
+      "id": "ex_vys4pYL61WDmibLUiGyJr",
+      "descripcion": "Gestión de Proyecto WildfireMesh Abril 2026",
+      "monto": 120000,
+      "estado": "PAID",
+      "fecha": "2026-05-27T15:28:37.000Z"
+    },
+    {
+      "id": "ex_O0835ECQY8JvKn6vWqZz0",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Febrero 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": 80000,
+      "estado": "PAID",
+      "fecha": "2026-05-15T13:37:20.000Z"
+    },
+    {
+      "id": "ex_sp7LfKnrKf9erIsBP1lIT",
+      "descripcion": "Equipment purchases for project",
+      "monto": 99330,
+      "estado": "PAID",
+      "fecha": "2026-06-03T10:01:00.000Z"
+    },
+    {
+      "id": "ex_EgTjq1aQtzqGRGYdXZWYz",
+      "descripcion": "Prestación de servicios profesionales independientes en el marco del proyecto WildfireMesh",
+      "monto": 150000,
+      "estado": "PAID",
+      "fecha": "2026-05-21T15:53:16.000Z"
+    },
+    {
+      "id": "ex_QLifz3NBxGIyXXHgOwOSy",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Enero 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": 80000,
+      "estado": "PAID",
+      "fecha": "2026-04-13T13:33:57.000Z"
+    },
+    {
+      "id": "ggnxdwzj-3le5mpw9-zn86y8rv-bko04a97",
+      "descripcion": "Gestion de proyecto de software Wildfiremesh, acompañamiento de voluntarios en el proyecto y documentacion. Comunicación con aliados estrategicos Acompañamiento técnico y coordinación Enero-Marzo.",
+      "monto": 360000,
+      "estado": "PAID",
+      "fecha": "2026-04-02T13:08:46.000Z"
+    },
+    {
+      "id": "lk9mbw7y-48r3zq3x-jwlq0ej5-lavnodgx",
+      "descripcion": "Prestación de servicios profesionales independientes en el marco del proyecto WildfireMesh, incluyendo seguimiento de compras de dispositivos Meshtastic, configuración de equipos meshtastic, elaboración de planilla comunitaria.",
+      "monto": 86407,
+      "estado": "PAID",
+      "fecha": "2026-01-30T13:09:36.000Z"
+    },
+    {
+      "id": "zzaxon79-3jy8gpl4-my36brkd-emwl5v04",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Diciembre 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital y Diseño gráfico",
+      "monto": 187527,
+      "estado": "PAID",
+      "fecha": "2026-01-20T14:33:22.000Z"
+    },
+    {
+      "id": "53kzxy4v-07wlr6mw-k8mqmj9n-o8agdbe5",
+      "descripcion": "Purchases of test equipment",
+      "monto": 169494,
+      "estado": "PAID",
+      "fecha": "2025-12-18T13:14:26.000Z"
+    },
+    {
+      "id": "53kzxy4v-07wlr6mo-n4mpmj9n-o8agdbe5",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Noviembre 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": 80000,
+      "estado": "PAID",
+      "fecha": "2025-12-05T14:37:46.000Z"
+    },
+    {
+      "id": "dgm9bnk8-0437xqrr-rmeqvzeo-ljdayw5r",
+      "descripcion": "Prestación de servicios profesionales independientes en el marco del proyecto WildfireMesh",
+      "monto": 50000,
+      "estado": "PAID",
+      "fecha": "2025-11-25T10:30:37.000Z"
+    },
+    {
+      "id": "8a47byg9-nxozdp80-nkr6mjlv-03rek5w8",
+      "descripcion": "Gestion de proyecto de software Wildfiremesh, acompañamiento de voluntarios en el proyecto y documentacion. Escritura de proyecto de financiamiento, comunicación con aliados estrategicos.",
+      "monto": 400000,
+      "estado": "PAID",
+      "fecha": "2025-11-18T09:49:04.000Z"
+    }
+  ],
+  "transacciones": [
+    {
+      "id": "bdac86f8-7f99-4a65-b5c1-c17e16bf9bae",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-09T02:56:53.283Z"
+    },
+    {
+      "id": "2f2122c7-299e-44e3-b666-e8937ef5726f",
+      "descripcion": "Silicagel 500gr",
+      "monto": -14.56,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-09T02:56:53.350Z"
+    },
+    {
+      "id": "a9f61d58-a683-44e9-93fc-74b1ee36ba06",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-09T02:56:53.175Z"
+    },
+    {
+      "id": "eb77571b-ad2a-4c4c-84f0-51450ba757a8",
+      "descripcion": "3d printing filament yellow, black and white",
+      "monto": -33.28,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-09T02:56:53.270Z"
+    },
+    {
+      "id": "b139b602-7ec6-48c8-9f5e-8d84df89a588",
+      "descripcion": "Prestación de servicios profesionales",
+      "monto": -747,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-08T11:19:08.461Z"
+    },
+    {
+      "id": "c3b39455-9cd2-4988-9f26-20b5007f34c8",
+      "descripcion": "Prestación de servicios profesionales",
+      "monto": -647,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-08T11:19:08.554Z"
+    },
+    {
+      "id": "b1f5ee99-1906-4725-9162-b2d994012c32",
+      "descripcion": "Prestación de servicios profesionales",
+      "monto": -747,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-08T11:19:08.212Z"
+    },
+    {
+      "id": "5cea0020-d52e-4183-8f9d-afd5a3a1ec6d",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-02T03:08:31.102Z"
+    },
+    {
+      "id": "fdc9a3b9-36e6-43e4-ad99-a85ec63d627f",
+      "descripcion": "Registro audiovisual de taller",
+      "monto": -189.44,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-02T03:08:31.120Z"
+    },
+    {
+      "id": "6c489bc5-6400-4748-86df-d884fb7d4758",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-02T03:08:31.079Z"
+    },
+    {
+      "id": "50659d14-5820-4e61-ab03-39c6cde1375f",
+      "descripcion": "Postproducción audiovisual proyecto \"Nande\"",
+      "monto": -472.05,
+      "tipo": "DEBIT",
+      "fecha": "2026-12-02T03:08:31.103Z"
+    },
+    {
+      "id": "ef03521a-e2da-46ac-bfdc-60362f21b4fe",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-11-11T02:52:42.575Z"
+    },
+    {
+      "id": "f2edaf39-cb2b-46fd-887d-05b0b8eb97f3",
+      "descripcion": "Expenses pending to be reimbursed",
+      "monto": -876.81,
+      "tipo": "DEBIT",
+      "fecha": "2026-11-11T02:52:42.605Z"
+    },
+    {
+      "id": "2715756b-e5e2-4552-808c-5c8458dbc718",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-09-08T13:37:55.820Z"
+    },
+    {
+      "id": "fb3c1234-e7d2-4f80-9575-23fdf21b688e",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Abril 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": -800,
+      "tipo": "DEBIT",
+      "fecha": "2026-09-08T13:37:55.834Z"
+    },
+    {
+      "id": "ebeba6bc-a8b4-4b8c-a501-2a3979fdfc82",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-09-08T13:37:45.657Z"
+    },
+    {
+      "id": "4238c2d1-b59a-48d0-9e53-885701ff520c",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Junio 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": -800,
+      "tipo": "DEBIT",
+      "fecha": "2026-09-08T13:37:45.688Z"
+    },
+    {
+      "id": "d6151d37-b193-4f42-b95f-f5fb5cc33dee",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-09-08T13:37:46.259Z"
+    },
+    {
+      "id": "90590d76-c8aa-436f-963a-3d75a1bd39c1",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Mayo 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": -800,
+      "tipo": "DEBIT",
+      "fecha": "2026-09-08T13:37:46.271Z"
+    },
+    {
+      "id": "901d9810-8b37-4a2d-9060-c748e3ddeb79",
+      "descripcion": "office toilet seat",
+      "monto": -35.07,
+      "tipo": "DEBIT",
+      "fecha": "2026-07-20T20:15:52.191Z"
+    },
+    {
+      "id": "e705688c-1060-4fca-a864-8690bbc548b4",
+      "descripcion": "Office chair",
+      "monto": -184.6,
+      "tipo": "DEBIT",
+      "fecha": "2026-07-16T15:01:32.616Z"
+    },
+    {
+      "id": "3a66c866-dedf-4813-8662-33bb443bf77e",
+      "descripcion": "Gestión de Proyecto WildfireMesh Mayo, Junio y Julio 2026",
+      "monto": -3600,
+      "tipo": "DEBIT",
+      "fecha": "2026-07-13T12:26:31.626Z"
+    },
+    {
+      "id": "2b309310-da4a-4cda-95d8-4539b05ee4e8",
+      "descripcion": "Reintegro pago honorarios servicios profesionales mayo, julio y agosto",
+      "monto": -1800,
+      "tipo": "DEBIT",
+      "fecha": "2026-07-13T12:26:31.669Z"
+    },
+    {
+      "id": "2d0efbf1-e065-40e2-9819-50bf73b8787a",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-07-06T20:00:46.560Z"
+    },
+    {
+      "id": "a7d64ba5-934c-4ebe-8471-1e1e172ec91a",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Marzo 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": -800,
+      "tipo": "DEBIT",
+      "fecha": "2026-07-06T20:00:46.577Z"
+    },
+    {
+      "id": "0ca96904-9e67-4886-9603-15f3a6ae9eaf",
+      "descripcion": "Equipment purchases for project",
+      "monto": -993.3,
+      "tipo": "DEBIT",
+      "fecha": "2026-06-03T10:01:00.621Z"
+    },
+    {
+      "id": "75305076-c3a0-4cbf-8506-44efd0c8ea04",
+      "descripcion": "Gestión de Proyecto WildfireMesh Abril 2026",
+      "monto": -1200,
+      "tipo": "DEBIT",
+      "fecha": "2026-05-27T15:28:39.455Z"
+    },
+    {
+      "id": "ee88b9cf-3637-4c28-9cbc-9db864716682",
+      "descripcion": "stove for office",
+      "monto": -126.46,
+      "tipo": "DEBIT",
+      "fecha": "2026-05-27T15:28:38.467Z"
+    },
+    {
+      "id": "488fc405-04e8-41cb-8223-dde693ef1b9f",
+      "descripcion": "Prestación de servicios profesionales independientes en el marco del proyecto WildfireMesh",
+      "monto": -1500,
+      "tipo": "DEBIT",
+      "fecha": "2026-05-21T15:53:17.987Z"
+    },
+    {
+      "id": "99e6726d-e034-4f33-abb9-1d407a52b6cf",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-05-15T13:37:21.957Z"
+    },
+    {
+      "id": "f0035143-2bc1-47cd-980f-42c3ac146cdd",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Febrero 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": -800,
+      "tipo": "DEBIT",
+      "fecha": "2026-05-15T13:37:21.979Z"
+    },
+    {
+      "id": "7607a215-6e8a-42d6-8ae4-a513dca3207c",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-04-13T13:33:58.633Z"
+    },
+    {
+      "id": "839a6317-172a-4213-b9a5-570cf0794acd",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Enero 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": -800,
+      "tipo": "DEBIT",
+      "fecha": "2026-04-13T13:33:58.659Z"
+    },
+    {
+      "id": "40730269-e766-4136-8f0d-8381ef972699",
+      "descripcion": "Gestion de proyecto de software Wildfiremesh, acompañamiento de voluntarios en el proyecto y documentacion. Comunicación con aliados estrategicos Acompañamiento técnico y coordinación Enero-Marzo.",
+      "monto": -3600,
+      "tipo": "DEBIT",
+      "fecha": "2026-04-02T13:08:47.347Z"
+    },
+    {
+      "id": "1c3e6867-0627-48d2-8cf5-86be8a4944b4",
+      "descripcion": "Prestación de servicios profesionales independientes en el marco del proyecto WildfireMesh, incluyendo seguimiento de compras de dispositivos Meshtastic, configuración de equipos meshtastic, elaboración de planilla comunitaria.",
+      "monto": -864.07,
+      "tipo": "DEBIT",
+      "fecha": "2026-01-30T13:09:37.659Z"
+    },
+    {
+      "id": "c2db44b4-c5d3-48ed-bcf0-51fbfddfe457",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2026-01-20T14:33:23.724Z"
+    },
+    {
+      "id": "a4abb8c4-11e3-4d5c-a356-dcaab986f0b3",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Diciembre 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital y Diseño gráfico",
+      "monto": -1875.27,
+      "tipo": "DEBIT",
+      "fecha": "2026-01-20T14:33:23.806Z"
+    },
+    {
+      "id": "2b7c7e9c-8c1a-4118-9e5d-526da5e8516f",
+      "descripcion": "Purchases of test equipment",
+      "monto": -1694.94,
+      "tipo": "DEBIT",
+      "fecha": "2025-12-18T13:14:27.917Z"
+    },
+    {
+      "id": "647827f3-2443-46b0-bb74-63f80fb364c1",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -1.13,
+      "tipo": "DEBIT",
+      "fecha": "2025-12-05T14:37:47.526Z"
+    },
+    {
+      "id": "f2e515cd-7bbe-459c-bd7c-242db773f5e0",
+      "descripcion": "Gestión de proyecto de software Wildfiremesh por el período de Noviembre 2026, incluyendo tareas de coordinación, revisión de contribuciones y comunicación digital",
+      "monto": -800,
+      "tipo": "DEBIT",
+      "fecha": "2025-12-05T14:37:47.544Z"
+    },
+    {
+      "id": "83614197-faa4-44b9-a8f3-573a0fbb10f8",
+      "descripcion": "Prestación de servicios profesionales independientes en el marco del proyecto WildfireMesh",
+      "monto": -500,
+      "tipo": "DEBIT",
+      "fecha": "2025-11-25T10:30:38.919Z"
+    },
+    {
+      "id": "71fcbef7-8bcf-42e1-971f-e7df0dcff4f7",
+      "descripcion": "Gestion de proyecto de software Wildfiremesh, acompañamiento de voluntarios en el proyecto y documentacion. Escritura de proyecto de financiamiento, comunicación con aliados estrategicos.",
+      "monto": -4000,
+      "tipo": "DEBIT",
+      "fecha": "2025-11-18T09:49:05.064Z"
+    },
+    {
+      "id": "096d997f-8540-47d5-bf45-8d32247844e9",
+      "descripcion": "Host Fee",
+      "monto": -5706.25,
+      "tipo": "DEBIT",
+      "fecha": "2025-10-17T13:36:08.713Z"
+    },
+    {
+      "id": "1753da0d-d6ea-4650-b6bb-40d1c2c2906f",
+      "descripcion": "Other Payment Processor payment processor fee",
+      "monto": -75.96,
+      "tipo": "DEBIT",
+      "fecha": "2025-10-17T13:36:08.753Z"
+    },
+    {
+      "id": "d283521a-f0de-482b-97b3-aa07b4506ef3",
+      "descripcion": "ARDC Grant 1815",
+      "monto": 62775,
+      "tipo": "CREDIT",
+      "fecha": "2025-10-17T13:36:08.788Z"
+    }
+  ]
+}
