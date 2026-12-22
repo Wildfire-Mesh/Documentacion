@@ -31,7 +31,8 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={t(portada.heroe.titular)}
-      description={t(portada.heroe.bajada)}>
+      description={t(portada.heroe.bajada)}
+      wrapperClassName={styles.layout}>
       <div className={styles.pagina}>
         <header className={styles.hero}>
           <img

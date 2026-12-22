@@ -257,6 +257,17 @@ html[data-theme='dark'] .docCard {
   outline: none;
 }
 
+/* --- Botones -------------------------------------------------------------- */
+/* En modo oscuro el primario usa el verde claro de la marca: el texto tiene
+   que ser oscuro para mantener el contraste. */
+html[data-theme='dark'] .button--primary {
+  color: var(--nande-green-dark);
+}
+
+html[data-theme='dark'] .button--primary:hover {
+  color: var(--nande-green-dark);
+}
+
 /* --- Barras de progreso y separadores ------------------------------------ */
 .progress-bar {
   background-color: var(--nande-fondo-2);
@@ -268,4 +279,14 @@ html[data-theme='dark'] .docCard {
 
 hr {
   border-color: var(--nande-linea);
+}
+
+/* --- Pestañas de la bitácora --------------------------------------------- */
+/* En pantallas chicas las pestañas se reparten en varias filas en vez de
+   quedar cortadas contra el borde de la pantalla. */
+@media screen and (max-width: 600px) {
+  .tabs {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
 }

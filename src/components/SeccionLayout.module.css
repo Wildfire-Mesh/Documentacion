@@ -1,0 +1,19 @@
+/**
+ * Estructura de las páginas de sección (Bitácora y Exploraciones).
+ */
+
+.contenido {
+  max-width: 48rem;
+}
+
+@media screen and (max-width: 996px) {
+  /* En una sola columna el contenido va primero y la lista de piezas de la
+     sección queda después: la propia página ya enlaza todas. */
+  .contenido {
+    order: 1;
+  }
+
+  .sidebar {
+    order: 2;
+  }
+}

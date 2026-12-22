@@ -9,6 +9,12 @@
   background-color: #f4ece1;
 }
 
+/* Cuando la página es más corta que la pantalla, el sobrante acompaña al
+   cierre en vez de quedar en blanco. */
+.layout {
+  background-color: var(--nande-superficie-oscura);
+}
+
 /* --- Hero: la ilustración oficial es el fondo ---------------------------- */
 .hero {
   background-color: var(--nande-crema);
@@ -99,7 +105,8 @@
 }
 
 /* Si no entran completos, el rótulo parte; los botones nunca se apilan. */
-.heroBotones .button {
+.heroBotones a,
+.heroBotones button {
   white-space: normal;
 }
 
@@ -409,7 +416,8 @@ html[data-theme='dark'] .puertaEnlace {
     gap: var(--nande-esp-2);
   }
 
-  .heroBotones .button {
+  .heroBotones a,
+  .heroBotones button {
     flex: 1 1 0;
     font-size: 0.95rem;
     min-width: 0;

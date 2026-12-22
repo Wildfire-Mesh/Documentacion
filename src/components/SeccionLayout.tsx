@@ -1,5 +1,7 @@
 import type {ReactNode} from 'react';
 
+import styles from './SeccionLayout.module.css';
+
 type Props = {
   children: ReactNode;
   sidebar: ReactNode;
@@ -12,8 +14,8 @@ type Props = {
 export default function SeccionLayout({children, sidebar}: Props): ReactNode {
   return (
     <div className="row">
-      <aside className="col col--3">{sidebar}</aside>
-      <div className="col col--9">{children}</div>
+      <aside className={`col col--3 ${styles.sidebar}`}>{sidebar}</aside>
+      <div className={`col col--9 ${styles.contenido}`}>{children}</div>
     </div>
   );
 }

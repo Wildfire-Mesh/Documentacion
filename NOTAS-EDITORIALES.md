@@ -237,3 +237,33 @@ para que el encuentro sea invisible.
 El degradé de la portada se rehízo en la paleta oscura: mismo recorrido (cielo, crema, arena,
 atardecer) con los tonos de la marca sobre fondo oscuro, el velo del hero en verde profundo y los
 textos en crema. La ilustración baja un 14 % de opacidad para no deslumbrar.
+
+---
+
+## 7. Revisión de responsividad
+
+**Resuelto 7.1 — Los botones del hero se salían de la pantalla en móvil.**
+La regla que los ajustaba usaba `.heroBotones .button`, pero los módulos de CSS
+hashean los selectores de clase: en el DOM el botón se llama `button`, no
+`button_JGCe`, así que la regla nunca aplicaba y "Explorar la bitácora" se
+pasaba del borde en 360 y 375 px. Ahora se seleccionan por elemento.
+
+**Resuelto 7.2 — Franja blanca entre el cierre y el pie de la portada.**
+Cuando la portada es más corta que la pantalla, el sobrante quedaba con el
+fondo blanco del layout. La portada ahora declara su propio wrapper, que
+toma el color del cierre.
+
+**Resuelto 7.3 — Las pestañas de la bitácora quedaban cortadas en móvil.**
+Ahora se reparten en varias filas en vez de desbordar horizontalmente.
+
+**Resuelto 7.4 — Orden de la columna lateral en Bitácora y Exploraciones.**
+En una sola columna el contenido va primero y la lista de piezas de la sección
+después: la propia página ya enlaza todas.
+
+**Resuelto 7.5 — Medida de lectura en las páginas de sección.**
+El texto de Bitácora y Exploraciones ocupaba más de cien caracteres por línea;
+ahora se limita a 48 rem.
+
+**Resuelto 7.6 — Contraste del botón primario en modo oscuro.**
+El verde claro de la marca llevaba texto blanco; en oscuro el texto va en verde
+oscuro.
