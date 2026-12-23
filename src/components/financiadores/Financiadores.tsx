@@ -172,12 +172,14 @@ export function TarjetasOrganizaciones(): ReactNode {
       {grupos.map((grupo) => (
         <section className={styles.grupo} key={grupo.clave}>
           <p className={styles.grupoTitulo}>{t(grupo.titulo)}</p>
+          {grupo.clave === 'brigadas' ? (
+            <p className={styles.grupoTexto}>{t(financiadores.organizaciones.acuerdo)}</p>
+          ) : null}
           <div className={styles.tarjetas}>
             {grupo.items.map((item) => (
               <article className={styles.tarjeta} key={item.clave}>
                 <div className={styles.tarjetaCabecera}>
                   <span className={styles.tarjetaNombre}>{item.nombre}</span>
-                  <span className={styles.tarjetaRol}>{t(item.rol)}</span>
                 </div>
                 <p className={styles.tarjetaTexto}>{t(item.descripcion)}</p>
                 {item.href ? (

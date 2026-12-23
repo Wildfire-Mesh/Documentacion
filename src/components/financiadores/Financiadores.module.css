@@ -70,6 +70,14 @@
   margin-bottom: var(--nande-esp-5);
 }
 
+.grupoTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin-bottom: var(--nande-esp-4);
+  max-width: 46rem;
+}
+
 .grupoTitulo {
   color: var(--nande-green-dark);
   font-size: var(--nande-texto-sm);

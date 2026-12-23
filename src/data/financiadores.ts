@@ -53,7 +53,6 @@ export type Organizacion = {
   descripcion: Texto;
   href?: string;
   enlace?: Texto;
-  rol: Texto;
 };
 
 export type Aportacion = {
@@ -122,6 +121,11 @@ export const financiadores = {
       es: 'La sección distingue tres vínculos distintos con el proyecto. Solo se publica lo que cada organización confirmó.',
       en: 'This section distinguishes three different relationships with the project. Only what each organisation has confirmed is published.',
     },
+    acuerdo: {
+      es: 'Con las brigadas hay un convenio de ayuda mutua: ellas no invierten en equipamiento, el proyecto se lo pone a cada una y, a cambio, recibimos su experiencia en el terreno. Lo que cada brigada prueba y lo que falla en la práctica es lo que permite fortalecer el proyecto.',
+      en: 'With the brigades there is a mutual aid agreement: they do not invest in equipment, the project provides each of them with a set, and in return we receive their experience in the field. What each brigade tests, and what fails in practice, is what allows the project to get stronger.',
+    },
+
     categorias: [
       {
         clave: 'financiadores',
@@ -164,10 +168,6 @@ export const financiadores = {
           es: 'Ver su perfil',
           en: 'See their profile',
         },
-        rol: {
-          es: 'Recibe apoyo del proyecto',
-          en: 'Receives project support',
-        },
       },
       {
         clave: 'la-chilca',
@@ -181,10 +181,6 @@ export const financiadores = {
           es: 'Ver su perfil',
           en: 'See their profile',
         },
-        rol: {
-          es: 'Recibe apoyo del proyecto',
-          en: 'Receives project support',
-        },
       },
       {
         clave: 'inchin',
@@ -197,10 +193,6 @@ export const financiadores = {
         enlace: {
           es: 'Ver su perfil',
           en: 'See their profile',
-        },
-        rol: {
-          es: 'Recibe apoyo del proyecto',
-          en: 'Receives project support',
         },
       },
     ] as Organizacion[],

@@ -329,3 +329,21 @@ No se usan las fotos de la experiencia con La Chilca: son otra experiencia y no 
 La página cierra con "Aportar sin dinero": seis formas de aportar que no requieren dinero (reportar un
 problema, documentar una experiencia, traducir, acompañar una capacitación, sumar materiales o dispositivos
 y conectar una brigada) y un botón que deriva a `/participacion`.
+
+---
+
+## 9. Ajustes de la página de Financiadores y apoyos
+
+**Resuelto 9.1 — Se sacó el recuadro de las brigadas.**
+Decía "Recibe apoyo del proyecto" y sonaba a rótulo de patrocinio. Las tarjetas de las brigadas ya no
+llevan recuadro: el rol se lee en el rótulo del grupo ("Brigadas") y en el texto del convenio.
+
+**Resuelto 9.2 — La relación con las brigadas es de ayuda mutua.**
+La sección abre con el convenio: las brigadas no invierten en equipamiento, el proyecto se lo pone a cada
+una y, a cambio, Ñandé recibe su experiencia en el terreno. Lo que cada brigada prueba y lo que falla en
+la práctica es lo que permite fortalecer el proyecto.
+
+**Resuelto 9.3 — Se reordenaron las secciones.**
+El orden quedó: apoyar el proyecto → organizaciones y brigadas → equipamiento → cómo aportar → transparencia →
+aportar sin dinero. El equipamiento quedó pegado a las brigadas, debajo de la foto del taller, porque entre
+"cómo aportar" y "transparencia financiera" quedaba desconectado.
