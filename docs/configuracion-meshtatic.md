@@ -39,7 +39,7 @@ El objetivo es que, en pocos minutos, puedas tener tu nodo funcionando y listo p
 
 ## Obtención de un dispositivo
 
-Existe un gran variedad de dispositivos y el que hayas de elegir dependerá de su [*función*](http:///exploraciones/tipos-de-dispositivos), también hay una gran variedad de [*marcas*](http:///exploraciones/fabricantes-ensambladores) que se dedican al universo Meshtastic. Nosotros no usaremos uno en particular para esta guía porque el proceso es similar para todos.
+Existe una gran variedad de dispositivos y el que elijas dependerá de su [*función*](/exploraciones/tipos-de-dispositivos), también hay una gran variedad de [*marcas*](/exploraciones/fabricantes-ensambladores) que se dedican al universo Meshtastic. Nosotros no usaremos uno en particular para esta guía porque el proceso es similar para todos.
 
 ## Conexión
 

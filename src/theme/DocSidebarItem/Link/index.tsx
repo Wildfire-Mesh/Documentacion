@@ -62,7 +62,7 @@ export default function DocSidebarItemLink({
       )}
       key={label}>
       <Link
-        className={clsx('menu__link', {'menu__link--active': isActive})}
+        className={clsx('menu__link', styles.enlace, {'menu__link--active': isActive})}
         autoAddBaseUrl={autoAddBaseUrl}
         aria-current={isActive ? 'page' : undefined}
         to={href}

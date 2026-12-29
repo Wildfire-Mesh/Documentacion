@@ -1,10 +1,16 @@
 ---
+date: 2026-12-27
 slug: traduccion-interfaz-castellano-meshtastic
 title: "Experimento: Traducir al castellano la interfaz de Meshtastic"
 description: "Crónica de un experimento para traducir la interfaz gráfica del firmware de Meshtastic al castellano, qué se tuvo que hardcodear, qué problemas aparecieron y por qué el proyecto necesita un sistema de i18n."
 sidebar_label: "Traducción de la interfaz"
 authors:
   - key: aguslasp
+    title: Autor
+  - key: nicopace
+    title: Colaborador
+  - key: MrNetsky
+    title: Colaborador
 tags: [firmware, meshtastic, i18n, castellano, español, wildfiremesh, ia]
 ---
 

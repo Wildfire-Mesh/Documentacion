@@ -409,12 +409,6 @@
   "contactform.exito": {
     "message": "All set: your message is ready. If your email client opened, it only needs to be sent."
   },
-  "contactform.copiado": {
-    "message": "We copied your message to the clipboard so you can send it through the channel you prefer."
-  },
-  "contactform.copiado.nota": {
-    "message": "We have not published an institutional email address yet: for now the message goes out through WhatsApp, GitHub or the social networks listed at the bottom of the site."
-  },
   "contactform.error.resumen": {
     "message": "Check the marked fields:"
   },

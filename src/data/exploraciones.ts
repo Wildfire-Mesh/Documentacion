@@ -17,7 +17,7 @@ export const exploraciones: Exploracion[] = [
   },
   {
     "slug": "tipos-de-dispositivos",
-    "titulo": "Más alla del tamaño: La guía definitiva para elegir un dispositivo basado en su función",
+    "titulo": "Más allá del tamaño: La guía definitiva para elegir un dispositivo basado en su función",
     "etiqueta": "Tipos de dispositivos",
     "fecha": "2026-05-11",
     "posicion": 3
@@ -84,5 +84,12 @@ export const exploraciones: Exploracion[] = [
     "etiqueta": "Usabilidad de Meshtastic",
     "fecha": "2026-12-19",
     "posicion": 12
+  },
+  {
+    "slug": "traduccion-interfaz-castellano-meshtastic",
+    "titulo": "Experimento: Traducir al castellano la interfaz de Meshtastic",
+    "etiqueta": "Traducción de la interfaz",
+    "fecha": "2026-12-27",
+    "posicion": 13
   }
 ];

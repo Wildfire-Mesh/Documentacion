@@ -24,3 +24,27 @@ meshcore:
 bitacora:
   label: "Bitácora de campo"
   description: "Relatos y datos obtenidos durante operativos y pruebas reales en el terreno."
+
+firmware:
+  label: "Firmware"
+  description: "Modificaciones, compilación y actualización del firmware de los dispositivos."
+
+i18n:
+  label: "Internacionalización (i18n)"
+  description: "Traducción y adaptación de interfaces y software a otros idiomas."
+
+castellano:
+  label: "Castellano"
+  description: "Contenidos sobre el uso y la adaptación de herramientas al castellano."
+
+español:
+  label: "Español"
+  description: "Contenidos sobre el uso y la adaptación de herramientas al castellano."
+
+wildfiremesh:
+  label: "WildfireMesh"
+  description: "Experimentos y desarrollos propios del proyecto WildfireMesh."
+
+ia:
+  label: "Inteligencia Artificial"
+  description: "Experiencias usando herramientas de inteligencia artificial en el proyecto."

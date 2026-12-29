@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
-const EDIT_URL = 'https://github.com/MrNetsky/Documentacion/tree/main';
+const EDIT_URL = 'https://github.com/Wildfire-Mesh/Documentacion/edit/main';
 const ORGANIZATION_URL = 'https://github.com/Wildfire-Mesh';
 
 const config: Config = {

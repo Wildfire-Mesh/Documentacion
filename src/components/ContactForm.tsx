@@ -4,11 +4,7 @@ import {translate} from '@docusaurus/Translate';
 
 import styles from './ContactForm.module.css';
 
-/**
- * Casilla institucional de Ñandé. Mientras esté vacía, el formulario
- * entrega el mensaje copiado al portapapeles y muestra los canales
- * alternativos. Con una dirección cargada, abre el cliente de correo.
- */
+/** Casilla institucional a la que se envía el formulario. */
 const CORREO_CONTACTO = 'nandelatoficial@gmail.com';
 
 type Valores = {
@@ -55,8 +51,6 @@ export default function ContactForm(): ReactNode {
   const [valores, setValores] = useState(valoresIniciales);
   const [errores, setErrores] = useState<Errores>({});
   const [enviado, setEnviado] = useState(false);
-  const [copiado, setCopiado] = useState(false);
-  const [mensajePreparado, setMensajePreparado] = useState('');
   const formularioRef = useRef<HTMLFormElement>(null);
   const primerErrorRef = useRef<HTMLInputElement | HTMLTextAreaElement | null>(
     null,
@@ -97,7 +91,6 @@ export default function ContactForm(): ReactNode {
     const valor = evento.target.value;
     setValores((actual) => ({...actual, [campo]: valor}));
     setEnviado(false);
-    setCopiado(false);
     if (errores[campo]) {
       const error = validar({...valores, [campo]: valor})[campo];
       setErrores((actual) => ({...actual, [campo]: error}));
@@ -121,15 +114,6 @@ export default function ContactForm(): ReactNode {
     return lineas.join('\n');
   }
 
-  async function copiar(texto: string): Promise<boolean> {
-    try {
-      await navigator.clipboard.writeText(texto);
-      return true;
-    } catch {
-      return false;
-    }
-  }
-
   function manejarEnvio(evento: FormEvent<HTMLFormElement>) {
     evento.preventDefault();
     const nuevosErrores = validar(valores);
@@ -137,7 +121,6 @@ export default function ContactForm(): ReactNode {
 
     if (Object.keys(nuevosErrores).length > 0) {
       setEnviado(false);
-      setCopiado(false);
       const primero = (Object.keys(nuevosErrores) as (keyof Valores)[])[0];
       primerErrorRef.current = formularioRef.current?.querySelector<HTMLInputElement | HTMLTextAreaElement>(
         `[name="${primero}"]`,
@@ -153,18 +136,10 @@ export default function ContactForm(): ReactNode {
 
     const cuerpo = componerMensaje();
     const asunto = `[Ñandé] ${etiquetaMotivo(valores.motivo)}`;
-
-    if (CORREO_CONTACTO.length > 0) {
-      window.location.href = `mailto:${CORREO_CONTACTO}?subject=${encodeURIComponent(
-        asunto,
-      )}&body=${encodeURIComponent(cuerpo)}`;
-      setEnviado(true);
-      return;
-    }
-
-    setMensajePreparado(cuerpo);
-    setCopiado(false);
-    copiar(cuerpo).then((ok) => setCopiado(ok));
+    window.location.href = `mailto:${CORREO_CONTACTO}?subject=${encodeURIComponent(
+      asunto,
+    )}&body=${encodeURIComponent(cuerpo)}`;
+    setEnviado(true);
   }
 
   const listaErrores = (Object.keys(errores) as (keyof Valores)[]).filter(
@@ -374,25 +349,6 @@ export default function ContactForm(): ReactNode {
                   'Listo: tu mensaje quedó preparado. Si se abrió tu programa de correo, sólo falta enviarlo.',
               })}
             </p>
-          )}
-          {!enviado && copiado && (
-            <div className={styles.panel}>
-              <p className={styles.exito}>
-                {translate({
-                  id: 'contactform.copiado',
-                  message:
-                    'Copiamos tu mensaje al portapapeles para que lo envíes por el canal que prefieras.',
-                })}
-              </p>
-              <pre className={styles.pre}>{mensajePreparado}</pre>
-              <p className={styles.nota}>
-                {translate({
-                  id: 'contactform.copiado.nota',
-                  message:
-                    'Todavía no publicamos una casilla institucional: por ahora el mensaje se envía por WhatsApp, por GitHub o por las redes que están al pie del sitio.',
-                })}
-              </p>
-            </div>
           )}
         </div>
       </form>

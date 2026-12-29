@@ -1,7 +1,7 @@
 ---
 date: 2026-05-11
 slug: tipos-de-dispositivos
-title: 'Más alla del tamaño: La guía definitiva para elegir un dispositivo basado en su función'
+title: 'Más allá del tamaño: La guía definitiva para elegir un dispositivo basado en su función'
 sidebar_label: Tipos de dispositivos
 sidebar_position: 3
 last_update:

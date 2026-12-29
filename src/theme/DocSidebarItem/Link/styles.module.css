@@ -1,3 +1,9 @@
+.enlace {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0;
+}
+
 .linkLabel {
   display: block;
 }

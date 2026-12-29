@@ -9,6 +9,21 @@ export type Articulo = {
 
 export const articulos: Articulo[] = [
   {
+    "slug": "traduccion-interfaz-castellano-meshtastic",
+    "titulo": "Experimento: Traducir al castellano la interfaz de Meshtastic",
+    "etiqueta": "Traducción de la interfaz",
+    "fecha": "2026-12-27",
+    "tags": [
+      "firmware",
+      "meshtastic",
+      "i18n",
+      "castellano",
+      "español",
+      "wildfiremesh",
+      "ia"
+    ]
+  },
+  {
     "slug": "guia-meshtastic-combate-contra-el-fuego",
     "titulo": "Guía de Meshtastic para el combate contra el fuego",
     "etiqueta": "Guía de Meshtastic",

@@ -24,12 +24,12 @@ Centralizar el conocimiento del proyecto en:
 ## 🛠️ Tecnologías y herramientas
 
 - **Firmware:** Integración con el ecosistema [*MeshCore*](https://meshcore.co.uk) y [*Meshtastic*](https://meshtastic.org).  
-- **Hardware:** Nodos con chips nRF25 y ESP32 y módulos de radio LoRa.  
+- **Hardware:** Nodos con chips nRF52 y ESP32 y módulos de radio LoRa.
 - [**Docusaurus:**](https://docusaurus.io) Generador de sitio estático.  
 - **Markdown:** Fuente de documentación.  
-- **Node.js:** Entornos de comunicación.
+- **Node.js:** Entorno de desarrollo y compilación.
 
-  ## 👥 Equipo y colaboradores
+## 👥 Equipo y colaboradores
 
 - [**Acosta Cuestas, Pablo**](https://github.com/MrNetsky)  
 - [**Las Peñas, Agus**](https://github.com/magush27)  

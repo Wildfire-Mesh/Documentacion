@@ -101,3 +101,72 @@ export const exploraciones: Exploracion[] = ${JSON.stringify(exploraciones, null
 
 writeFileSync(join(raiz, 'src/data/exploraciones.ts'), salidaExploraciones);
 console.log(`exploraciones: ${exploraciones.length} sincronizadas`);
+
+// Autores: perfiles de blog/authors.yml para mostrarlos también en Exploraciones.
+function perfilesAutores(texto) {
+  const autores = {};
+  let actual = null;
+  let bloque = null;
+
+  for (const linea of texto.split(/\r?\n/)) {
+    if (!linea.trim() || linea.trim().startsWith('#')) {
+      continue;
+    }
+
+    const clave = linea.match(/^([\w-]+):\s*$/);
+    if (clave) {
+      actual = clave[1];
+      autores[actual] = {};
+      bloque = null;
+      continue;
+    }
+
+    if (!actual) {
+      continue;
+    }
+
+    const campo = linea.match(/^\s{2}([\w-]+):\s*(.*)$/);
+    if (campo) {
+      const [, nombre, valorCrudo] = campo;
+      if (nombre === 'socials') {
+        bloque = 'socials';
+        autores[actual].socials = {};
+        continue;
+      }
+      bloque = null;
+      const valor = valorCrudo.trim().replace(/^['"]|['"]$/g, '');
+      if (valor) {
+        autores[actual][nombre] = valor === 'true' ? true : valor === 'false' ? false : valor;
+      }
+      continue;
+    }
+
+    const red = linea.match(/^\s{4}([\w-]+):\s*(.*)$/);
+    if (red && bloque === 'socials') {
+      const valor = red[2].trim().replace(/^['"]|['"]$/g, '');
+      if (valor) {
+        autores[actual].socials[red[1]] = valor;
+      }
+    }
+  }
+
+  return autores;
+}
+
+const autores = perfilesAutores(readFileSync(join(carpetaBlog, 'authors.yml'), 'utf8'));
+
+const salidaAutores = `// Generado por scripts/sync-articulos.mjs — no editar a mano.
+export type Autor = {
+  name?: string;
+  title?: string;
+  url?: string;
+  image_url?: string;
+  page?: boolean;
+  socials?: Record<string, string>;
+};
+
+export const autores: Record<string, Autor> = ${JSON.stringify(autores, null, 2)};
+`;
+
+writeFileSync(join(raiz, 'src/data/autores.ts'), salidaAutores);
+console.log(`autores: ${Object.keys(autores).length} perfiles sincronizados`);

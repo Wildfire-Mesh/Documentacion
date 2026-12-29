@@ -129,26 +129,6 @@
   margin: 0 0 var(--nande-esp-3);
 }
 
-.panel {
-  background-color: var(--nande-fondo-2);
-  border: 1px solid var(--nande-linea-fuerte);
-  border-radius: var(--nande-radio);
-  padding: var(--nande-esp-4);
-}
-
-.pre {
-  background-color: var(--nande-fondo);
-  border: 1px solid var(--nande-linea);
-  border-radius: var(--nande-radio);
-  color: var(--ifm-color-content);
-  font-family: var(--nande-fuente-mono);
-  font-size: var(--nande-texto-sm);
-  margin: 0 0 var(--nande-esp-3);
-  overflow-x: auto;
-  padding: var(--nande-esp-3);
-  white-space: pre-wrap;
-}
-
 @media screen and (max-width: 600px) {
   .grilla {
     grid-template-columns: minmax(0, 1fr);
