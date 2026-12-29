@@ -1,4 +1,5 @@
 ---
+date: 2026-08-20
 slug: guia-meshtastic-combate-contra-el-fuego 
 title: 'Guía de Meshtastic para el combate contra el fuego'
 sidebar_label: 'Guía de Meshtastic'
@@ -11,6 +12,8 @@ tags:
 ---
 
 A partir del trabajo de investigación, las pruebas realizadas y las experiencias compartidas junto a brigadas de combate de incendios forestales, desarrollamos una guía orientada a quienes quieran conocer y comenzar a utilizar Meshtastic en este tipo de contextos.
+
+{/* truncate */}
 
 ## Una guía para comenzar
 
@@ -27,3 +30,9 @@ La guía se encuentra disponible en formato PDF para su consulta y descarga.
 Esta guía refleja el estado actual de nuestras pruebas y conocimientos. Meshtastic continúa evolucionando, por lo que algunos procedimientos o configuraciones pueden cambiar con el tiempo.
 
 El PDF se mantendrá actualizado a medida que avancemos con nuevas pruebas, descubramos nuevos usos o sea necesario modificar los procedimientos documentados. Nuestro objetivo es que esta guía se convierta en una fuente de referencia que acompañe el desarrollo y las futuras actualizaciones de nuestro trabajo con Meshtastic.
+
+## Última actualización
+
+La última revisión del material de esta guía fue el **21 de octubre de 2026**.
+
+A diferencia de los artículos de la bitácora, que quedan como salen, la guía sí se mantiene actualizada: cuando cambia un procedimiento, una configuración o el material que la acompaña, se actualiza el PDF y esta fecha.

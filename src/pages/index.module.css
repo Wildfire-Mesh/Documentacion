@@ -1,23 +1,428 @@
 /**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
+ * CSS de la página de inicio.
+ * Todos los valores vienen de los tokens de src/css/custom.css.
  */
 
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+/* --- Superficie continua de la página ------------------------------------ */
+/* Un solo degradé, desde el cielo de la ilustración hasta el pie. */
+.pagina {
+  background-color: #f4ece1;
 }
 
+/* Cuando la página es más corta que la pantalla, el sobrante acompaña al
+   cierre en vez de quedar en blanco. */
+.layout {
+  background-color: var(--nande-superficie-oscura);
+}
+
+/* --- Hero: la ilustración oficial es el fondo ---------------------------- */
+.hero {
+  background-color: var(--nande-crema);
+  color: var(--nande-green-dark);
+  overflow: hidden;
+  position: relative;
+}
+
+.heroIlustracion {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  object-position: 72% center;
+  position: absolute;
+  width: 100%;
+  z-index: 0;
+}
+
+/* Velo suave para que el texto se lea sobre la ilustración. */
+.heroVelo {
+  background: linear-gradient(
+    100deg,
+    var(--nande-crema) 0%,
+    rgba(250, 242, 234, 0.92) 26%,
+    rgba(250, 242, 234, 0.45) 42%,
+    rgba(250, 242, 234, 0) 60%
+  );
+  inset: 0;
+  position: absolute;
+  z-index: 1;
+}
+
+/* Niebla: el bosque se disuelve y deja ver el degradé de la página. */
+.heroNiebla {
+  background: linear-gradient(
+    180deg,
+    rgba(244, 236, 225, 0) 0%,
+    rgba(244, 236, 225, 0.45) 45%,
+    rgba(244, 236, 225, 0.9) 78%,
+    #f4ece1 100%
+  );
+  bottom: 0;
+  height: 22%;
+  left: 0;
+  position: absolute;
+  right: 0;
+  z-index: 1;
+}
+
+.heroContenido {
+  min-height: clamp(22rem, 36vw, 34rem);
+  padding-bottom: var(--nande-esp-7);
+  padding-top: var(--nande-esp-7);
+  position: relative;
+  z-index: 2;
+}
+
+.heroTexto {
+  max-width: 28rem;
+}
+
+.heroAntetitulo {
+  color: var(--nande-red);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--nande-esp-3);
+  text-transform: uppercase;
+}
+
+.heroTitular {
+  font-size: clamp(2.25rem, 4.2vw, 3.25rem);
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  margin-bottom: var(--nande-esp-4);
+}
+
+.heroBajada {
+  font-size: var(--nande-texto-base);
+  line-height: 1.6;
+  margin-bottom: var(--nande-esp-5);
+}
+
+.heroBotones {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--nande-esp-3);
+}
+
+/* Si no entran completos, el rótulo parte; los botones nunca se apilan. */
+.heroBotones a,
+.heroBotones button {
+  white-space: normal;
+}
+
+/* --- Los cuatro valores --------------------------------------------------- */
+/* El degradé va del cielo de la ilustración hacia la arena. */
+.valoresSeccion {
+  background: linear-gradient(180deg, #f4ece1 0%, #eadcc7 100%);
+  padding: var(--nande-esp-6) 0;
+}
+
+.valores {
+  display: grid;
+  gap: var(--nande-esp-5);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.valor {
+  border-left: 1px solid var(--nande-linea-fuerte);
+  padding-left: var(--nande-esp-4);
+}
+
+.valor:first-child {
+  border-left: none;
+  padding-left: 0;
+}
+
+.valorIcono {
+  color: var(--nande-green);
+  height: 1.5rem;
+  margin-bottom: var(--nande-esp-2);
+  width: 1.5rem;
+}
+
+.valorTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--nande-esp-1);
+  text-transform: uppercase;
+}
+
+.valorTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* --- Por dónde empezar ---------------------------------------------------- */
+/* De la arena al atardecer. */
+.puertasSeccion {
+  background: linear-gradient(180deg, #eadcc7 0%, #d9bb92 100%);
+  padding: var(--nande-esp-8) 0;
+}
+
+.tituloSeccion {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h2);
+  margin-bottom: var(--nande-esp-5);
+}
+
+.puertasGrilla {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.puerta {
+  background-color: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  color: var(--nande-green-dark);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-2);
+  padding: var(--nande-esp-5);
+  text-decoration: none;
+  transition: border-color var(--nande-duracion) var(--nande-entrada),
+    box-shadow var(--nande-duracion) var(--nande-entrada);
+}
+
+.puerta:hover {
+  border-color: var(--nande-linea-fuerte);
+  box-shadow: var(--nande-sombra-2);
+  color: var(--nande-green-dark);
+  text-decoration: none;
+}
+
+.puertaTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h4);
+  font-weight: 600;
+  margin: 0;
+}
+
+.puertaTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.puertaEnlace {
+  color: var(--nande-red);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  margin-top: auto;
+  padding-top: var(--nande-esp-2);
+}
+
+/* --- Cierre --------------------------------------------------------------- */
+/* El atardecer se apaga hasta el verde del pie: el degradé ocurre en el aire,
+   arriba, y el contenido queda sobre el tono ya oscuro. */
+.cierreSeccion {
+  background: linear-gradient(
+    180deg,
+    #d9bb92 0%,
+    #9a7d55 18%,
+    #4d573c 38%,
+    #2b352a 62%,
+    var(--nande-superficie-oscura) 100%
+  );
+  color: var(--nande-crema);
+  padding: 11rem 0 var(--nande-esp-8);
+}
+
+.cierreContenido {
+  text-align: center;
+}
+
+.cierreTitulo {
+  color: var(--nande-crema);
+  font-size: var(--nande-texto-h1);
+  margin-bottom: var(--nande-esp-4);
+}
+
+.cierreTexto {
+  color: var(--nande-crema);
+  font-size: var(--nande-texto-lg);
+  line-height: var(--nande-interlineado);
+  margin: 0 auto var(--nande-esp-5);
+  max-width: 46rem;
+  opacity: 0.92;
+}
+
+.cierreBoton {
+  background-color: var(--nande-crema);
+  border: 2px solid var(--nande-crema);
+  border-radius: var(--nande-radio);
+  color: var(--nande-green-dark);
+  display: inline-block;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  transition: background-color var(--nande-duracion) var(--nande-entrada),
+    border-color var(--nande-duracion) var(--nande-entrada);
+}
+
+.cierreBoton:hover {
+  background-color: var(--nande-orange);
+  border-color: var(--nande-orange);
+  color: var(--nande-green-dark);
+  text-decoration: none;
+}
+
+/* --- Modo oscuro ---------------------------------------------------------- */
+/* La portada es una sola superficie: en el modo oscuro se repiten los mismos
+   tonos, ya en la paleta de la marca sobre fondo oscuro. */
+html[data-theme='dark'] .pagina,
+html[data-theme='dark'] .hero {
+  background-color: #171f19;
+}
+
+html[data-theme='dark'] .heroIlustracion {
+  opacity: 0.86;
+}
+
+html[data-theme='dark'] .heroVelo {
+  background: linear-gradient(
+    100deg,
+    #171f19 0%,
+    rgba(23, 31, 25, 0.94) 26%,
+    rgba(23, 31, 25, 0.45) 42%,
+    rgba(23, 31, 25, 0) 60%
+  );
+}
+
+html[data-theme='dark'] .heroNiebla {
+  background: linear-gradient(
+    180deg,
+    rgba(23, 31, 25, 0) 0%,
+    rgba(23, 31, 25, 0.45) 45%,
+    rgba(23, 31, 25, 0.9) 78%,
+    #171f19 100%
+  );
+}
+
+html[data-theme='dark'] .heroTitular,
+html[data-theme='dark'] .heroBajada {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .heroAntetitulo {
+  color: var(--nande-orange);
+}
+
+html[data-theme='dark'] .valoresSeccion {
+  background: linear-gradient(180deg, #171f19 0%, #1f2a22 100%);
+}
+
+html[data-theme='dark'] .puertasSeccion {
+  background: linear-gradient(180deg, #1f2a22 0%, #29342b 100%);
+}
+
+html[data-theme='dark'] .cierreSeccion {
+  background: linear-gradient(
+    180deg,
+    #29342b 0%,
+    #1d2721 45%,
+    var(--nande-superficie-oscura) 100%
+  );
+}
+
+html[data-theme='dark'] .valorTitulo,
+html[data-theme='dark'] .tituloSeccion,
+html[data-theme='dark'] .puertaTitulo {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .valorTexto,
+html[data-theme='dark'] .puertaTexto {
+  color: var(--ifm-color-content-secondary);
+}
+
+html[data-theme='dark'] .valor {
+  border-left-color: var(--nande-linea-fuerte);
+}
+
+html[data-theme='dark'] .puerta {
+  background-color: rgba(23, 31, 25, 0.75);
+  border-color: var(--nande-linea);
+}
+
+html[data-theme='dark'] .puerta:hover {
+  border-color: var(--nande-linea-fuerte);
+}
+
+html[data-theme='dark'] .puertaEnlace {
+  color: var(--nande-orange);
+}
+
+/* --- Responsive ----------------------------------------------------------- */
 @media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
+  .hero {
+    padding-top: 0;
+  }
+
+  .heroIlustracion {
+    height: auto;
+    inset: auto;
+    object-fit: contain;
+    position: static;
+    width: 100%;
+  }
+
+  .heroVelo {
+    display: none;
+  }
+
+  .heroContenido {
+    min-height: 0;
+    padding-bottom: var(--nande-esp-5);
+    padding-top: var(--nande-esp-6);
+  }
+
+  .heroTexto {
+    max-width: none;
+  }
+
+  .valores,
+  .puertasGrilla {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+@media screen and (max-width: 600px) {
+  .valores,
+  .puertasGrilla {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .valor {
+    border-left: none;
+    border-top: 1px solid var(--nande-linea-fuerte);
+    padding-left: 0;
+    padding-top: var(--nande-esp-3);
+  }
+
+  .valor:first-child {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .heroBotones {
+    flex-wrap: nowrap;
+    gap: var(--nande-esp-2);
+  }
+
+  .heroBotones a,
+  .heroBotones button {
+    flex: 1 1 0;
+    font-size: 0.95rem;
+    min-width: 0;
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    white-space: normal;
+  }
 }

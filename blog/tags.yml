@@ -13,10 +13,10 @@ importacion:
   permalink: /importacion
   description: "Experiencias comprando hardware Meshtastic en el exterior (USA/China)."
 
-meshcore:
-  label: "MeshCore"
-  permalink: /mesh-core
-  description: "Artículos técnicos sobre esta tecnología y su implementación."
+compra:
+  label: "Compras y logística"
+  permalink: /compras
+  description: "Procesos de compra, envío, importación y recepción del equipamiento, con sus costos, plazos y dificultades."
 
 meshtastic:
   label: "Meshtastic"

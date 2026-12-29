@@ -1,4 +1,5 @@
 ---
+date: 2025-10-25
 slug: encuentro-alpa-corral
 title: Encuentro en Alpa Corral - conectividad, territorio y brigadas de fuego
 authors: [nicopace, MrNetsky]

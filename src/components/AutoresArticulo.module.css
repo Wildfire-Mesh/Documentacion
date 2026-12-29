@@ -1,0 +1,14 @@
+.autores {
+  margin: var(--nande-esp-4) 0 var(--nande-esp-5);
+}
+
+.autor :global(.avatar__photo) {
+  object-fit: cover;
+}
+
+@media screen and (max-width: 600px) {
+  .autores .autor {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}

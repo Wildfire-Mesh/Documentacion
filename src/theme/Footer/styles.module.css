@@ -1,0 +1,121 @@
+.footer {
+  background-color: var(--nande-superficie-oscura);
+  color: var(--nande-crema);
+  padding: var(--nande-esp-6) 0 var(--nande-esp-4);
+}
+
+.fila {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-4) var(--nande-esp-6);
+  justify-content: space-between;
+}
+
+.marca {
+  align-items: center;
+  display: flex;
+  gap: var(--nande-esp-4);
+}
+
+.simbolo {
+  display: block;
+  height: 3.5rem;
+  width: 3.5rem;
+}
+
+.nombre {
+  color: var(--nande-white);
+  font-size: var(--nande-texto-h4);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  margin: 0 0 var(--nande-esp-1);
+}
+
+.bajada {
+  color: var(--nande-crema);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.4;
+  margin: 0;
+  opacity: 0.85;
+}
+
+/* --- Comunidad ---------------------------------------------------------- */
+.comunidad {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-1);
+}
+
+.icono {
+  border-radius: var(--nande-radio-sm);
+  color: var(--nande-green-light);
+  display: inline-flex;
+  padding: var(--nande-esp-2);
+  transition: color var(--nande-duracion) var(--nande-entrada),
+    background-color var(--nande-duracion) var(--nande-entrada);
+}
+
+.icono:hover,
+.icono:focus-visible {
+  background-color: rgba(250, 242, 234, 0.1);
+  color: var(--nande-white);
+}
+
+/* --- Secciones, en una línea centrada ----------------------------------- */
+.enlaces {
+  border-top: 2px solid var(--nande-orange);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-2) var(--nande-esp-6);
+  justify-content: center;
+  margin-top: var(--nande-esp-5);
+  padding-top: var(--nande-esp-4);
+}
+
+.enlaces a {
+  color: var(--nande-crema);
+  font-size: var(--nande-texto-sm);
+  text-decoration: none;
+}
+
+.enlaces a:hover,
+.enlaces a:focus-visible {
+  color: var(--nande-white);
+  text-decoration: underline;
+  text-decoration-color: var(--nande-orange);
+  text-underline-offset: 4px;
+}
+
+/* --- Créditos ------------------------------------------------------------ */
+.pie {
+  align-items: center;
+  color: var(--nande-green-light);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: var(--nande-texto-xs);
+  gap: var(--nande-esp-2) var(--nande-esp-4);
+  justify-content: space-between;
+  margin-top: var(--nande-esp-4);
+}
+
+.pie p {
+  margin: 0;
+}
+
+.creditos a {
+  color: var(--nande-crema);
+}
+
+@media screen and (max-width: 996px) {
+  .fila {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .enlaces {
+    justify-content: flex-start;
+  }
+}

@@ -1,4 +1,5 @@
 ---
+date: 2026-03-20
 slug: compras-12-25-p2
 title: 'Nos fuimos de compras: Finalizando nuestra primera experiencia adquiriendo dispositivos Meshtastic'
 sidebar_label: "Compras 12/2025 - Parte 2"
@@ -17,8 +18,10 @@ tags:
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 :::warning Advertencia
-Esta es la segunda parte de nuestro proceso de nuestra de compras, [<u>acá</u>](/blog/compras-12-25.md) podrás ver cómo inició.
+Esta es la segunda parte de nuestro proceso de nuestra de compras, [<u>acá</u>](/blog/compras-12-25) podrás ver cómo inició.
 :::
+
+{/* truncate */}
 
 ## Proceso de recepción de los dispositivos
 
@@ -59,7 +62,7 @@ Pero el proceso de compra NO terminó aquí ya que, se efectúa una nueva compra
 Para cerrar este apartado diría que en líneas generales, fue un proceso que llevamos a cabo con éxito, con sensaciones positivas que nos dejaron muchísimos aprendizajes. Obviamente hubo problemas y sinsabores, pero como suele suceder en la vida, no obstante, nos quedamos con lo positivo de esta experiencia.
 
 <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-  <img 
+  <img
     src={useBaseUrl('/img/primer-compra-lora.jpg')}
     alt="1er compra de dispositivos" 
     style={{
@@ -76,7 +79,7 @@ Para cerrar este apartado diría que en líneas generales, fue un proceso que ll
 
 ### Envío
 
-Es importante resaltar que mientras más rápido una empresa despacha un producto más rápido podrá llegar a destino, quizás es una obviedad mencionarlo, pero no lo es tanto. Empresas como RAK o SeedStudio entienden y respetan esto, es por ello que han sido los productos que más rápido llegan a destino. 
+Es importante resaltar que mientras más rápido una empresa despacha un producto más rápido podrá llegar a destino, quizás es una obviedad mencionarlo, pero no lo es tanto. Empresas como RAK o SeedStudio entienden y respetan esto, es por ello que han sido los productos que más rápido llegan a destino.
 
 Elecrow es un caso similar a las anteriores, pero sí hubo un envío que se demoró casi un mes en ser despachado, nosotros creemos que hubo un error por parte de ellos en anunciar un producto (ThinkNode M6), que quizás no había en stock a momento de la compra. Pero insisto que son conjeturas, ya que desde la empresa no hubo comunicados al respecto. Pero para la tercera compra nos enviaron un regalo, el verdadero 'así se cuida a un cliente', realmente unos tipazos.
 
@@ -84,7 +87,7 @@ Meshnology y Spec5 han cumplido, podemos resaltar que para ambos envíos, el emb
 
 Está de más aclarar que Heltec no efectuó envíos. LilyGo en un inicio pareció recorrer el mismo camino que Heltec, ya que se demoró mucho en el despacho del producto. Pero, luego de un mes FedEx lo tuvo en sus manos y en poco tiempo lo tuvimos en las nuestras.
 
-Muzi Works terminó siendo quien más rápido despachó nuestro paquete. Aunque no sabemos si llegó en tiempo a los depósitos de Aerobox. Y usted se preguntará ¿Cómo es esto posible? Bueno... Según Muzzi Works y USPS el paquete llegó una semana antes de lo que informa Aerobox. Hecho que nos preocupó, porque mientras de un lado nos decían paquete entregado, del otro nos decían que no había llegado nada. Pero por suerte todo salió bien. Sin embargo fueron los últimos dispositivos en llegar y por mucho. A diferencia de nuestra primera y gratificante experiencia con AeroBox, la segunda fue todo lo opuesto. Demoras en cada uno de los procesos, que esta vez, nada tenían que ver con nosotros. Pese a todo esto, llegó antes de que finalice Febrero. 
+Muzi Works terminó siendo quien más rápido despachó nuestro paquete. Aunque no sabemos si llegó en tiempo a los depósitos de Aerobox. Y usted se preguntará ¿Cómo es esto posible? Bueno... Según Muzzi Works y USPS el paquete llegó una semana antes de lo que informa Aerobox. Hecho que nos preocupó, porque mientras de un lado nos decían paquete entregado, del otro nos decían que no había llegado nada. Pero por suerte todo salió bien. Sin embargo fueron los últimos dispositivos en llegar y por mucho. A diferencia de nuestra primera y gratificante experiencia con AeroBox, la segunda fue todo lo opuesto. Demoras en cada uno de los procesos, que esta vez, nada tenían que ver con nosotros. Pese a todo esto, llegó antes de que finalice Febrero.
 
 Si creemos que a diferencia de la entrega anterior de Aerobox, donde sus demoras fueron nuestra responsabilidad, en este caso si se han demorado más. ¿Esto es malo? No, sigue siendo un buen servicio y relativamente rápido, pero es algo que no queríamos dejar de comentar.
 
@@ -92,7 +95,7 @@ Quería también hablar de los couriers. FedEx el primer paquete que nos entreg�
 
 DHL es y por escándalo lo mejor, no solo la velocidad sino la claridad del proceder, te avisaban cuando tenían tu pedido, cuando estaba en aduana, cuánto deberías pagar, realmente un muy buen servicio. En cuanto a precios, no sabríamos ubicarlos ya que los hubo muy bajos y muy altos, pero es un servicio por el que vale la pena pagar. Pero, no todo lo que brilla es oro y este también es un gran pero, hay problemas con los montos facturados. Resaltamos el buen servicio de atención al cliente vía teléfono y mail, no así vía wpp, pero lo que realmente nos parece importante destacar es la predisposición y la rapidez a la hora de solucionarte, además de que luego de mostrarles el error, nos reintegraron todo. Por lo que vuelvo a repetir, muy buen servicio.
 
-### Primer encendido 
+### Primer encendido
 
 Los primeros nodos que se encendieron, fueron los N37. Aquí cometimos nuestro primer error, a 5 minutos de haber encendido el dispositivo. Intentamos flashear el firmware vía bluetooth, algo que no se puede hacer desde la app de Android, por lo menos a la fecha de publicación de este artículo (y no es que no se pueda en la actualidad, nosotros no quisimos ahondar en este proceso por ahora), pero que en su momento nosotros sabíamos, lo que derivó en que el dispositivo se 'rompa'. Sin embargo, lo arreglamos a la brevedad.
 
@@ -104,8 +107,8 @@ Posteriormente se flashearon los firmware de los WisMesh Tag y SenseCAP Solar No
 
 El segundo por su armado sencillo y la calidad de sus materiales, pero sí hay una cuestión que desde la página no se informó o al menos nosotros no lo vimos y es la forma de la batería. ¿Por qué es relevante? Porque si bien nosotros sabíamos que usaban 4 baterías 18650, no sabíamos que necesariamente debían ser con relieve en el cátodo (comúnmente conocido como botón o tetón). Entonces nosotros teníamos 4 baterías de esa forma, pero necesitábamos el doble (porque tenemos dos nodos). Lo que sí es relevante es que con dos baterías el rendimiento es muy bueno.
 
-:::info ¿Sabías que...? 
-Nos hemos propuesto reciclar baterías de litio 18650 de dispositivos rotos o en desuso con el fin de poder reutilizarlas. En nuestro caso particular son las que usamos dentro de los SenseCAP P1. Aunque también tenemos pensado agrupar las que sobren en un powerbank casero. 
+:::info ¿Sabías que...?
+Nos hemos propuesto reciclar baterías de litio 18650 de dispositivos rotos o en desuso con el fin de poder reutilizarlas. En nuestro caso particular son las que usamos dentro de los SenseCAP P1. Aunque también tenemos pensado agrupar las que sobren en un powerbank casero.
 :::
 
 De los M1 llamó poderosamente la atención el alto consumo de energía, impactando en una durabilidad del dispositivo que no supera las 48hs. Aún no descubrimos la configuración de uso con la que pueda, si es que puede, superar tal estimado tiempo ya que utilizamos tanto el GPS, como el Bluetooth encendidos.
@@ -116,7 +119,7 @@ Con respecto al Wio Tracker L1 Pro, pudimos constatar las diferencias en el mane
 
 El Spec5 Voyager en funcionamiento anda muy bien. En cuanto a interacción con el mismo, es claramente el menos logrado. Es gastar 219 U$D por un nodo que no tiene acceso al puerto USB, a botones o aunque sea una luz para saber si está o no en funcionamiento. Y si no hay botones... ¿Cómo se enciende? Deberás desarmarlo y conectar la batería. Y si quisieras saber si está operativo, deberás buscarlo desde alguna app o nodo, ya sea para conectarte a él o ver que el mismo se encuentre operativo. Un dispositivo que, pese a sus interesantísimas características, está poco logrado. Aún más teniendo en cuenta su elevado precio. Para flashear el firmware deberás buscar el disponible para el WisBlock.
 
-También en esta etapa se decidió que se necesitaba un nodo para el dron, con la posibilidad de hacer de puente para comunicaciones en donde sea más rápido desplegarse vía aérea. Pero luego de la dudable calidad del producto de Spec5, se decidió no adquirir el Spec5 Copilot, se buscaron opciones de la comunidad como carcasas impresas en 3D junto a hardware adaptado. 
+También en esta etapa se decidió que se necesitaba un nodo para el dron, con la posibilidad de hacer de puente para comunicaciones en donde sea más rápido desplegarse vía aérea. Pero luego de la dudable calidad del producto de Spec5, se decidió no adquirir el Spec5 Copilot, se buscaron opciones de la comunidad como carcasas impresas en 3D junto a hardware adaptado.
 
 Finalmente se fue por lo más sencillo, imprimir un soporte 3D para el WisMesh Tag que se agarre con un precinto a la parte baja del dron. El resultado, aunque sencillo, fue muy bueno. El primer prototipo nos falló en dimensiones, por lo que tuvimos que reeimprimirlo, pero con las medidas correctas, pero el primer prototipo no se perdió ya que con la llegada del T1000-E, pudimos usarlo de soporte para éste.
 
@@ -159,9 +162,8 @@ Por últimolos SenseCAP T1000-E y la verdad es que es un buen nodo, pero clarame
 
 ---
 
-El proceso de compra que inició en los primeros días de Diciembre se extendió hasta finales de Marzo con las cancelaciones y las compras posteriores. Fue un proceso que se extendió más de lo previsto, pero los dispositivos, llegaron aceptablemente rápido. 
+El proceso de compra que inició en los primeros días de Diciembre se extendió hasta finales de Marzo con las cancelaciones y las compras posteriores. Fue un proceso que se extendió más de lo previsto, pero los dispositivos, llegaron aceptablemente rápido.
 
 Se adquirieron 39 unidades de todos los fabricantes de hardware. Nodos que pueden cumplir diferentes funciones y abarcando los dos procesadores del mercado como lo son el ESP32 y el nRF52.
 
 Creemos que es un buen punto de partida para empezar a testear escenarios posibles y coordinar con nuestro equipo, así como con combatientes y gente aficionada que quiera formar parte de las primeras pruebas de campo en esta zona. Estamos felices y expectantes de los resultados que arrojarán estas pruebas así como ansiosos de poder ayudar a nuestra comunidad.
-

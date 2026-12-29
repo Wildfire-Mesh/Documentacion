@@ -1,13 +1,17 @@
 import {themes as prismThemes} from 'prism-react-renderer';
+import {pieComunidad, pieCopyright, pieSecciones} from './src/data/pie';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+const EDIT_URL = 'https://github.com/Wildfire-Mesh/Documentacion/edit/main';
+const ORGANIZATION_URL = 'https://github.com/Wildfire-Mesh';
+
 const config: Config = {
   title: 'ñandé',
-  tagline: 'Información que nos conecta',
-  favicon: 'img/wfm_logo.ico',
+  tagline: 'el camino de regreso nos une',
+  favicon: 'img/brand/favicon.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -59,11 +63,11 @@ const config: Config = {
       'classic',
       {
         docs: {
+          routeBasePath: '/exploraciones',
           sidebarPath: './sidebars.ts',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/wildfire-mesh/Documentacion/tree/main',
+          editUrl: EDIT_URL,
+          showLastUpdateTime: true,
+          showLastUpdateAuthor: true,
         },
         blog: {
           showReadingTime: true,
@@ -72,41 +76,47 @@ const config: Config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+          editUrl: EDIT_URL,
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
           onUntruncatedBlogPosts: 'warn',
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/components.css'],
         },
       } satisfies Preset.Options,
     ],
   ],
 
   themeConfig: {
-    // Replace with your project's social card
-    image: 'img/wfm_social_card.png',
+    // Tarjeta para compartir en redes
+    image: 'img/brand/social-card-nande.png',
     navbar: {
       title: 'ñandé',
       logo: {
         alt: 'Logo Ñandé',
-        src: 'img/wfm_logo.svg',
+        src: 'img/brand/logo-simbolo-color.svg',
       },
       items: [
+        {to: '/proyecto', label: 'Proyecto', position: 'left'},
         {
-          type: 'docSidebar',
-          sidebarId: 'projectSidebar',
+          type: 'dropdown',
+          label: 'Recursos',
+          to: '/recursos',
           position: 'left',
-          label: 'Proyecto',
+          items: [
+            {to: '/exploraciones/', label: 'Exploraciones'},
+            {to: '/bitacora', label: 'Bitácora'},
+          ],
         },
-        {to: '/blog', label: 'Blog', position: 'left'},
         {
-          href: 'https://github.com/Wildfire-Mesh/Documentacion',
+          to: '/transparencia',
+          label: 'Financiadores y apoyos',
+          position: 'left',
+        },
+        {
+          href: ORGANIZATION_URL,
           label: 'GitHub',
           position: 'right',
         },
@@ -120,28 +130,21 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: '-',
-          items: [],
+          title: 'Secciones',
+          items: pieSecciones.map((seccion) => ({
+            label: seccion.texto.es,
+            to: seccion.to,
+          })),
         },
         {
-          title: 'Social',
-          items: [],
-        },
-        {
-          title: 'More',
-          items: [
-            {
-              label: 'Blog',
-              to: '/blog',
-            },
-            {
-              label: 'GitHub',
-              href: 'https://github.com/Wildfire-Mesh/Documentacion',
-            },
-          ],
+          title: 'Comunidad',
+          items: pieComunidad.map((item) => ({
+            label: item.texto.es,
+            href: item.href,
+          })),
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: pieCopyright,
     },
     prism: {
       theme: prismThemes.github,

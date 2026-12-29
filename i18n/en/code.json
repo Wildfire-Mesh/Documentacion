@@ -1,11 +1,9 @@
 {
   "homepage.tagline": {
-    "message": "All connected fighting fire",
-    "description": "Homepage hero tagline"
+    "message": "the way back brings us together"
   },
   "homepage.button": {
-    "message": "Learn more... 👨🏼‍🚒",
-    "description": "Homepage hero button label"
+    "message": "See the guide"
   },
   "theme.ErrorPageContent.title": {
     "message": "This page crashed.",
@@ -329,5 +327,114 @@
   "theme.tags.tagsPageTitle": {
     "message": "Tags",
     "description": "The title of the tag list page"
+  },
+  "homepage.description": {
+    "message": "Technology, community and territory for a safer future against wildfires."
+  },
+  "homepage.blogButton": {
+    "message": "Explore the logbook"
+  },
+  "homepage.eyebrow": {
+    "message": "Complementary communications for wildfire fighting"
+  },
+  "homepage.title": {
+    "message": "ñandé · the way back brings us together"
+  },
+  "homepage.metaDescription": {
+    "message": "Ñandé strengthens the complementary communications of firefighters with open digital tools: documentation, guides and a logbook of the work with Meshtastic."
+  },
+  "homepage.valores.title": {
+    "message": "What we believe in"
+  },
+  "homepage.accesos.title": {
+    "message": "Where to start"
+  },
+  "homepage.accesos.description": {
+    "message": "Each section answers a different question: who we are, what we know, what we are testing and what is happening."
+  },
+  "homepage.accesos.link": {
+    "message": "See more"
+  },
+  "homepage.cta.title": {
+    "message": "All connected, fighting the fire"
+  },
+  "homepage.cta.description": {
+    "message": "Tell us about an experience, report a problem or join a workshop. Emergency communication improves among the people who use it."
+  },
+  "homepage.cta.button": {
+    "message": "How to take part"
+  },
+  "contactform.nombre": {
+    "message": "Full name"
+  },
+  "contactform.email": {
+    "message": "Email address"
+  },
+  "contactform.telefono": {
+    "message": "Phone (optional)"
+  },
+  "contactform.motivo": {
+    "message": "Reason"
+  },
+  "contactform.motivo.general": {
+    "message": "General enquiry"
+  },
+  "contactform.motivo.documentacion": {
+    "message": "Documentation and guides"
+  },
+  "contactform.motivo.taller": {
+    "message": "Joining a workshop"
+  },
+  "contactform.motivo.problema": {
+    "message": "Reporting a problem"
+  },
+  "contactform.motivo.colaboracion": {
+    "message": "Collaboration proposal"
+  },
+  "contactform.motivo.otro": {
+    "message": "Other"
+  },
+  "contactform.mensaje": {
+    "message": "Message"
+  },
+  "contactform.verificacion": {
+    "message": "Verification"
+  },
+  "contactform.enviar": {
+    "message": "Send message"
+  },
+  "contactform.nota": {
+    "message": "Fields marked with * are required."
+  },
+  "contactform.exito": {
+    "message": "All set: your message is ready. If your email client opened, it only needs to be sent."
+  },
+  "contactform.error.resumen": {
+    "message": "Check the marked fields:"
+  },
+  "contactform.error.nombre": {
+    "message": "Tell us your name."
+  },
+  "contactform.error.emailVacio": {
+    "message": "Enter your email address."
+  },
+  "contactform.error.emailFormato": {
+    "message": "Check the email address format."
+  },
+  "contactform.error.mensaje": {
+    "message": "Tell us a little more: at least 20 characters."
+  },
+  "nande.published.atDateBy": {
+    "message": "Published{atDate}{byUser}"
+  },
+  "nande.published.atDate": {
+    "message": " on {date}"
+  },
+  "nande.published.byUser": {
+    "message": " by {user}"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "The ARIA label for the external link icon"
   }
 }

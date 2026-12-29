@@ -1,26 +1,73 @@
 {
-  "link.title.-": {
-    "message": "-",
-    "description": "The title of the footer links column with title=- in the footer"
+  "link.title.Ñandé": {
+    "message": "Ñandé",
+    "description": "The title of the footer links column with title=Ñandé in the footer"
   },
-  "link.title.Social": {
-    "message": "Social",
-    "description": "The title of the footer links column with title=Social in the footer"
+  "link.title.Transparencia": {
+    "message": "Transparency",
+    "description": "The title of the footer links column with title=Transparencia in the footer"
   },
-  "link.title.More": {
-    "message": "More",
-    "description": "The title of the footer links column with title=More in the footer"
+  "link.title.Comunidad": {
+    "message": "Community",
+    "description": "The title of the footer links column with title=Comunidad in the footer"
   },
-  "link.item.label.Blog": {
-    "message": "Blog",
-    "description": "The label of footer link with label=Blog linking to /blog"
+  "link.item.label.Proyecto": {
+    "message": "Project",
+    "description": "The label of footer link with label=Proyecto linking to /proyecto"
+  },
+  "link.item.label.Exploraciones": {
+    "message": "Explorations",
+    "description": "The label of footer link with label=Exploraciones linking to /exploraciones"
+  },
+  "link.item.label.Bitácora": {
+    "message": "Logbook",
+    "description": "The label of footer link with label=Bitácora linking to /bitacora"
+  },
+  "link.item.label.Recursos": {
+    "message": "Resources",
+    "description": "The label of footer link with label=Recursos linking to /recursos"
+  },
+  "link.item.label.Financiadores y apoyos": {
+    "message": "Funders and support",
+    "description": "The label of footer link with label=Financiadores y apoyos linking to /transparencia"
+  },
+  "link.item.label.Contacto y participación": {
+    "message": "Contact and participation",
+    "description": "The label of footer link with label=Contacto y participación linking to /participacion"
+  },
+  "link.item.label.Correo": {
+    "message": "Email",
+    "description": "The label of footer link with label=Correo linking to mailto:nandelatoficial@gmail.com"
+  },  "link.item.label.WhatsApp": {
+    "message": "WhatsApp",
+    "description": "The label of footer link with label=WhatsApp linking to https://chat.whatsapp.com/CUYPQRVMW489Nfr76FJgdf"
   },
   "link.item.label.GitHub": {
     "message": "GitHub",
-    "description": "The label of footer link with label=GitHub linking to https://github.com/Wildfire-Mesh/Documentacion"
+    "description": "The label of footer link with label=GitHub linking to https://github.com/Wildfire-Mesh"
+  },
+  "link.item.label.Facebook": {
+    "message": "Facebook",
+    "description": "The label of footer link with label=Facebook linking to https://www.facebook.com/profile.php?id=61594265843058"
+  },
+  "link.item.label.X": {
+    "message": "X",
+    "description": "The label of footer link with label=X linking to https://x.com/nandelatok"
+  },
+  "link.item.label.Instagram": {
+    "message": "Instagram",
+    "description": "The label of footer link with label=Instagram linking to https://www.instagram.com/nandelatok/"
+  },
+  "link.item.label.TikTok": {
+    "message": "TikTok",
+    "description": "The label of footer link with label=TikTok linking to https://www.tiktok.com/@nandelatok"
+  },
+  "link.item.label.YouTube": {
+    "message": "YouTube",
+    "description": "The label of footer link with label=YouTube linking to https://www.youtube.com/@nandelat"
   },
   "copyright": {
-    "message": "Copyright © 2026 My Project, Inc. Built with Docusaurus.",
+    "message": "Copyright © 2026 Ñandé · Wildfire Mesh.",
     "description": "The footer copyright"
   }
 }

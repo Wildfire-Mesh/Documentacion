@@ -1,4 +1,5 @@
 ---
+date: 2026-04-20
 slug: experiencia-con-la-chilca
 title: 'Prueba de campo Meshtastic con la brigada La Chilca: Alcance, bosques y desafíos de hardware'
 sidebar_label: Experiencia con La Chilca
@@ -17,6 +18,8 @@ tags:
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 En el diseño de redes de comunicación para emergencias, la teoría y la práctica suelen chocar de frente cuando salimos al terreno. Sabemos que las señales de los dispositivos Meshtastic (tecnología LoRa) pueden viajar cientos de kilómetros si hay línea de vista directa. ¿Pero qué pasa cuando le sumamos la realidad de nuestro entorno?
+
+{/* truncate */}
 
 Junto a Sofi y Caro de la brigada forestal [La Chilca](https://www.instagram.com/brigadalachilca/), salimos a responder esta pregunta en [José de la Quintana](https://maps.app.goo.gl/tkhwQghCG9jQNv5d6) (Departamento Santa María, Provincia de Córdoba, Argentina).
 

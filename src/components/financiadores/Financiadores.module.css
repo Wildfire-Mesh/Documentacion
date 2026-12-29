@@ -1,0 +1,594 @@
+/**
+ * Estilos de la página "Financiadores y apoyos".
+ * Todos los valores vienen de los tokens de src/css/custom.css.
+ */
+
+/* --- Ritmo de la página --------------------------------------------------- */
+/* Los títulos de sección y el cierre viven en el MDX; se les da un ritmo
+   común para que cada sección quede separada de la anterior y de su propio
+   contenido. */
+:global(html.pagina-financiadores) article > h1 {
+  color: var(--nande-green-dark);
+  margin-bottom: var(--nande-esp-5);
+}
+
+:global(html.pagina-financiadores) article > h2 {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h2);
+  line-height: 1.2;
+  margin: var(--nande-esp-7) 0 var(--nande-esp-5);
+}
+
+:global(html.pagina-financiadores) article > hr {
+  border: 0;
+  border-top: 1px solid var(--nande-linea);
+  margin: var(--nande-esp-7) 0 var(--nande-esp-4);
+}
+
+:global(html.pagina-financiadores) article > hr + p {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  margin: 0;
+}
+
+/* --- Banda de encabezado -------------------------------------------------- */
+.banda {
+  background: linear-gradient(180deg, #f4ece1 0%, #eadcc7 100%);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  padding: var(--nande-esp-6);
+}
+
+.bandaAntetitulo {
+  color: var(--nande-red);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--nande-esp-3);
+  text-transform: uppercase;
+}
+
+.bandaBajada {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-lg);
+  line-height: var(--nande-interlineado);
+  margin-bottom: var(--nande-esp-5);
+  max-width: 46rem;
+}
+
+.bandaBotones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-3);
+}
+
+.bandaFormas {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.5;
+  margin: var(--nande-esp-4) 0 0;
+  max-width: 46rem;
+}
+
+.bandaFormas a {
+  color: var(--nande-green-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--nande-orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.bandaFormas a:hover {
+  color: var(--nande-green-dark);
+  text-decoration-color: var(--nande-red);
+}
+
+/* --- Nota de nombre ------------------------------------------------------- */
+.nota {
+  background-color: var(--nande-fondo-2);
+  border: 1px solid var(--nande-linea);
+  border-left: 3px solid var(--nande-green);
+  border-radius: var(--nande-radio);
+  margin-bottom: var(--nande-esp-4);
+  padding: var(--nande-esp-4);
+}
+
+.notaTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+  margin-bottom: var(--nande-esp-1);
+}
+
+.notaTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- Grupos y tarjetas ---------------------------------------------------- */
+.grupos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-6);
+}
+
+.grupoTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin-bottom: var(--nande-esp-4);
+  max-width: 46rem;
+}
+
+.grupoTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--nande-esp-4);
+  text-transform: uppercase;
+}
+
+.tarjetas {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.tarjeta {
+  background-color: var(--nande-fondo);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-3);
+  padding: var(--nande-esp-5);
+  transition: border-color var(--nande-duracion) var(--nande-entrada),
+    box-shadow var(--nande-duracion) var(--nande-entrada);
+}
+
+.tarjeta:hover {
+  border-color: var(--nande-linea-fuerte);
+  box-shadow: var(--nande-sombra-2);
+}
+
+.tarjetaCabeza {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--nande-esp-3);
+  justify-content: space-between;
+}
+
+.tarjetaNombre {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h3);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+}
+
+.tarjetaLogo {
+  align-self: flex-start;
+  height: 3.5rem;
+  margin-bottom: var(--nande-esp-2);
+  max-width: 100%;
+  width: auto;
+}
+
+.tarjetaMarca {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-xs);
+  letter-spacing: 0.04em;
+  margin-bottom: var(--nande-esp-2);
+  text-transform: uppercase;
+}
+
+.tarjetaRol {
+  background-color: var(--nande-fondo-2);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-pill);
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.7rem;
+  text-transform: uppercase;
+}
+
+.tarjetaTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tarjetaEnlace {
+  color: var(--nande-red);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  margin-top: auto;
+  text-decoration: none;
+}
+
+.tarjetaEnlace:hover {
+  color: var(--nande-red);
+  text-decoration: underline;
+}
+
+/* --- Bloques de texto y enlaces ------------------------------------------- */
+.bloque {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-5);
+}
+
+.enlaces {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+}
+
+.enlace {
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-1);
+  padding: var(--nande-esp-4);
+  text-decoration: none;
+  transition: background-color var(--nande-duracion) var(--nande-entrada),
+    border-color var(--nande-duracion) var(--nande-entrada);
+}
+
+.enlace:hover {
+  background-color: var(--nande-fondo-2);
+  border-color: var(--nande-linea-fuerte);
+  text-decoration: none;
+}
+
+.enlaceTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+}
+
+.enlace:hover .enlaceTitulo {
+  color: var(--nande-green-dark);
+}
+
+.enlaceTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.5;
+}
+
+/* --- Fichas de transparencia ---------------------------------------------- */
+.fichas {
+  display: grid;
+  gap: var(--nande-esp-5) var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  margin: 0;
+}
+
+.ficha {
+  border-top: 2px solid var(--nande-linea-fuerte);
+  padding-top: var(--nande-esp-3);
+}
+
+.fichaPregunta {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  margin-bottom: var(--nande-esp-1);
+}
+
+.fichaRespuesta {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* --- Panel de transparencia ----------------------------------------------- */
+.panel {
+  background-color: var(--nande-fondo-2);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-5);
+  padding: var(--nande-esp-5);
+}
+
+.pasos {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.paso {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--nande-esp-3);
+}
+
+.pasoNumero {
+  align-items: center;
+  background-color: var(--nande-green);
+  border-radius: 50%;
+  color: var(--nande-white);
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: var(--nande-texto-sm);
+  font-weight: 600;
+  height: 1.75rem;
+  justify-content: center;
+  width: 1.75rem;
+}
+
+.pasoTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+  margin-bottom: var(--nande-esp-1);
+}
+
+.pasoTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.cifras {
+  border-bottom: 1px solid var(--nande-linea);
+  border-top: 1px solid var(--nande-linea);
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  padding: var(--nande-esp-4) 0;
+}
+
+.cifra {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-1);
+}
+
+.cifraValor {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h2);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.cifraEtiqueta {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.sello {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-xs);
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+/* --- Equipamiento -------------------------------------------------------- */
+.mosaico {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+}
+
+.equipo {
+  background-color: var(--nande-fondo);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  margin: 0;
+  overflow: hidden;
+}
+
+.equipoImagen {
+  background-color: var(--nande-fondo-2);
+  display: block;
+  height: 15rem;
+  object-fit: contain;
+  width: 100%;
+}
+
+.equipoPie {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nande-esp-1);
+  padding: var(--nande-esp-4);
+}
+
+.equipoNombre {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+}
+
+.equipoTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.5;
+}
+
+/* --- Otras formas de aportar ---------------------------------------------- */
+.otras {
+  background: linear-gradient(180deg, #f4ece1 0%, #eadcc7 100%);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  padding: var(--nande-esp-5);
+}
+
+.otrasBajada {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  line-height: var(--nande-interlineado);
+  margin-bottom: var(--nande-esp-4);
+  max-width: 44rem;
+}
+
+.otrasLista {
+  display: grid;
+  gap: var(--nande-esp-3) var(--nande-esp-5);
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  list-style: none;
+  margin: 0 0 var(--nande-esp-5);
+  padding: 0;
+}
+
+.otra {
+  border-left: 1px solid var(--nande-linea-fuerte);
+  padding-left: var(--nande-esp-4);
+}
+
+.otraTitulo {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-base);
+  font-weight: 600;
+  margin-bottom: var(--nande-esp-1);
+}
+
+.otraTexto {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* --- Fotos del trabajo en terreno ----------------------------------------- */
+.terreno {
+  display: grid;
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.terrenoFoto {
+  border-radius: var(--nande-radio-lg);
+  margin: var(--nande-esp-4) 0 0;
+  overflow: hidden;
+}
+
+.terrenoPie {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-xs);
+  line-height: 1.5;
+  margin-top: var(--nande-esp-2);
+}
+
+.terrenoImagen {
+  aspect-ratio: 3 / 2;
+  background-color: var(--nande-fondo-2);
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* --- Modo oscuro ---------------------------------------------------------- */
+:global(html.pagina-financiadores[data-theme='dark']) article > h1,
+:global(html.pagina-financiadores[data-theme='dark']) article > h2 {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .banda,
+html[data-theme='dark'] .otras {
+  background: linear-gradient(180deg, #1b241d 0%, #232e26 100%);
+}
+
+html[data-theme='dark'] .bandaFormas,
+html[data-theme='dark'] .bandaFormas a {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .nota {
+  background-color: rgba(23, 31, 25, 0.6);
+}
+
+html[data-theme='dark'] .bandaAntetitulo {
+  color: var(--nande-orange);
+}
+
+html[data-theme='dark'] .notaTitulo,
+html[data-theme='dark'] .fichaPregunta,
+html[data-theme='dark'] .otraTitulo,
+html[data-theme='dark'] .otrasBajada {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .bandaBajada,
+html[data-theme='dark'] .tarjetaNombre,
+html[data-theme='dark'] .tarjetaRol,
+html[data-theme='dark'] .grupoTitulo,
+html[data-theme='dark'] .enlaceTitulo,
+html[data-theme='dark'] .pasoTitulo,
+html[data-theme='dark'] .cifraValor,
+html[data-theme='dark'] .equipoNombre {
+  color: var(--nande-crema);
+}
+
+html[data-theme='dark'] .tarjeta,
+html[data-theme='dark'] .equipo {
+  background-color: rgba(23, 31, 25, 0.6);
+}
+
+html[data-theme='dark'] .panel {
+  background-color: rgba(23, 31, 25, 0.6);
+}
+
+html[data-theme='dark'] .enlace:hover {
+  background-color: rgba(23, 31, 25, 0.9);
+}
+
+/* --- Responsive ----------------------------------------------------------- */
+@media screen and (max-width: 996px) {
+  :global(html.pagina-financiadores) article > h2 {
+    margin-top: var(--nande-esp-6);
+  }
+
+  :global(html.pagina-financiadores) article > hr {
+    margin-top: var(--nande-esp-6);
+  }
+
+  .banda {
+    padding: var(--nande-esp-5);
+  }
+
+  .mosaico {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .bandaBotones {
+    flex-direction: column;
+  }
+
+  .panel,
+  .otras {
+    padding: var(--nande-esp-4);
+  }
+
+  .tarjetas,
+  .enlaces,
+  .pasos,
+  .cifras,
+  .mosaico,
+  .terreno {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+}

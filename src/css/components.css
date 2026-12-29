@@ -1,0 +1,292 @@
+/* ==========================================================================
+   Ñandé · componentes
+   Consumen los tokens de custom.css. Ningún color, tamaño ni espaciado
+   hardcodeado: si un valor no existe como token, primero se crea en
+   custom.css.
+   ========================================================================== */
+
+/* --- Barra de navegación ----------------------------------------------- */
+/* Fondo crema de marca: es lo que permite usar el símbolo en color.
+   En el tema oscuro el token invierte a un verde profundo. */
+.navbar {
+  background-color: var(--nande-superficie-navbar);
+  border-bottom: 1px solid var(--nande-linea);
+  box-shadow: none;
+}
+
+.navbar__logo {
+  height: 2.25rem;
+}
+
+.navbar__title {
+  font-family: var(--nande-fuente-marca);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--nande-texto-marca);
+}
+
+.navbar__link {
+  color: var(--nande-texto-navbar);
+  text-decoration: none;
+  transition: text-decoration-color var(--nande-duracion) var(--nande-entrada);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 6px;
+}
+
+.navbar__link:hover,
+.navbar__link:focus-visible {
+  color: var(--nande-texto-navbar);
+  text-decoration: underline;
+  text-decoration-color: var(--nande-green);
+  text-decoration-thickness: 2px;
+}
+
+.navbar__link--active {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--nande-texto-navbar);
+  text-decoration-thickness: 2px;
+}
+
+.navbar__toggle {
+  color: var(--nande-texto-navbar);
+}
+
+/* Interruptor de tema: hereda el color de la barra para que el ícono del
+   modo activo se vea en los dos temas. */
+.navbar .clean-btn {
+  color: var(--nande-texto-navbar);
+}
+
+.navbar__items {
+  gap: var(--nande-esp-2);
+}
+
+.dropdown__menu {
+  background-color: var(--nande-fondo);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  box-shadow: var(--nande-sombra-2);
+  padding: var(--nande-esp-2);
+}
+
+.dropdown__link {
+  color: var(--ifm-color-content);
+  border-radius: var(--nande-radio-sm);
+}
+
+.dropdown__link:hover {
+  background-color: var(--nande-fondo-2);
+  color: var(--ifm-color-content);
+}
+
+/* --- Pie de página ------------------------------------------------------ */
+/* El pie tiene componente propio (src/theme/Footer). */
+
+/* --- Avisos (admonitions) ----------------------------------------------- */
+.alert {
+  border-radius: var(--nande-radio);
+  border-left-width: 4px;
+  margin-bottom: var(--nande-esp-5);
+}
+
+.alert__title {
+  color: var(--ifm-color-content);
+  font-weight: 600;
+}
+
+.alert--info,
+.alert--success,
+.alert--tip {
+  --ifm-alert-background-color: rgba(95, 125, 92, 0.12);
+  --ifm-alert-border-color: var(--nande-green);
+}
+
+.alert--warning,
+.alert--danger {
+  --ifm-alert-background-color: rgba(217, 32, 39, 0.1);
+  --ifm-alert-border-color: var(--nande-red);
+}
+
+.alert--info .alert__icon,
+.alert--success .alert__icon,
+.alert--tip .alert__icon {
+  color: var(--nande-green);
+}
+
+.alert--warning .alert__icon,
+.alert--danger .alert__icon {
+  color: var(--nande-red);
+}
+
+/* --- Tarjetas ------------------------------------------------------------ */
+.card,
+.docCard {
+  background-color: var(--nande-fondo);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  box-shadow: var(--nande-sombra-1);
+  transition: box-shadow var(--nande-duracion) var(--nande-entrada),
+    border-color var(--nande-duracion) var(--nande-entrada);
+}
+
+.card:hover,
+.docCard:hover {
+  border-color: var(--nande-linea-fuerte);
+  box-shadow: var(--nande-sombra-2);
+}
+
+.card__header,
+.card__body,
+.card__footer {
+  padding: var(--nande-esp-4);
+}
+
+.card__header h2,
+.card__header h3 {
+  color: var(--ifm-color-content);
+}
+
+html[data-theme='dark'] .card,
+html[data-theme='dark'] .docCard {
+  background-color: var(--nande-fondo-2);
+  border-color: var(--nande-linea);
+}
+
+/* --- Menús laterales (documentación y bitácora) -------------------------- */
+.theme-doc-sidebar-menu .menu__link,
+.blogSidebar .menu__link,
+.menu__link {
+  color: var(--ifm-color-content);
+  font-size: var(--nande-texto-sm);
+  font-weight: 500;
+  line-height: 1.4;
+  transition: background-color var(--nande-duracion) var(--nande-entrada);
+}
+
+.theme-doc-sidebar-menu .menu__link:hover,
+.blogSidebar .menu__link:hover,
+.menu__link:hover {
+  background-color: var(--nande-fondo-2);
+  color: var(--ifm-color-content);
+}
+
+.theme-doc-sidebar-menu .menu__link--active,
+.blogSidebar .menu__link--active,
+.menu__link--active {
+  background-color: var(--nande-fondo-2);
+  color: var(--ifm-color-content);
+  font-weight: 600;
+}
+
+.theme-doc-sidebar-item-category .menu__link--active {
+  background-color: transparent;
+}
+
+/* --- Tabla de contenidos ------------------------------------------------- */
+.table-of-contents__link {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+}
+
+.table-of-contents__link:hover {
+  color: var(--ifm-color-content);
+}
+
+.table-of-contents__link--active {
+  color: var(--ifm-color-content);
+  font-weight: 600;
+}
+
+/* --- Navegación entre páginas -------------------------------------------- */
+.pagination-nav__link {
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-lg);
+  transition: border-color var(--nande-duracion) var(--nande-entrada),
+    box-shadow var(--nande-duracion) var(--nande-entrada);
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--nande-linea-fuerte);
+  box-shadow: var(--nande-sombra-1);
+}
+
+.pagination-nav__sublabel {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.pagination-nav__label {
+  color: var(--ifm-color-content);
+  font-weight: 600;
+}
+
+/* --- Metadatos de la bitácora -------------------------------------------- */
+.theme-blog-post-meta-info,
+.theme-doc-footer-edit-info-row {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+}
+
+.theme-blog-post-tag {
+  background-color: var(--nande-fondo-2);
+  border: 1px solid var(--nande-linea);
+  border-radius: var(--nande-radio-pill);
+  color: var(--ifm-color-content);
+  font-size: var(--nande-texto-xs);
+  padding: 0.15rem 0.6rem;
+}
+
+/* --- Formularios y búsqueda ---------------------------------------------- */
+.clean-input,
+.input {
+  border: 1px solid var(--nande-linea-fuerte);
+  border-radius: var(--nande-radio);
+  color: var(--ifm-color-content);
+  font-family: var(--nande-fuente);
+}
+
+.clean-input:focus,
+.input:focus {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 3px rgba(31, 42, 31, 0.16);
+  outline: none;
+}
+
+/* --- Botones -------------------------------------------------------------- */
+/* En modo oscuro el primario usa el verde claro de la marca: el texto tiene
+   que ser oscuro para mantener el contraste. */
+html[data-theme='dark'] .button--primary {
+  color: var(--nande-green-dark);
+}
+
+html[data-theme='dark'] .button--primary:hover {
+  color: var(--nande-green-dark);
+}
+
+/* --- Barras de progreso y separadores ------------------------------------ */
+.progress-bar {
+  background-color: var(--nande-fondo-2);
+}
+
+.progress-bar__bar {
+  background-color: var(--nande-green);
+}
+
+hr {
+  border-color: var(--nande-linea);
+}
+
+/* --- Pestañas de la bitácora --------------------------------------------- */
+/* En pantallas chicas las pestañas se reparten en varias filas en vez de
+   quedar cortadas contra el borde de la pantalla. */
+@media screen and (max-width: 600px) {
+  .tabs {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
