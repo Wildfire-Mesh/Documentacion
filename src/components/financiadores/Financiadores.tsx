@@ -84,10 +84,20 @@ export function BandaFinanciadores(): ReactNode {
         </a>
         <a
           className={`button button--secondary button--lg ${styles.bandaBotonEnlace}`}
-          href="#transparencia-financiera">
+          href={`#${t(financiadores.transparencia.ancla)}`}>
           {t(financiadores.banda.botonSecundario)}
         </a>
       </div>
+      <p className={styles.bandaFormas}>
+        {t(financiadores.banda.formas.descripcion)}{' '}
+        <a
+          href={financiadores.banda.formas.href}
+          target="_blank"
+          rel="noopener noreferrer">
+          {t(financiadores.banda.formas.texto)}
+          <span aria-hidden="true"> →</span>
+        </a>
+      </p>
     </div>
   );
 }
@@ -215,29 +225,6 @@ export function TarjetasOrganizaciones(): ReactNode {
           })}
         </figcaption>
       </figure>
-    </div>
-  );
-}
-
-/** Cómo aportar: la explicación y los accesos directos a Open Collective. */
-export function BloqueAportar(): ReactNode {
-  const {t} = useTextos();
-  return (
-    <div className={styles.bloque}>
-      <p className={styles.bloqueTexto}>{t(financiadores.aportar.bajada)}</p>
-      <div className={styles.enlaces}>
-        {financiadores.aportar.enlaces.map((enlace) => (
-          <a
-            className={styles.enlace}
-            key={enlace.clave}
-            href={enlace.href}
-            target="_blank"
-            rel="noopener noreferrer">
-            <span className={styles.enlaceTitulo}>{t(enlace.titulo)}</span>
-            <span className={styles.enlaceTexto}>{t(enlace.descripcion)}</span>
-          </a>
-        ))}
-      </div>
     </div>
   );
 }

@@ -129,8 +129,20 @@ const config: Config = {
     footer: {
       style: 'dark',
       links: [
-        {title: 'Secciones', items: pieSecciones},
-        {title: 'Comunidad', items: pieComunidad},
+        {
+          title: 'Secciones',
+          items: pieSecciones.map((seccion) => ({
+            label: seccion.texto.es,
+            to: seccion.to,
+          })),
+        },
+        {
+          title: 'Comunidad',
+          items: pieComunidad.map((item) => ({
+            label: item.texto.es,
+            href: item.href,
+          })),
+        },
       ],
       copyright: pieCopyright,
     },

@@ -73,6 +73,14 @@ export const financiadores = {
     },
     botonPrimario: {es: 'Aportar al proyecto', en: 'Contribute to the project'},
     botonSecundario: {es: 'Ver la transparencia', en: 'See the transparency'},
+    formas: {
+      descripcion: {
+        es: 'Aportaciones únicas, recurrentes y otras modalidades, como el apadrinamiento.',
+        en: 'One-off and recurring contributions, plus other options such as sponsorship.',
+      },
+      texto: {es: 'Todas las formas de aportar', en: 'All the ways to contribute'},
+      href: 'https://opencollective.com/wildfiremesh/contribute',
+    },
   },
 
   nombre: {
@@ -198,45 +206,9 @@ export const financiadores = {
     ] as Organizacion[],
   },
 
-  aportar: {
-    titulo: {es: 'Cómo aportar', en: 'How to contribute'},
-    bajada: {
-      es: 'El proyecto recibe aportaciones por Open Collective, que actúa como sponsor fiscal y publica de forma abierta los ingresos, los gastos y las transacciones del colectivo. El proyecto aparece en el colectivo con el nombre de WildFire Mesh.',
-      en: 'The project receives contributions through Open Collective, which acts as fiscal sponsor and openly publishes the collective’s income, expenses and transactions. The project appears in the collective under the name WildFire Mesh.',
-    },
-    enlaces: [
-      {
-        clave: 'donar',
-        titulo: {es: 'Hacer una aportación', en: 'Make a contribution'},
-        descripcion: {
-          es: 'Una donación única o recurrente, desde el colectivo.',
-          en: 'A one-off or recurring donation, through the collective.',
-        },
-        href: 'https://opencollective.com/wildfiremesh/donate',
-      },
-      {
-        clave: 'formas',
-        titulo: {es: 'Todas las formas de aportar', en: 'All the ways to contribute'},
-        descripcion: {
-          es: 'Aportaciones únicas, recurrentes y otras modalidades, como el apadrinamiento.',
-          en: 'One-off and recurring contributions, plus other options such as sponsorship.',
-        },
-        href: 'https://opencollective.com/wildfiremesh/contribute',
-      },
-      {
-        clave: 'colectivo',
-        titulo: {es: 'El colectivo', en: 'The collective'},
-        descripcion: {
-          es: 'El perfil completo del proyecto en Open Collective, con su balance y su actividad.',
-          en: 'The project’s full profile on Open Collective, with its balance and activity.',
-        },
-        href: 'https://opencollective.com/wildfiremesh',
-      },
-    ] as Enlace[],
-  },
-
   transparencia: {
     titulo: {es: 'Transparencia financiera', en: 'Financial transparency'},
+    ancla: {es: 'transparencia-financiera', en: 'financial-transparency'},
     bajada: {
       es: 'Los proyectos de código abierto que viven de financiación externa suelen publicar quién apoya, en qué se usa el dinero y dónde está el registro, sin publicar cifras. Esta es la versión de Ñandé de ese patrón.',
       en: 'Open source projects that live on outside funding usually publish who supports them, what the money is used for and where the ledger is, without publishing figures. This is Ñandé’s version of that pattern.',
@@ -309,6 +281,15 @@ export const financiadores = {
           en: 'Income, contributions and payments, in order and with their date.',
         },
         href: 'https://opencollective.com/wildfiremesh/transactions',
+      },
+      {
+        clave: 'colectivo',
+        titulo: {es: 'El colectivo', en: 'The collective'},
+        descripcion: {
+          es: 'El perfil completo del proyecto en Open Collective, con su balance y su actividad.',
+          en: 'The project’s full profile on Open Collective, with its balance and activity.',
+        },
+        href: 'https://opencollective.com/wildfiremesh',
       },
     ] as Enlace[],
   },

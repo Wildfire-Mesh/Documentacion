@@ -2,7 +2,7 @@
   "colectivo": "WildfireMesh",
   "slug": "wildfiremesh",
   "moneda": "USD",
-  "actualizado": "2026-12-23T13:30:23.809Z",
+  "actualizado": "2026-12-29T15:14:52.911Z",
   "totales": {
     "recibido": 62775,
     "gastado": 0,
@@ -18,7 +18,7 @@
       "id": "ex_nxZoJbspKgoVui8s7OYpC",
       "descripcion": "Factura de pago de impuestos por la compra de equipamento ya reintegrado.",
       "monto": 31323534,
-      "estado": "PENDING",
+      "estado": "APPROVED",
       "fecha": null
     },
     {
@@ -74,7 +74,7 @@
       "id": "ex_M88OVkwYYORkkPAMw1Z3E",
       "descripcion": "Compra de 3 WisMesh Tag a RAKwireless",
       "monto": 31641,
-      "estado": "PENDING",
+      "estado": "APPROVED",
       "fecha": null
     },
     {

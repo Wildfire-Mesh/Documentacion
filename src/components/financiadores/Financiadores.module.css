@@ -3,12 +3,39 @@
  * Todos los valores vienen de los tokens de src/css/custom.css.
  */
 
+/* --- Ritmo de la página --------------------------------------------------- */
+/* Los títulos de sección y el cierre viven en el MDX; se les da un ritmo
+   común para que cada sección quede separada de la anterior y de su propio
+   contenido. */
+:global(html.pagina-financiadores) article > h1 {
+  color: var(--nande-green-dark);
+  margin-bottom: var(--nande-esp-5);
+}
+
+:global(html.pagina-financiadores) article > h2 {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-h2);
+  line-height: 1.2;
+  margin: var(--nande-esp-7) 0 var(--nande-esp-5);
+}
+
+:global(html.pagina-financiadores) article > hr {
+  border: 0;
+  border-top: 1px solid var(--nande-linea);
+  margin: var(--nande-esp-7) 0 var(--nande-esp-4);
+}
+
+:global(html.pagina-financiadores) article > hr + p {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--nande-texto-sm);
+  margin: 0;
+}
+
 /* --- Banda de encabezado -------------------------------------------------- */
 .banda {
   background: linear-gradient(180deg, #f4ece1 0%, #eadcc7 100%);
   border: 1px solid var(--nande-linea);
   border-radius: var(--nande-radio-lg);
-  margin-bottom: var(--nande-esp-6);
   padding: var(--nande-esp-6);
 }
 
@@ -35,13 +62,36 @@
   gap: var(--nande-esp-3);
 }
 
+.bandaFormas {
+  color: var(--nande-green-dark);
+  font-size: var(--nande-texto-sm);
+  line-height: 1.5;
+  margin: var(--nande-esp-4) 0 0;
+  max-width: 46rem;
+}
+
+.bandaFormas a {
+  color: var(--nande-green-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--nande-orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.bandaFormas a:hover {
+  color: var(--nande-green-dark);
+  text-decoration-color: var(--nande-red);
+}
+
 /* --- Nota de nombre ------------------------------------------------------- */
 .nota {
   background-color: var(--nande-fondo-2);
   border: 1px solid var(--nande-linea);
   border-left: 3px solid var(--nande-green);
   border-radius: var(--nande-radio);
-  margin-bottom: var(--nande-esp-5);
+  margin-bottom: var(--nande-esp-4);
   padding: var(--nande-esp-4);
 }
 
@@ -66,10 +116,6 @@
   gap: var(--nande-esp-6);
 }
 
-.grupo {
-  margin-bottom: var(--nande-esp-5);
-}
-
 .grupoTexto {
   color: var(--ifm-color-content-secondary);
   font-size: var(--nande-texto-sm);
@@ -83,7 +129,7 @@
   font-size: var(--nande-texto-sm);
   font-weight: 600;
   letter-spacing: 0.08em;
-  margin-bottom: var(--nande-esp-3);
+  margin-bottom: var(--nande-esp-4);
   text-transform: uppercase;
 }
 
@@ -181,18 +227,10 @@
   gap: var(--nande-esp-5);
 }
 
-.bloqueTexto {
-  color: var(--nande-green-dark);
-  font-size: var(--nande-texto-base);
-  line-height: var(--nande-interlineado);
-  margin: 0;
-  max-width: 48rem;
-}
-
 .enlaces {
   display: grid;
-  gap: var(--nande-esp-3);
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: var(--nande-esp-4);
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
 }
 
 .enlace {
@@ -232,7 +270,7 @@
 /* --- Fichas de transparencia ---------------------------------------------- */
 .fichas {
   display: grid;
-  gap: var(--nande-esp-4);
+  gap: var(--nande-esp-5) var(--nande-esp-4);
   grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
   margin: 0;
 }
@@ -441,7 +479,7 @@
 
 .terrenoFoto {
   border-radius: var(--nande-radio-lg);
-  margin: 0;
+  margin: var(--nande-esp-4) 0 0;
   overflow: hidden;
 }
 
@@ -461,9 +499,19 @@
 }
 
 /* --- Modo oscuro ---------------------------------------------------------- */
+:global(html.pagina-financiadores[data-theme='dark']) article > h1,
+:global(html.pagina-financiadores[data-theme='dark']) article > h2 {
+  color: var(--nande-crema);
+}
+
 html[data-theme='dark'] .banda,
 html[data-theme='dark'] .otras {
   background: linear-gradient(180deg, #1b241d 0%, #232e26 100%);
+}
+
+html[data-theme='dark'] .bandaFormas,
+html[data-theme='dark'] .bandaFormas a {
+  color: var(--nande-crema);
 }
 
 html[data-theme='dark'] .nota {
@@ -507,6 +555,14 @@ html[data-theme='dark'] .enlace:hover {
 
 /* --- Responsive ----------------------------------------------------------- */
 @media screen and (max-width: 996px) {
+  :global(html.pagina-financiadores) article > h2 {
+    margin-top: var(--nande-esp-6);
+  }
+
+  :global(html.pagina-financiadores) article > hr {
+    margin-top: var(--nande-esp-6);
+  }
+
   .banda {
     padding: var(--nande-esp-5);
   }
@@ -519,6 +575,11 @@ html[data-theme='dark'] .enlace:hover {
 @media screen and (max-width: 600px) {
   .bandaBotones {
     flex-direction: column;
+  }
+
+  .panel,
+  .otras {
+    padding: var(--nande-esp-4);
   }
 
   .tarjetas,
