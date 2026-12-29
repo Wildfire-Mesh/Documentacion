@@ -22,3 +22,33 @@ meshtastic:
   label: "Meshtastic"
   permalink: /meshtastic
   description: "Guías, configuraciones y despliegue de nodos utilizando el protocolo Meshtastic para redes de radio de largo alcance."
+
+firmware:
+  label: "Firmware"
+  permalink: /firmware
+  description: "Modificaciones, compilación y actualización del firmware de los dispositivos."
+
+i18n:
+  label: "Internacionalización (i18n)"
+  permalink: /i18n
+  description: "Traducción y adaptación de interfaces y software a otros idiomas."
+
+castellano:
+  label: "Castellano"
+  permalink: /castellano
+  description: "Contenidos sobre el uso y la adaptación de herramientas al castellano."
+
+español:
+  label: "Español"
+  permalink: /espanol
+  description: "Contenidos sobre el uso y la adaptación de herramientas al idioma español."
+
+wildfiremesh:
+  label: "WildfireMesh"
+  permalink: /wildfiremesh
+  description: "Experimentos y desarrollos propios del proyecto WildfireMesh."
+
+ia:
+  label: "Inteligencia Artificial"
+  permalink: /ia
+  description: "Experiencias usando herramientas de inteligencia artificial en el proyecto."

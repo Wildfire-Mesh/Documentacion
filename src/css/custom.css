@@ -243,3 +243,7 @@ html[data-theme='dark'] :focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.avatar__photo {
+  object-fit: cover;
+}
